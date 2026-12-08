@@ -82,6 +82,5 @@ export const PRICING = {
       'Publicar y programar Reels desde tu IA', // publicar-reels: beta (acceso estándar de Meta)
     ],
   },
-  founders: { monthly: 19, slots: 100 },
   latam: { monthly: 19 },
 };

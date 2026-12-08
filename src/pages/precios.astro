@@ -129,15 +129,6 @@ const software = {
         </article>
       </div>
 
-      <div class="founders">
-        <p class="eyebrow">Precio de fundadores</p>
-        <p>
-          Las primeras {PRICING.founders.slots} cuentas que pasen a Pro se quedan en <strong
-            >{PRICING.founders.monthly} €/mes</strong
-          >, para siempre mientras sigan suscritas.
-        </p>
-      </div>
-
       <p class="note">
         Precios sin IVA. En Latinoamérica, Pro cuesta {PRICING.latam.monthly} US$/mes. ¿Gestionas más de 2 cuentas de
         Instagram? <a href={`mailto:${SITE.contactEmail}`}>Escríbenos</a>.
@@ -287,19 +278,6 @@ const software = {
   .plan ul.soon li::before {
     content: '·';
     color: var(--k-muted);
-  }
-  .founders {
-    margin-top: 28px;
-    max-width: 900px;
-    border: 1px dashed var(--k-lime);
-    border-radius: 20px;
-    padding: 22px 26px;
-    display: grid;
-    gap: 8px;
-    color: var(--k-body-dark);
-  }
-  .founders strong {
-    color: var(--k-white);
   }
   .note {
     margin-top: 24px;
