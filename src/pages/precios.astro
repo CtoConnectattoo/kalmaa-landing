@@ -5,8 +5,16 @@ import { SITE, PRICING } from '../data/site';
 
 const faqs = [
   {
-    q: '¿Qué pasa si llego a 1.000 DMs en el plan gratis?',
-    a: 'Tus automatizaciones se pausan hasta el mes siguiente y te avisamos antes; con Pro no hay límite.',
+    q: '¿De verdad es ilimitado el plan gratis?',
+    a: 'Sí. En una cuenta de Instagram no hay tope de flujos, automatizaciones ni DMs, con un uso razonable. El único límite es el de Instagram (750 respuestas privadas por hora): si un Reel se hace viral, las respuestas se ponen en cola y salen en orden.',
+  },
+  {
+    q: '¿Qué me da Pro?',
+    a: 'Quitar «Hecho con Kalmaa» de tus DMs. Muy pronto, también llevar hasta 2 cuentas de Instagram desde un solo conector, exportar tus contactos y publicar Reels desde tu IA.',
+  },
+  {
+    q: '¿Y si llevo más de 2 cuentas de Instagram?',
+    a: `Escríbenos a ${SITE.contactEmail} y lo vemos contigo.`,
   },
   {
     q: '¿Necesito pagar ChatGPT o Claude?',
@@ -14,12 +22,12 @@ const faqs = [
   },
   {
     q: '¿Por qué es más barato que ManyChat?',
-    a: 'Porque cobramos un precio fijo y no por contacto: en otras herramientas, cada Reel que funciona sube la factura.',
+    a: 'Porque en una cuenta es gratis e ilimitado y nunca cobramos por contacto: en otras herramientas, cada Reel que funciona sube la factura.',
   },
   { q: '¿Puedo cambiar de plan o cancelar?', a: 'Sí, cuando quieras, desde tu panel.' },
   {
     q: '¿Tenéis precios para Latinoamérica?',
-    a: 'Sí, Pro cuesta 8 US$/mes (6 US$/mes pagando el año); pronto, también en tu moneda local.',
+    a: `Sí, Pro cuesta ${PRICING.latam.monthly} US$/mes; pronto, también en tu moneda local.`,
   },
 ];
 
@@ -27,7 +35,10 @@ const included = [
   'Comentario → DM',
   'Historia → DM',
   'Palabra clave en DM',
+  'Flujos y DMs ilimitados',
+  'Plantillas en un minuto',
   'Paso a WhatsApp, gratis',
+  'Cola para Reels virales',
   'Por qué no saltó',
   'ChatGPT y Claude (no cobramos por usar tu IA)',
 ];
@@ -51,8 +62,8 @@ const software = {
 ---
 
 <Base
-  title="Precios de Kalmaa: gratis o Pro desde 9 €/mes"
-  description="Empieza gratis y sin tarjeta: 2 automatizaciones y 1.000 DMs al mes. Pro por 12 €/mes o 9 €/mes en anual, con DMs ilimitados. Sin pagar por contacto."
+  title="Precios de Kalmaa: gratis ilimitado o Pro por 29 €/mes"
+  description="Gratis y sin tarjeta: 1 cuenta de Instagram con flujos y DMs ilimitados. Pro por 29 €/mes (24 €/mes en anual), sin marca. Sin pagar por contacto."
   schema={[software]}
   faqs={faqs}
 >
@@ -60,17 +71,17 @@ const software = {
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Precios</p>
-        <h1>Precio fijo. <span class="lime">Sin pagar por contacto.</span></h1>
+        <h1>Gratis e ilimitado. <span class="lime">Sin pagar por contacto.</span></h1>
         <p>
-          Empieza gratis, sin tarjeta. Tengas 50 o 5.000 personas escribiéndote, pagas lo mismo. Al registrarte tienes
-          14 días de Pro para probarlo todo.
+          Una cuenta de Instagram con flujos, automatizaciones y DMs sin tope, gratis y sin tarjeta. Tengas 50 o 5.000
+          personas escribiéndote, no pagas más. Al registrarte tienes 14 días de Pro gratis.
         </p>
       </div>
 
       <div class="toggle" role="group" aria-label="Periodo de facturación">
         <button type="button" class="toggle__btn" data-period="monthly" aria-pressed="false">Mensual</button>
         <button type="button" class="toggle__btn" data-period="yearly" aria-pressed="true">
-          Anual <span>· ahorra hasta un 25 %</span>
+          Anual <span>· ahorra {PRICING.pro.yearlySaving} €</span>
         </button>
       </div>
 
@@ -81,6 +92,14 @@ const software = {
           <p class="plan__note">{PRICING.free.note}</p>
           <a href={SITE.ctaHref} class="btn btn--ghost">{PRICING.free.cta}</a>
           <ul>{PRICING.free.features.map((f) => <li>{f}</li>)}</ul>
+          {
+            PRICING.free.soon.length > 0 && (
+              <>
+                <p class="plan__soon">Próximamente</p>
+                <ul class="soon">{PRICING.free.soon.map((f) => <li>{f}</li>)}</ul>
+              </>
+            )
+          }
         </article>
 
         <article class="plan plan--pro">
@@ -99,22 +118,29 @@ const software = {
           </p>
           <a href={SITE.ctaHref} class="btn btn--lime">{PRICING.pro.cta}</a>
           <ul>{PRICING.pro.features.map((f) => <li>{f}</li>)}</ul>
+          {
+            PRICING.pro.soon.length > 0 && (
+              <>
+                <p class="plan__soon">Próximamente</p>
+                <ul class="soon">{PRICING.pro.soon.map((f) => <li>{f}</li>)}</ul>
+              </>
+            )
+          }
         </article>
       </div>
 
       <div class="founders">
         <p class="eyebrow">Precio de fundadores</p>
         <p>
-          Las primeras 100 cuentas que pasen a Pro se quedan en <strong>9 €/mes pagando mes a mes</strong>, para
-          siempre mientras sigan suscritas.
+          Las primeras {PRICING.founders.slots} cuentas que pasen a Pro se quedan en <strong
+            >{PRICING.founders.monthly} €/mes</strong
+          >, para siempre mientras sigan suscritas.
         </p>
       </div>
 
       <p class="note">
-        Precios sin IVA. En Latinoamérica, Pro cuesta {PRICING.latam.monthly} US$/mes ({PRICING.latam.yearlyPerMonth}
-        US$/mes pagando el año). ¿Gestionas varias cuentas de Instagram? <a href={`mailto:${SITE.contactEmail}`}
-          >Escríbenos</a
-        >.
+        Precios sin IVA. En Latinoamérica, Pro cuesta {PRICING.latam.monthly} US$/mes. ¿Gestionas más de 2 cuentas de
+        Instagram? <a href={`mailto:${SITE.contactEmail}`}>Escríbenos</a>.
       </p>
     </div>
   </section>
@@ -245,6 +271,22 @@ const software = {
     color: var(--k-lime);
     font-weight: 700;
     margin-right: 10px;
+  }
+  .plan__soon {
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--k-muted);
+  }
+  .plan ul.soon {
+    margin-top: 0;
+    color: var(--k-muted);
+  }
+  .plan ul.soon li::before {
+    content: '·';
+    color: var(--k-muted);
   }
   .founders {
     margin-top: 28px;

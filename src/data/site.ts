@@ -50,6 +50,9 @@ export const FOOTER = {
   ],
 };
 
+// Planes del 8 dic 2026 (KB kalmaa/decisiones.md). Regla del catálogo (producto/funcionalidades): solo se presenta
+// como disponible lo que está «activa»; lo que está en beta o en desarrollo va en `soon` («Próximamente»).
+// Al pasar una funcionalidad a «activa», muévela de `soon` a `features`.
 export const PRICING = {
   free: {
     name: 'Gratis',
@@ -57,26 +60,28 @@ export const PRICING = {
     note: 'Para siempre, sin tarjeta',
     cta: 'Empieza gratis',
     features: [
-      '2 automatizaciones activas',
-      'Hasta 1.000 DMs al mes',
+      '1 cuenta de Instagram',
+      'Flujos, automatizaciones y DMs ilimitados (uso razonable)',
       'Conecta tu ChatGPT o Claude',
       'Plantillas y paso a WhatsApp',
       'Con «Hecho con Kalmaa» en el DM',
     ],
+    soon: ['Pedir el email en el DM'], // captura-email: en desarrollo
   },
   pro: {
     name: 'Pro',
-    monthly: 12,
-    yearlyPerMonth: 9,
-    yearlyTotal: 108,
+    monthly: 29,
+    yearlyPerMonth: 24,
+    yearlyTotal: 288,
+    yearlySaving: 60, // 29 × 12 − 288
     cta: 'Prueba Pro 14 días gratis',
-    features: [
-      'Automatizaciones ilimitadas',
-      'DMs y contactos ilimitados',
-      'Captura de email y exportar contactos',
-      'Sin «Hecho con Kalmaa»',
-      'Todo lo del plan Gratis',
+    features: ['Todo lo del plan Gratis', 'Sin «Hecho con Kalmaa»'],
+    soon: [
+      'Hasta 2 cuentas de Instagram en un solo conector', // varias-cuentas: kalmaa-app#19
+      'Exportar tus contactos a CSV', // contactos: en desarrollo
+      'Publicar y programar Reels desde tu IA', // publicar-reels: beta (acceso estándar de Meta)
     ],
   },
-  latam: { monthly: 8, yearlyPerMonth: 6 },
+  founders: { monthly: 19, slots: 100 },
+  latam: { monthly: 19 },
 };
