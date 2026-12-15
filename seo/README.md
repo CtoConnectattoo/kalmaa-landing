@@ -22,7 +22,7 @@ Agente SEO/GEO semanal con el motor compartido [`CtoConnectattoo/seo-geo-kit`](h
 
 ## Puerta (fusión automática)
 
-`.github/workflows/seo-gate.yml` ejecuta la puerta del kit (`bin/gate.mjs`) en cada PR de una rama `seo/`: compila la base y el PR, audita los dos y deja un comentario fijo con lo que haría y el estado `seo-gate`. Hoy está en **modo sombra** (`SEO_GATE_MODE: sombra`): no fusiona nada. En modo `activo` fusiona `seo:datos` al pasar, `seo:tecnico` con Vercel en verde y `seo:contenido` 48 h después si nadie pone la etiqueta `seo:veto`; `seo:decision` nunca. Reglas completas en el README del kit.
+`.github/workflows/seo-gate.yml` ejecuta la puerta del kit (`bin/gate.mjs`) en cada PR de una rama `seo/`: compila la base y el PR, audita los dos y deja un comentario fijo con lo que haría y el estado `seo-gate`. Está en **modo activo** desde el 15 dic 2026 (`SEO_GATE_MODE: activo`; para volver a sombra, cambia esa línea): fusiona `seo:datos` al pasar, `seo:tecnico` con Vercel en verde y `seo:contenido` 48 h después si nadie pone la etiqueta `seo:veto`; `seo:decision` nunca. Reglas completas en el README del kit.
 
 ## En local
 Con el kit clonado al lado (`../seo-geo-kit`):
