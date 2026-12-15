@@ -6,3 +6,7 @@ dist/
 .env.*
 !.env.example
 .DS_Store
+
+# Claves del agente SEO (nunca al repo)
+*-service-account*.json
+*-seo-*.json
