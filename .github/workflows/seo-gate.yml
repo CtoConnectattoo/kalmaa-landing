@@ -27,7 +27,7 @@ permissions:
   statuses: write
 
 env:
-  SEO_GATE_MODE: sombra
+  SEO_GATE_MODE: activo
   NODE_VERSION: '24'
   BUILD: npm ci && npm run build
 
