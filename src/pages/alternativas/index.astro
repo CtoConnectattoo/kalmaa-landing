@@ -1,0 +1,241 @@
+---
+import Article from '../../layouts/Article.astro';
+import Sources from '../../components/Sources.astro';
+import { SITE } from '../../data/site';
+
+// Datos de las webs oficiales de cada herramienta, consultadas el 15 de diciembre de 2026.
+// Regla (decisiones de Kalmaa, 10 nov 2026): comparativas solo con fuentes oficiales.
+const tools = [
+  {
+    name: 'Kalmaa',
+    href: '/',
+    mine: true,
+    what: 'Comentario, respuesta a historia o palabra clave en DM → DM automático; botón a tu WhatsApp. Solo Instagram.',
+    free: 'Sí, sin tarjeta',
+    paid: 'Precio fijo, sin pagar por contacto',
+    es: 'Sí',
+    ai: 'Se conecta a tu ChatGPT o Claude (conector MCP)',
+    best: 'Montarlo hablando con tu IA o desde una plantilla, sin constructor de flujos',
+  },
+  {
+    name: 'Metricool (Flows)',
+    href: 'https://metricool.com/es/flows-que-es-como-funciona/',
+    what: 'Comentario → DM con respuesta pública opcional, palabra clave en DM e historia → DM. El primer DM no admite enlaces y el comentario → DM pide una página de Facebook vinculada.',
+    free: 'No: Flows no entra en el plan gratis',
+    paid: 'Complemento desde 10 €/mes (2.500 ejecuciones) sobre un plan de pago, desde 16 €/mes en anual',
+    es: 'Sí',
+    ai: 'Metricool MCP, con ChatGPT y Claude',
+    best: 'Si ya programas y mides tus redes con Metricool',
+  },
+  {
+    name: 'Komently',
+    href: 'https://komently.com/es',
+    what: 'Comentario → DM, palabra clave en DM, respuestas a historias y respuesta pública. También Facebook y Messenger.',
+    free: '1.000 DMs al mes, 5 automatizaciones y 1 cuenta (otra página de su web dice 1.500 DMs)',
+    paid: 'Desde 9 $/mes (7 $ en anual), por DMs enviados, no por contacto',
+    es: 'Sí',
+    ai: 'Conversaciones de IA en el plan Pro, con su propia IA',
+    best: 'Precio bajo y fijo, y plan gratis amplio',
+  },
+  {
+    name: 'LinkDM',
+    href: 'https://linkdm.com/pricing',
+    what: 'Comentario → DM (también en anuncios), palabra clave, historias y menciones. También Facebook.',
+    free: '1 cuenta y 1.000 DMs al mes; la respuesta a comentarios es de pago',
+    paid: '19 $/mes por 3 cuentas y 25.000 DMs',
+    es: 'No: web en inglés',
+    ai: 'Sin dato en su web',
+    best: 'Varias cuentas por un precio fijo',
+  },
+  {
+    name: 'Inrō',
+    href: 'https://inro.social/pricing',
+    what: 'Comentario → DM (también en directos), palabra clave, historias, menciones y campañas de DM. Solo Instagram.',
+    free: '100 contactos al mes y 3 automatizaciones',
+    paid: 'Desde 12,99 €/mes, según contactos',
+    es: 'No: web en inglés',
+    ai: 'MCP en el plan Pro para usarlo desde Claude o ChatGPT',
+    best: 'Hecho solo para Instagram, con más funciones de campañas',
+  },
+  {
+    name: 'Kommo',
+    href: 'https://www.kommo.com/es/precios/',
+    what: 'CRM de ventas con Instagram (comentarios, historias, palabras clave) y WhatsApp, entre otros canales.',
+    free: 'No: prueba de 14 días',
+    paid: 'Desde 25 $ por usuario al mes, mínimo 6 meses',
+    es: 'Sí',
+    ai: 'Agentes de IA propios',
+    best: 'Un equipo de ventas que quiere CRM y todos los canales juntos',
+  },
+  {
+    name: 'Chatfuel',
+    href: 'https://chatfuel.com/es',
+    what: 'Respuesta automática a comentarios y DMs de Instagram, con IA, y también WhatsApp, Facebook y TikTok.',
+    free: 'No: prueba con saldo inicial',
+    paid: 'Desde 18 $/mes en anual, con créditos',
+    es: 'Sí',
+    ai: 'Agente de IA propio',
+    best: 'Un agente de IA que contesta en varios canales',
+  },
+  {
+    name: 'respond.io',
+    href: 'https://respond.io/es',
+    what: 'Bandeja de atención al cliente con muchos canales; respuestas automáticas a DMs, comentarios y anuncios de Instagram.',
+    free: 'No: prueba de 7 días',
+    paid: 'Desde 79 $/mes en anual (99 $ mensual), por contactos activos y usuarios',
+    es: 'Sí',
+    ai: 'Integración MCP entre sus integraciones',
+    best: 'Empresas con mucho volumen y equipo de atención',
+  },
+];
+
+const faqs = [
+  {
+    q: '¿Cuál es la mejor alternativa a ManyChat en español?',
+    a: 'Depende de lo que busques. Para responder comentarios, historias y DMs con una web y un soporte en español y plan gratis: Komently o Kalmaa (Kalmaa, si quieres montarlo con tu ChatGPT o Claude). Si ya usas Metricool, sus Flows. Si eres un equipo de ventas con varios canales, Kommo o respond.io.',
+  },
+  {
+    q: '¿Hay alguna alternativa a ManyChat gratis?',
+    a: 'Sí: Kalmaa, Komently, LinkDM e Inrō tienen plan gratis para Instagram, cada uno con sus límites. Las respuestas nativas de Instagram y Meta Business Suite también son gratis, pero no envían un DM a quien comenta.',
+  },
+  {
+    q: '¿Por qué buscar una alternativa a ManyChat?',
+    a: 'Los motivos más habituales son el precio por contacto (cada Reel que funciona sube la factura), el constructor de flujos, que cuesta aprender, y que buena parte de su ayuda y su comunidad está en inglés.',
+  },
+  {
+    q: '¿Cuál se conecta con ChatGPT o Claude?',
+    a: 'Según sus webs, Kalmaa, Metricool e Inrō tienen conector MCP para ChatGPT o Claude, y respond.io lista MCP entre sus integraciones. ManyChat integra ChatGPT y Claude con tu propia clave de API.',
+  },
+  {
+    q: '¿Alguna deja enviar un DM a quien me sigue sin que me haya escrito?',
+    a: 'Ninguna lo hace dentro de las reglas de Instagram: solo se puede responder a quien te comenta o te escribe. Desconfía de cualquier herramienta que prometa mensajes masivos por Instagram.',
+  },
+];
+
+const sources = [
+  { label: 'Metricool: precios', href: 'https://metricool.com/pricing/' },
+  { label: 'Metricool: Flows en Instagram (ayuda)', href: 'https://help.metricool.com/flows-on-instagram-v4nx3' },
+  { label: 'Komently: alternativa a ManyChat', href: 'https://komently.com/manychat-alternative' },
+  { label: 'Komently (web en español)', href: 'https://komently.com/es' },
+  { label: 'LinkDM: precios', href: 'https://linkdm.com/pricing' },
+  { label: 'Inrō: precios', href: 'https://inro.social/pricing' },
+  { label: 'Kommo: precios', href: 'https://www.kommo.com/es/precios/' },
+  { label: 'Chatfuel: precios', href: 'https://chatfuel.com/pricing' },
+  { label: 'respond.io: precios', href: 'https://respond.io/pricing' },
+  { label: 'respond.io: integración con Instagram', href: 'https://respond.io/integrations/instagram' },
+  { label: 'ManyChat: precios', href: 'https://manychat.com/pricing' },
+  { label: 'Respuestas privadas a comentarios (documentación de Instagram, Meta)', href: 'https://developers.facebook.com/docs/instagram-platform/private-replies' },
+];
+---
+
+<Article
+  title="Alternativas a ManyChat en español: 8 opciones | Kalmaa"
+  description="Comparamos 8 alternativas a ManyChat para Instagram: plan gratis, precio, si están en español y si se conectan con ChatGPT o Claude. Datos oficiales."
+  eyebrow="Comparativa · Alternativas a ManyChat"
+  h1="Las mejores alternativas a ManyChat en español"
+  answer="Las alternativas a ManyChat más usadas para automatizar comentarios, historias y DMs de Instagram son Kalmaa, Metricool (Flows), Komently, LinkDM, Inrō, Kommo, Chatfuel y respond.io. En español y con plan gratis destacan Kalmaa y Komently; Metricool encaja si ya lo usas para tus redes; Kommo y respond.io, si eres un equipo de ventas con varios canales. Kalmaa es nuestra: abajo tienes la tabla con datos de la web oficial de cada una."
+  updated="2026-12-15"
+  faqs={faqs}
+  crumb="Alternativas a ManyChat"
+  ctaTitle="Sin constructor de flujos. Con tu IA."
+>
+  <p>
+    <strong>Transparencia:</strong> Kalmaa es nuestra herramienta. Hemos sacado los datos de las demás de su web
+    oficial el 15 de diciembre de 2026 (enlaces al final) y decimos dónde gana cada una, también cuando no somos
+    nosotros.
+  </p>
+
+  <h2>¿Qué hay que mirar en una alternativa a ManyChat?</h2>
+  <ul>
+    <li><strong>Qué automatiza en Instagram:</strong> comentario → DM, respuesta a historia, palabra clave en DM.</li>
+    <li><strong>Cómo cobra:</strong> por contacto (sube si te haces viral), por mensajes, por usuario o precio fijo.</li>
+    <li><strong>Plan gratis</strong> y sus límites.</li>
+    <li><strong>Idioma:</strong> la web, el producto y el soporte en español.</li>
+    <li><strong>IA:</strong> si trae la suya o se conecta a tu ChatGPT o Claude.</li>
+    <li><strong>Reglas de Instagram:</strong> que use la API oficial y no prometa mensajes masivos ni escribir primero.</li>
+  </ul>
+
+  <h2>¿Cómo se comparan las 8 alternativas?</h2>
+  <table>
+    <thead>
+      <tr><th>Herramienta</th><th>Plan gratis</th><th>De pago</th><th>En español</th><th>ChatGPT, Claude o MCP</th></tr>
+    </thead>
+    <tbody>
+      {
+        tools.map((t) => (
+          <tr>
+            <td><strong>{t.name}</strong>{t.mine && ' (nuestra)'}</td>
+            <td>{t.free}</td>
+            <td>{t.paid}</td>
+            <td>{t.es}</td>
+            <td>{t.ai}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+  <p>
+    Como referencia, ManyChat cobra por contactos activos y su plan gratis llega a 25 contactos al mes. El detalle está
+    en <a href="/manychat-precio">precio de ManyChat</a>.
+  </p>
+
+  <h2>¿Qué ofrece cada una y para quién es?</h2>
+  {
+    tools.map((t, i) => (
+      <>
+        <h3>
+          {i + 1}. {t.name}
+        </h3>
+        <p>{t.what}</p>
+        <p>
+          <strong>Gana en:</strong> {t.best}.{' '}
+          {t.mine ? (
+            <a href={SITE.ctaHref}>Pruébala gratis</a>
+          ) : (
+            <a href={t.href} rel="nofollow noopener" target="_blank">
+              Web oficial
+            </a>
+          )}
+        </p>
+      </>
+    ))
+  }
+
+  <h2>¿Y las respuestas automáticas de Instagram, sin herramientas?</h2>
+  <p>
+    Instagram y Meta Business Suite traen mensajes de bienvenida y de ausencia, respuestas guardadas, preguntas
+    frecuentes en el chat y respuestas por palabra clave en los DMs. Son gratis, pero no envían un DM a quien comenta
+    un post o un Reel: para eso hace falta una herramienta conectada a la API de Instagram. Lo explicamos en
+    <a href="/respuesta-automatica-instagram">respuesta automática en Instagram</a>.
+  </p>
+
+  <h2>¿Cuál elegir?</h2>
+  <table>
+    <thead><tr><th>Si buscas…</th><th>Mira</th></tr></thead>
+    <tbody>
+      <tr><td>Montarlo hablando con tu ChatGPT o Claude, en español y con plan gratis</td><td>Kalmaa</td></tr>
+      <tr><td>Lo más barato y fijo, con plan gratis amplio</td><td>Komently</td></tr>
+      <tr><td>Programar, medir y automatizar en la misma herramienta</td><td>Metricool</td></tr>
+      <tr><td>Varias cuentas de Instagram por un precio fijo</td><td>LinkDM</td></tr>
+      <tr><td>Campañas y directos, solo Instagram</td><td>Inrō</td></tr>
+      <tr><td>CRM de ventas con WhatsApp y más canales</td><td>Kommo o respond.io</td></tr>
+      <tr><td>Un agente de IA que contesta en varios canales</td><td>Chatfuel</td></tr>
+      <tr><td>Flujos muy complejos y muchos canales</td><td>ManyChat sigue siendo la opción más completa</td></tr>
+    </tbody>
+  </table>
+
+  <h2>¿Qué no hace Kalmaa?</h2>
+  <ul>
+    <li>Solo funciona con Instagram (y el paso a tu WhatsApp con un botón).</li>
+    <li>No tiene constructor visual de flujos: se monta con plantillas o con tu IA.</li>
+    <li>No envía mensajes masivos ni escribe a quien te sigue: Instagram no lo permite.</li>
+    <li>No responde sola con IA todo el día: lo automático son las respuestas por palabra clave.</li>
+  </ul>
+
+  <p>
+    Si vienes de ManyChat en concreto, mira la comparativa <a href="/alternativas/manychat">Kalmaa vs. ManyChat</a>; y
+    frente a Chatfuel, <a href="/alternativas/chatfuel">Kalmaa vs. Chatfuel</a>.
+  </p>
+
+  <Sources sources={sources} note="Consultadas el 15 de diciembre de 2026 en la web oficial de cada herramienta. Los precios están en la moneda que muestra cada web y pueden cambiar: revisa siempre la fuente." />
+</Article>

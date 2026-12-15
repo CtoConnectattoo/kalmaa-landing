@@ -39,6 +39,7 @@ export const FOOTER = {
   comparativas: [
     { label: 'Qué es ManyChat', href: '/que-es-manychat' },
     { label: 'Precio de ManyChat', href: '/manychat-precio' },
+    { label: 'Alternativas a ManyChat en español', href: '/alternativas' },
     { label: 'Alternativa a ManyChat', href: '/alternativas/manychat' },
     { label: 'Alternativa a Chatfuel', href: '/alternativas/chatfuel' },
   ],

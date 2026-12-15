@@ -41,6 +41,7 @@
     { "kw": "de instagram a whatsapp", "cluster": "whatsapp", "url": null, "role": "watch", "es": 10, "hisp": null, "cpc": 0, "trend": "+50%" },
     { "kw": "automatizar whatsapp", "cluster": "whatsapp", "url": null, "role": "discard", "es": 70, "hisp": 1000, "cpc": 11.64, "trend": "+64%", "note": "Fuera de producto: Kalmaa no automatiza WhatsApp." },
     { "kw": "como vender por instagram", "cluster": "captacion", "url": null, "role": "watch", "es": 70, "hisp": 720, "cpc": 3.04, "trend": "-16%", "note": "Parte alta del embudo; solo si GSC muestra impresiones." },
-    { "kw": "meta business suite respuestas automaticas", "cluster": "respuesta-automatica", "url": null, "role": "watch", "es": 10, "hisp": null, "cpc": 0, "trend": "-50%" }
+    { "kw": "meta business suite respuestas automaticas", "cluster": "respuesta-automatica", "url": null, "role": "watch", "es": 10, "hisp": null, "cpc": 0, "trend": "-50%" },
+    { "kw": "mejores alternativas a manychat", "cluster": "manychat", "url": "/alternativas", "role": "primary", "es": null, "hisp": null, "cpc": null, "trend": null, "note": "2026-12-15: listado «Alternativas a ManyChat en español» (8 herramientas, datos oficiales). Sin volumen medido; la comparativa 1:1 sigue en /alternativas/manychat («alternativa a manychat»)." }
   ]
 }

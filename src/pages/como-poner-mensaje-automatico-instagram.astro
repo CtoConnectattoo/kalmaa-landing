@@ -8,6 +8,10 @@ const faqs = [
     a: 'Sí. Las respuestas automáticas por la API oficial de Instagram funcionan con cuentas profesionales (de empresa o de creador). Se cambia gratis en los ajustes de Instagram.',
   },
   {
+    q: '¿Necesito una página de Facebook?',
+    a: 'No. Kalmaa se conecta con el inicio de sesión oficial de Instagram, sin vincular una página de Facebook.',
+  },
+  {
     q: '¿Cuánto tarda en estar funcionando?',
     a: 'Con una plantilla, un minuto: eliges la palabra clave, revisas el mensaje y la activas.',
   },
@@ -15,58 +19,151 @@ const faqs = [
     q: '¿Por qué no ha saltado mi mensaje automático?',
     a: 'Las causas más habituales son que la palabra clave no coincide, que la publicación no está incluida, que han pasado más de 7 días desde el comentario o que la persona ya recibió una respuesta privada a ese comentario. Kalmaa te enseña el motivo en su diagnóstico.',
   },
+  {
+    q: '¿Puedo tener varios mensajes automáticos a la vez?',
+    a: 'Sí: uno con GUÍA en un Reel, otro con PRECIO en todos tus posts y otro para respuestas a historias, por ejemplo. Cada uno con su palabra y su mensaje.',
+  },
+  {
+    q: '¿Se puede programar el mensaje automático para unas fechas?',
+    a: 'Puedes activarlo y pausarlo cuando quieras desde el panel o pidiéndoselo a tu IA, por ejemplo al terminar una promoción.',
+  },
 ];
 ---
 
 <Article
   title="Cómo poner un mensaje automático en Instagram | Kalmaa"
   description="Paso a paso para poner un mensaje automático en Instagram cuando alguien comenta, responde a tu historia o te escribe una palabra clave. Gratis."
-  eyebrow="Guía · Paso a paso"
-  h1="Cómo poner un mensaje automático en Instagram"
-  answer="Para poner un mensaje automático en Instagram: pasa tu cuenta a profesional, conéctala a Kalmaa con el inicio de sesión oficial, elige una plantilla (por ejemplo, «Comenta PRECIO»), escribe tu mensaje y actívala. Desde ese momento, cada comentario, respuesta a historia o DM con esa palabra recibe tu mensaje, las 24 horas."
-  updated="2026-11-10"
+  eyebrow="Tutorial · Paso a paso"
+  h1="Cómo poner un mensaje automático en Instagram, paso a paso"
+  answer="Para poner un mensaje automático en Instagram: 1) pasa tu cuenta a profesional, 2) conéctala a Kalmaa con el inicio de sesión oficial, 3) elige una plantilla (por ejemplo, «Comenta PRECIO»), 4) decide la palabra clave y dónde salta, 5) escribe tu mensaje y su botón, 6) actívala y pruébala desde otra cuenta. Desde ese momento, cada comentario, respuesta a historia o DM con esa palabra recibe tu mensaje, las 24 horas."
+  updated="2026-12-15"
+  published="2026-11-10"
   faqs={faqs}
+  crumb="Cómo poner un mensaje automático"
 >
-  <h2>Paso a paso</h2>
-  <ol>
-    <li>
-      <strong>Pasa tu cuenta a profesional.</strong> En la app de Instagram: tu perfil → Más (☰) → Configuración y
-      actividad → Para profesionales → Tipo de cuenta y herramientas → Cambiar a cuenta profesional. Eliges una
-      categoría y si eres Creador o Empresa. Es gratis y no necesitas una página de Facebook.
-    </li>
-    <li><strong>Conecta Instagram a Kalmaa</strong> con el inicio de sesión oficial de Instagram.</li>
-    <li>
-      <strong>Elige qué quieres conseguir.</strong> Enviar una guía, dar precios, llevar a WhatsApp, entregar un código…
-      Cada objetivo trae su plantilla rellena.
-    </li>
-    <li>
-      <strong>Elige la palabra clave y dónde salta:</strong> en un post concreto, en todos, en respuestas a historias o
-      en DMs.
-    </li>
-    <li><strong>Revisa el mensaje y el botón</strong> (enlace, PDF o WhatsApp) y actívala.</li>
-    <li>
-      <strong>Pruébala.</strong> Comenta la palabra desde otra cuenta y comprueba que llega el DM.
-    </li>
-  </ol>
-
-  <h2>Más rápido: pídeselo a tu IA</h2>
   <p>
-    Si tienes Kalmaa conectado a <a href="/chatgpt-instagram">ChatGPT</a> o a <a href="/claude-instagram">Claude</a>,
-    basta con escribir: «Si alguien comenta PRECIO en mis Reels, envíale mi tarifa y un botón a mi WhatsApp».
+    Este tutorial es la parte práctica. Si antes quieres saber qué tipos de respuesta automática hay y qué opciones
+    tienes, empieza por <a href="/respuesta-automatica-instagram">respuesta automática en Instagram</a>.
   </p>
 
-  <h2>Ideas de mensajes que funcionan</h2>
+  <h2>¿Qué necesitas antes de empezar?</h2>
+  <ul>
+    <li>Una cuenta de Instagram <strong>profesional</strong> (de empresa o de creador).</li>
+    <li>Saber <strong>qué quieres conseguir</strong>: enviar una guía, dar precios, llevar a WhatsApp o entregar un código.</li>
+    <li>El <strong>enlace o el PDF</strong> que vas a mandar y, si quieres, tu número de WhatsApp.</li>
+    <li>Unos minutos. No hace falta una página de Facebook ni saber de tecnología.</li>
+  </ul>
+
+  <h2>Paso 1. ¿Cómo paso mi cuenta a profesional?</h2>
+  <p>
+    En la app de Instagram: tu perfil → Más (☰) → Configuración y actividad → Para profesionales → Tipo de cuenta y
+    herramientas → Cambiar a cuenta profesional. Eliges una categoría y si eres <strong>Creador</strong> o
+    <strong>Empresa</strong>. Es gratis, no pierdes seguidores ni publicaciones y puedes volver atrás.
+  </p>
+  <p>
+    ¿Creador o empresa? Si vendes servicios o productos con tu marca, Empresa. Si tu cuenta eres tú (coach, divulgador,
+    creador de cursos), Creador. Para las respuestas automáticas funcionan igual.
+  </p>
+
+  <h2>Paso 2. ¿Cómo conecto Instagram a Kalmaa?</h2>
+  <ol>
+    <li>Crea tu cuenta en <a href={SITE.ctaHref}>app.kalmaa.io</a> con tu email o con Google.</li>
+    <li>Pulsa <strong>Conecta tu Instagram</strong>. Se abre el inicio de sesión oficial de Instagram: nunca nos das tu contraseña.</li>
+    <li>Acepta los permisos que pide Instagram (leer comentarios y mensajes y responderlos). Sin ellos no se puede enviar el DM.</li>
+  </ol>
+  <p>
+    Al conectar, Kalmaa trae tus conversaciones y comentarios recientes para que tu bandeja no empiece vacía. Lo
+    antiguo es solo para leer: Instagram solo deja responder dentro de sus plazos.
+  </p>
+
+  <h2>Paso 3. ¿Qué plantilla elijo?</h2>
+  <p>Cada objetivo trae su plantilla rellena. Las más usadas:</p>
+  <table>
+    <thead><tr><th>Objetivo</th><th>Plantilla</th><th>Qué recibe la persona</th></tr></thead>
+    <tbody>
+      <tr><td>Captar contactos</td><td>Comenta GUÍA</td><td>Tu guía gratis y una petición de email</td></tr>
+      <tr><td>Dar precios</td><td>Comenta PRECIO</td><td>Tu tarifa o tu catálogo</td></tr>
+      <tr><td>Llenar una clase</td><td>Comenta CLASE</td><td>El enlace de inscripción</td></tr>
+      <tr><td>Hablar por WhatsApp</td><td>Escribe CITA</td><td>Un botón a tu WhatsApp</td></tr>
+      <tr><td>Promoción</td><td>Responde a la historia</td><td>Tu código o el enlace del sorteo</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Paso 4. ¿Qué palabra clave pongo y dónde salta?</h2>
+  <ul>
+    <li><strong>Corta y fácil de escribir:</strong> PRECIO, INFO, CITA o GUÍA. Cuanto más larga, más gente la escribe distinto.</li>
+    <li><strong>Dicha en el vídeo y escrita en pantalla</strong>, y repetida en el pie: «Comenta GUÍA y te la mando».</li>
+    <li>
+      <strong>Dónde salta:</strong> en un post o Reel concreto (lo normal para un lanzamiento), en todos tus posts (para
+      una palabra fija como PRECIO), en respuestas a historias o en DMs.
+    </li>
+    <li><strong>Una palabra por objetivo.</strong> No uses la misma palabra para dos cosas distintas en la misma publicación.</li>
+  </ul>
+
+  <h2>Paso 5. ¿Cómo escribo el mensaje?</h2>
+  <p>Funciona una estructura de tres líneas:</p>
+  <ol>
+    <li><strong>Saludo y confirmación</strong>: «¡Hola! Aquí tienes la guía que pediste».</li>
+    <li><strong>Lo que pidió</strong>, en un botón: el enlace, el PDF o tu WhatsApp.</li>
+    <li><strong>El siguiente paso</strong>: «¿Me dejas tu email para enviarte la próxima?» o «Si quieres reservar, escríbeme por WhatsApp aquí abajo».</li>
+  </ol>
+  <p>Ejemplos que puedes copiar:</p>
   <ul>
     <li>«¡Hola! Aquí tienes la guía que pediste: [enlace]. ¿Me dejas tu email para enviarte la próxima?»</li>
     <li>«Estos son mis precios: [enlace]. Si quieres reservar, escríbeme por WhatsApp aquí abajo.»</li>
     <li>«Tu código es BIENVENIDA10. Vale hasta el domingo.»</li>
   </ul>
-
   <p>
-    Más detalle sobre disparadores y reglas en la guía de <a href="/respuesta-automatica-instagram"
-      >respuesta automática en Instagram</a
-    >.
+    Si quieres, añade una <strong>respuesta pública</strong> en el comentario («¡Te lo he mandado por privado!»). Kalmaa
+    va rotando varias frases para que no parezca un copia y pega.
   </p>
+
+  <h2>Paso 6. ¿Cómo la activo y la pruebo?</h2>
+  <ol>
+    <li>Revisa el resumen: palabra, dónde salta, mensaje y botón. Pulsa <strong>Activar</strong>.</li>
+    <li>Desde <strong>otra cuenta</strong> (la de un amigo o una secundaria), comenta la palabra en el post elegido.</li>
+    <li>Comprueba que llega el DM y que el botón abre lo que toca.</li>
+    <li>Si no llega, mira el diagnóstico de la automatización: te dice el motivo.</li>
+  </ol>
+
+  <h2>¿Por qué no salta mi mensaje automático?</h2>
+  <table>
+    <thead><tr><th>Lo que pasa</th><th>Por qué</th><th>Qué hacer</th></tr></thead>
+    <tbody>
+      <tr><td>Comentan y no llega nada</td><td>La palabra no coincide (otra palabra, con tilde, en una frase)</td><td>Usa una palabra corta y dila igual en el vídeo y en el pie</td></tr>
+      <tr><td>Solo funciona en un post</td><td>La automatización está en una publicación concreta</td><td>Cámbiala a «todas las publicaciones» si quieres que salte siempre</td></tr>
+      <tr><td>A una persona no le llega</td><td>Ya recibió una respuesta privada a ese comentario, o han pasado más de 7 días</td><td>Es una regla de Instagram: una respuesta privada por comentario</td></tr>
+      <tr><td>Llega con retraso en un Reel viral</td><td>Las respuestas van en cola para no pasar el límite de Instagram</td><td>Nada: salen todas, en orden</td></tr>
+    </tbody>
+  </table>
+
+  <h2>¿Puedo hacerlo más rápido con ChatGPT o Claude?</h2>
+  <p>
+    Sí. Si tienes Kalmaa conectado a <a href="/chatgpt-instagram">ChatGPT</a> o a <a href="/claude-instagram">Claude</a>,
+    basta con escribir lo que quieres:
+  </p>
+  <ul>
+    <li>«Si alguien comenta PRECIO en mis Reels, envíale mi tarifa y un botón a mi WhatsApp.»</li>
+    <li>«Crea una automatización: si comentan GUÍA en mi último Reel, envía este PDF y pide el email.»</li>
+    <li>«Pausa la automatización del sorteo, que ya ha terminado.»</li>
+  </ul>
+  <p>Tu IA crea la automatización con tus palabras y te enseña cómo queda.</p>
+
+  <h2>¿Y sin ninguna herramienta?</h2>
+  <p>
+    Instagram trae respuestas guardadas y preguntas frecuentes en el chat, y Meta Business Suite permite mensajes de
+    bienvenida, de ausencia y respuestas por palabra clave en los DMs. Sirven para no contestar lo mismo a mano, pero no
+    envían un DM a quien comenta un post o un Reel. Las diferencias, en
+    <a href="/respuesta-automatica-instagram">respuesta automática en Instagram</a>.
+  </p>
+
+  <h2>Lo que no se puede hacer</h2>
+  <ul>
+    <li>Enviar un mensaje a quien te empieza a seguir o a toda tu lista: Instagram no deja escribir primero.</li>
+    <li>Mensajes automáticos dentro de WhatsApp: el botón abre tu WhatsApp y la conversación sigue contigo.</li>
+    <li>Más de una respuesta privada al mismo comentario.</li>
+  </ul>
+
   <p>Empiezas gratis, sin tarjeta: mira los <a href="/precios">precios de Kalmaa</a>.</p>
   <p><a href={SITE.ctaHref}>Crea tu cuenta gratis y pon tu primer mensaje automático</a>.</p>
 </Article>

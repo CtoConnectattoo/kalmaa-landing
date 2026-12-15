@@ -1,4 +1,7 @@
+# kalmaa.io · Content Signals (https://contentsignals.org)
+# search: sí · respuestas de asistentes de IA con nuestro contenido: sí · entrenar modelos: no
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /api/
 

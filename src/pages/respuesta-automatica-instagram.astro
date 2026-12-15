@@ -1,11 +1,12 @@
 ---
 import Article from '../layouts/Article.astro';
+import Sources from '../components/Sources.astro';
 import { SITE } from '../data/site';
 
 const faqs = [
   {
     q: '¿Se puede poner una respuesta automática en Instagram gratis?',
-    a: 'Sí. Con el plan gratis de Kalmaa tienes 2 automatizaciones activas y hasta 1.000 DMs al mes, sin tarjeta.',
+    a: 'Sí. Instagram trae respuestas guardadas y preguntas frecuentes en el chat sin coste, pero no envían un DM cuando alguien comenta. Para eso necesitas una herramienta conectada a la API oficial; Kalmaa tiene plan gratis, sin tarjeta.',
   },
   {
     q: '¿La respuesta automática funciona en comentarios y en historias?',
@@ -19,54 +20,159 @@ const faqs = [
     q: '¿Mi cuenta corre riesgo?',
     a: 'Kalmaa usa la API oficial de Instagram, con el inicio de sesión oficial, y respeta sus límites: sin mensajes masivos y como mucho una respuesta privada por comentario.',
   },
+  {
+    q: '¿Qué diferencia hay entre respuesta automática y mensaje automático?',
+    a: 'Ninguna en la práctica: las dos expresiones se usan para el DM que Instagram envía solo cuando alguien comenta, responde a tu historia o te escribe una palabra clave.',
+  },
+  {
+    q: '¿Necesito saber de tecnología?',
+    a: 'No. Partes de una plantilla y cambias el texto, o se lo pides a ChatGPT o Claude con tus palabras. No hay que montar bloques ni flujos.',
+  },
+];
+
+const sources = [
+  { label: 'Respuestas privadas a comentarios (documentación de la plataforma de Instagram, Meta)', href: 'https://developers.facebook.com/docs/instagram-platform/private-replies' },
+  { label: 'Respuestas automáticas en la bandeja de entrada de Meta Business Suite (ayuda de Meta)', href: 'https://www.facebook.com/business/help/395965998733706' },
+  { label: 'Preguntas frecuentes en los mensajes de Instagram (servicio de ayuda de Instagram)', href: 'https://help.instagram.com/561062241952036/' },
 ];
 ---
 
 <Article
-  title="Respuesta automática en Instagram con plantillas | Kalmaa"
-  description="Cómo poner una respuesta automática en Instagram para comentarios, historias y DMs con palabra clave. Plantillas listas, gratis y dentro de las reglas."
-  eyebrow="Guía · Respuesta automática en Instagram"
-  h1="Respuesta automática en Instagram, en un minuto"
-  answer="Una respuesta automática en Instagram envía un DM a quien comenta una palabra clave en tu post o Reel, responde a tu historia o te escribe una palabra concreta. Con Kalmaa la activas desde una plantilla o pidiéndosela a ChatGPT o Claude, y funciona las 24 horas."
-  updated="2026-11-10"
+  title="Respuesta automática Instagram: qué es y opciones | Kalmaa"
+  description="Qué es una respuesta automática en Instagram, qué opciones tienes (nativa, ManyChat o Kalmaa), qué permite Instagram y qué plantillas funcionan."
+  eyebrow="Guía · Respuestas y mensajes automáticos en Instagram"
+  h1="Respuesta automática en Instagram: qué es y qué opciones tienes"
+  answer="Una respuesta automática en Instagram es un mensaje directo (DM) que sale solo cuando alguien comenta una palabra clave en tu post o Reel, responde a tu historia o te escribe una palabra concreta. Instagram trae respuestas guardadas y preguntas frecuentes, pero para enviar un DM a quien comenta hace falta una herramienta conectada a la API oficial, como ManyChat o Kalmaa. Con Kalmaa la activas desde una plantilla o pidiéndosela a ChatGPT o Claude, y funciona las 24 horas."
+  updated="2026-12-15"
+  published="2026-11-10"
   faqs={faqs}
+  crumb="Respuesta automática en Instagram"
 >
-  <h2>Los tres disparadores</h2>
+  <h2>¿Qué es una respuesta automática en Instagram?</h2>
+  <p>
+    Es un mensaje que tu cuenta envía sin que estés delante. Lo dispara algo que hace otra persona: comentar «PRECIO» en
+    tu último Reel, responder a una historia o escribirte «CITA» por DM. A cambio, recibe al momento lo que ha pedido: tu
+    tarifa, una guía en PDF, el enlace de inscripción o un botón para seguir la conversación en tu WhatsApp.
+  </p>
+  <p>
+    También lo vas a ver como <strong>mensajes automáticos de Instagram</strong>, «respuesta automática a comentarios»
+    o «DM automático». Hablan de lo mismo. Lo que cambia es <em>qué</em> lo dispara y <em>con qué</em> herramienta lo
+    montas.
+  </p>
+  <p>
+    Sirve sobre todo a quien publica para vender: creadores, coaches, nutricionistas, entrenadores, academias e
+    infoproductores. Un Reel que funciona trae cientos de comentarios en pocas horas, y contestarlos a mano uno por uno
+    no es posible. La respuesta automática hace que nadie se quede sin lo que pidió, y tú decides después con quién
+    hablar.
+  </p>
+
+  <h2>¿Qué tipos de mensajes automáticos de Instagram hay?</h2>
+  <p>Hay tres disparadores que cubren casi todos los casos:</p>
   <ul>
     <li>
       <strong>Comentario con palabra clave.</strong> Alguien comenta PRECIO en un post o Reel (o en todos) y recibe tu
-      DM. Además, puedes responder en público con un mensaje que va rotando.
+      DM. Además, puedes responder en público con un mensaje que va rotando, para que el resto vea que contestas.
     </li>
-    <li><strong>Respuesta a historia.</strong> Cada persona que responde a tu historia recibe su DM.</li>
-    <li><strong>Palabra clave en DM.</strong> Quien te escribe CITA, GUÍA o la palabra que elijas recibe la respuesta.</li>
+    <li>
+      <strong>Respuesta a historia.</strong> Cada persona que responde a tu historia recibe su DM. Encaja con sorteos,
+      promociones y «responde con un emoji y te lo mando».
+    </li>
+    <li>
+      <strong>Palabra clave en DM.</strong> Quien te escribe CITA, GUÍA o la palabra que elijas recibe la respuesta. Es la
+      que usas cuando pides en un vídeo «escríbeme GUÍA por privado».
+    </li>
   </ul>
+  <p>
+    Aparte están las herramientas de la propia bandeja de Instagram y de Meta Business Suite: mensaje de bienvenida,
+    mensaje de ausencia, respuestas guardadas y preguntas frecuentes que salen al abrir un chat contigo. Ayudan, pero
+    ninguna contesta a un comentario con un DM.
+  </p>
 
-  <h2>Qué puede llevar el mensaje</h2>
+  <h2>¿Qué opciones tienes para automatizar mensajes en Instagram?</h2>
+  <p>Resumido en una tabla, de lo más básico a lo más completo:</p>
+  <table>
+    <thead>
+      <tr><th></th><th>Instagram y Meta (nativo)</th><th>ManyChat</th><th>Kalmaa</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Comentario → DM</strong></td>
+        <td>No</td>
+        <td>Sí</td>
+        <td>Sí</td>
+      </tr>
+      <tr>
+        <td><strong>Respuesta a historia → DM</strong></td>
+        <td>No</td>
+        <td>Sí</td>
+        <td>Sí</td>
+      </tr>
+      <tr>
+        <td><strong>Palabra clave en DM</strong></td>
+        <td>Respuestas automáticas de Business Suite</td>
+        <td>Sí</td>
+        <td>Sí</td>
+      </tr>
+      <tr>
+        <td><strong>Cómo se monta</strong></td>
+        <td>Ajustes de la app o de Business Suite</td>
+        <td>Constructor de flujos con bloques</td>
+        <td>Plantilla en un minuto o pidiéndoselo a ChatGPT o Claude</td>
+      </tr>
+      <tr>
+        <td><strong>Cómo se cobra</strong></td>
+        <td>Gratis</td>
+        <td>Por contactos activos (<a href="/manychat-precio">ver precio de ManyChat</a>)</td>
+        <td>Plan gratis y precio fijo, sin pagar por contacto (<a href="/precios">ver precios</a>)</td>
+      </tr>
+      <tr>
+        <td><strong>Botón a tu WhatsApp</strong></td>
+        <td>Enlace en el perfil</td>
+        <td>Sí; el canal de WhatsApp va aparte</td>
+        <td>Sí, gratis, con un enlace wa.me</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Si solo quieres un mensaje de bienvenida en tus DMs, lo nativo basta. Si quieres que cada comentario de un Reel
+    reciba su DM, necesitas una herramienta conectada a la API de Instagram. Hay más opciones además de ManyChat y
+    Kalmaa: las comparamos en <a href="/alternativas">alternativas a ManyChat en español</a>.
+  </p>
+
+  <h2>¿Qué puede llevar el mensaje?</h2>
   <ul>
-    <li>Un botón con un enlace (tu web, tu catálogo, tu agenda) o un PDF.</li>
-    <li>Un botón a tu WhatsApp, gratis.</li>
-    <li>Una petición de email para guardar el contacto.</li>
+    <li><strong>Un botón con un enlace:</strong> tu web, tu catálogo, tu agenda o tu tienda.</li>
+    <li><strong>Un PDF</strong>, subido o por enlace: la guía, el menú, el programa del curso.</li>
+    <li><strong>Un botón a tu WhatsApp</strong>, gratis: el cliente sigue la conversación contigo con un clic.</li>
+    <li><strong>Una petición de email</strong> para guardar el contacto y escribirle después por correo.</li>
+    <li><strong>Una respuesta pública</strong> en el comentario, que va rotando para no repetir siempre lo mismo.</li>
   </ul>
-
   <p>
     Puedes activarlas desde el panel o pedírselo a tu IA. Mira cómo funciona con <a href="/chatgpt-instagram"
       >ChatGPT</a
     > y con <a href="/claude-instagram">Claude</a>.
   </p>
-  <h2>Plantillas para empezar</h2>
+
+  <h2>¿Qué plantillas funcionan mejor?</h2>
   <table>
-    <thead><tr><th>Palabra clave</th><th>Qué hace</th></tr></thead>
+    <thead><tr><th>Palabra clave</th><th>Qué hace</th><th>Para quién</th></tr></thead>
     <tbody>
-      <tr><td><strong>GUÍA</strong></td><td>Envía tu guía gratis y pide el email.</td></tr>
-      <tr><td><strong>PRECIO</strong></td><td>Responde con tu tarifa o tu catálogo.</td></tr>
-      <tr><td><strong>CLASE</strong></td><td>Envía el enlace de inscripción a tu webinar o clase.</td></tr>
-      <tr><td><strong>Respuesta a historia</strong></td><td>Sorteo o promoción.</td></tr>
-      <tr><td><strong>CÓDIGO</strong></td><td>Entrega un código de descuento.</td></tr>
-      <tr><td><strong>CITA</strong></td><td>Lleva al cliente a tu WhatsApp con un clic.</td></tr>
+      <tr><td><strong>GUÍA</strong></td><td>Envía tu guía gratis y pide el email.</td><td>Creadores e infoproductores</td></tr>
+      <tr><td><strong>PRECIO</strong></td><td>Responde con tu tarifa o tu catálogo.</td><td>Servicios y tiendas</td></tr>
+      <tr><td><strong>CLASE</strong></td><td>Envía el enlace de inscripción a tu webinar o clase.</td><td>Coaches y academias</td></tr>
+      <tr><td><strong>Respuesta a historia</strong></td><td>Sorteo o promoción.</td><td>Cualquier cuenta</td></tr>
+      <tr><td><strong>CÓDIGO</strong></td><td>Entrega un código de descuento.</td><td>Tiendas y cursos</td></tr>
+      <tr><td><strong>CITA</strong></td><td>Lleva al cliente a tu WhatsApp con un clic.</td><td>Nutricionistas, entrenadores, estética</td></tr>
     </tbody>
   </table>
+  <p>Tres ideas que repiten las cuentas que mejor lo usan:</p>
+  <ol>
+    <li><strong>Una palabra corta y fácil de escribir</strong>, dicha en el vídeo y escrita en pantalla.</li>
+    <li><strong>Un solo objetivo por mensaje</strong>: la guía, o el precio, o la cita. Si das tres botones, no pulsan ninguno.</li>
+    <li><strong>El siguiente paso claro</strong>: «escríbeme por WhatsApp aquí abajo» funciona mejor que «cualquier cosa, me dices».</li>
+  </ol>
 
-  <h2>Reglas de Instagram que conviene saber</h2>
+  <h2>¿Qué reglas pone Instagram?</h2>
   <ul>
     <li>Solo se puede responder a quien te ha comentado o escrito: no hay mensajes masivos ni a quien te sigue.</li>
     <li>Una respuesta privada por comentario, dentro de los 7 días siguientes.</li>
@@ -75,16 +181,39 @@ const faqs = [
       Si un Reel se hace viral, las respuestas se ponen en cola para no pasar del límite de Instagram (750 respuestas
       privadas por hora).
     </li>
+    <li>Hace falta una cuenta profesional (de empresa o de creador). Se cambia gratis en los ajustes.</li>
   </ul>
 
+  <h2>¿Qué no hace una respuesta automática (ni Kalmaa)?</h2>
+  <ul>
+    <li>No escribe primero ni envía mensajes a quien te sigue o a toda tu lista: Instagram no lo permite.</li>
+    <li>No envía mensajes automáticos dentro de WhatsApp: el botón abre tu WhatsApp y la conversación sigue contigo.</li>
+    <li>No garantiza ventas ni seguidores: hace que nadie se quede sin respuesta, lo demás depende de tu oferta.</li>
+    <li>Kalmaa no responde sola con IA todo el día: lo automático son las respuestas por palabra clave; tu IA contesta cuando se lo pides.</li>
+  </ul>
+
+  <h2>¿Cómo sabes si está funcionando?</h2>
+  <p>Mira tres números cada semana:</p>
+  <ul>
+    <li><strong>DMs enviados</strong> frente a comentarios con la palabra: si hay muchos menos, revisa la palabra clave.</li>
+    <li><strong>Clics en el botón</strong>: dicen si el mensaje interesa.</li>
+    <li><strong>Conversaciones en tu WhatsApp</strong> o emails captados: lo que de verdad te importa.</li>
+  </ul>
   <p>
-    ¿Quieres el paso a paso? Lee <a href="/como-poner-mensaje-automatico-instagram"
-      >cómo poner un mensaje automático en Instagram</a
-    >.
+    En Kalmaa los ves en el panel o se los preguntas a tu IA: «¿cuántos DMs ha enviado la automatización PRECIO esta
+    semana y cuántos han pulsado el botón?».
+  </p>
+
+  <h2>¿Cómo la pongo, paso a paso?</h2>
+  <p>
+    Está explicado con detalle, desde pasar la cuenta a profesional hasta probarla, en
+    <a href="/como-poner-mensaje-automatico-instagram">cómo poner un mensaje automático en Instagram</a>.
   </p>
   <p>
-    ¿Vienes de ManyChat? Mira la <a href="/alternativas/manychat">comparativa con ManyChat</a> o cuánto cuesta en
+    ¿Vienes de ManyChat? Mira la <a href="/alternativas/manychat">comparativa con ManyChat</a> o
     <a href="/precios">los precios de Kalmaa</a>: empiezas gratis, sin tarjeta.
   </p>
   <p><a href={SITE.ctaHref}>Crea tu cuenta gratis y activa tu primera respuesta automática</a>.</p>
+
+  <Sources sources={sources} note="Consultadas el 15 de diciembre de 2026. Las funciones de Instagram y de terceros pueden cambiar: revisa siempre su web oficial." />
 </Article>
