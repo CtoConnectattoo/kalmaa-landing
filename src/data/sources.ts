@@ -22,3 +22,11 @@ export const CHATFUEL_SOURCES = [
   { label: 'Canales de Chatfuel (centro de ayuda)', href: 'https://chatfuel.com/docs/getting-started/supported-channels' },
   { label: 'Chatfuel en Claude (chatfuel.com)', href: 'https://chatfuel.com/mcp/claude' },
 ];
+
+// Fuentes oficiales de SendPulse consultadas el 16 de diciembre de 2026.
+export const SENDPULSE_SOURCES = [
+  { label: 'Precios de chatbots de SendPulse (sendpulse.com)', href: 'https://sendpulse.com/latam/pricing/messengers' },
+  { label: 'Chatbot de Instagram de SendPulse (sendpulse.com)', href: 'https://sendpulse.com/latam/features/chatbot/instagram' },
+  { label: 'Servidor MCP de SendPulse (sendpulse.com)', href: 'https://sendpulse.com/latam/features/mcp' },
+  { label: 'Respuestas privadas a comentarios (documentación de Instagram, Meta)', href: 'https://developers.facebook.com/docs/instagram-platform/private-replies' },
+];

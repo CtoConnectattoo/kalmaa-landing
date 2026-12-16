@@ -1,0 +1,113 @@
+---
+import Article from '../../layouts/Article.astro';
+import Sources from '../../components/Sources.astro';
+import { SITE } from '../../data/site';
+import { SENDPULSE_SOURCES } from '../../data/sources';
+
+const faqs = [
+  {
+    q: '¿Qué es SendPulse?',
+    a: 'Una plataforma de marketing con email, SMS y chatbots para WhatsApp, Instagram, Facebook Messenger, Telegram, Viber y TikTok. Sus chatbots se montan con un constructor visual de flujos y plantillas.',
+  },
+  {
+    q: '¿SendPulse es gratis?',
+    a: 'Sus chatbots tienen un plan gratis con 3 chatbots, hasta 500 suscriptores y hasta 10.000 mensajes al mes entre todos. Los planes de pago empiezan en 9,60 $ al mes pagando el año y suben con el número de suscriptores.',
+  },
+  {
+    q: '¿SendPulse se conecta con ChatGPT o Claude?',
+    a: 'Sí. Tiene un servidor MCP que se añade en Claude o en clientes de OpenAI para consultar estadísticas, lanzar campañas o enviar mensajes a suscriptores concretos, y su plan Standard incluye integración de ChatGPT. Kalmaa también se conecta a tu ChatGPT o Claude, pero ahí es la forma principal de crear y gestionar tus respuestas automáticas.',
+  },
+  {
+    q: '¿Kalmaa sirve como alternativa a SendPulse?',
+    a: 'Para Instagram, sí: comentario, historia o DM con palabra clave → DM automático, paso gratis a tu WhatsApp y todo pidiéndoselo a tu IA, sin constructor de flujos. Si necesitas email, SMS o varios canales de chat en una sola herramienta, SendPulse cubre más.',
+  },
+  {
+    q: '¿Alguna de las dos envía mensajes masivos por Instagram?',
+    a: 'No. Instagram solo deja responder a quien te comenta o te escribe. Ni Kalmaa ni ninguna herramienta que use la API oficial puede escribir a quien no te ha escrito.',
+  },
+];
+
+const rows = [
+  ['Qué es', 'Plataforma de marketing: email, SMS y chatbots en varios canales', 'Respuestas automáticas en Instagram con tu ChatGPT o Claude'],
+  ['Plan gratis', '3 chatbots, 500 suscriptores y 10.000 mensajes al mes', 'Sí, sin tarjeta'],
+  ['Cómo se cobra', 'Desde 9,60 $/mes en anual (Standard); sube con los suscriptores', 'Precio fijo, sin pagar por contacto'],
+  ['Cómo se crea una automatización', 'Constructor visual de flujos y plantillas', 'Plantilla en un minuto o pidiéndoselo a tu IA, sin constructor'],
+  ['Comentario → DM en Instagram', 'Sí, también en directos y menciones en historias', 'Sí, en comentarios, respuestas a historias y DMs con palabra clave'],
+  ['ChatGPT y Claude', 'Servidor MCP para estadísticas, campañas y mensajes; integración de ChatGPT en Standard', 'Tu IA lee, responde, prioriza tu bandeja y crea automatizaciones'],
+  ['Paso a WhatsApp', 'Chatbot de WhatsApp con la API oficial (Meta cobra por mensaje)', 'Botón a tu WhatsApp de siempre, gratis'],
+  ['Canales', 'WhatsApp, Instagram, Messenger, Telegram, Viber, TikTok, chat web, email y SMS', 'Solo Instagram'],
+];
+---
+
+<Article
+  title="Alternativa a SendPulse para Instagram, con tu IA | Kalmaa"
+  description="Kalmaa vs. SendPulse para Instagram: plan gratis, precio, cómo se crean las automatizaciones, ChatGPT y Claude y paso a WhatsApp. Datos oficiales."
+  eyebrow="Comparativa · Alternativa a SendPulse"
+  h1="Alternativa a SendPulse para Instagram"
+  answer="SendPulse es una plataforma de marketing con email, SMS y chatbots para varios canales, que se montan con un constructor visual de flujos; sus chatbots tienen plan gratis hasta 500 suscriptores y el pago sube con los suscriptores. Si lo usas sobre todo para Instagram, Kalmaa cubre lo esencial sin constructor: comentario, historia o DM con palabra clave → DM automático, paso gratis a tu WhatsApp y todo pidiéndoselo a tu ChatGPT o Claude, con plan gratis y precio fijo."
+  updated="2026-12-16"
+  faqs={faqs}
+  crumb="Alternativa a SendPulse"
+>
+  <p>
+    <strong>Transparencia:</strong> Kalmaa es nuestra herramienta. Los datos de SendPulse salen de su web oficial,
+    consultada el 16 de diciembre de 2026 (enlaces al final).
+  </p>
+
+  <h2>¿En qué se diferencian Kalmaa y SendPulse?</h2>
+  <table>
+    <thead><tr><th></th><th>SendPulse</th><th>Kalmaa</th></tr></thead>
+    <tbody>
+      {
+        rows.map(([k, s, c]) => (
+          <tr>
+            <td><strong>{k}</strong></td>
+            <td>{s}</td>
+            <td>{c}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+  <p>
+    Precios de SendPulse en dólares, con pago anual y sin impuestos, según su web oficial. Su plan Pro empieza en
+    20 $/mes en anual. Los precios de Kalmaa están en <a href="/precios">precios</a>.
+  </p>
+
+  <h2>¿Cuándo elegir Kalmaa?</h2>
+  <ul>
+    <li>Tu canal principal es Instagram.</li>
+    <li>No quieres aprender un constructor de flujos: prefieres partir de una plantilla o pedírselo a tu IA.</li>
+    <li>
+      Ya usas <a href="/claude-instagram">Claude</a> o <a href="/chatgpt-instagram">ChatGPT</a> y quieres que lea tus
+      comentarios y DMs, te diga a quién contestar primero y deje las respuestas escritas.
+    </li>
+    <li>Quieres un precio que no suba cuando un Reel funciona y te escribe más gente.</li>
+    <li>Te basta con llevar al cliente a tu WhatsApp con un botón, sin la API de WhatsApp.</li>
+  </ul>
+
+  <h2>¿Cuándo seguir con SendPulse?</h2>
+  <ul>
+    <li>Además de chatbots, haces email marketing o SMS y lo quieres todo en una herramienta.</li>
+    <li>Necesitas chatbots en WhatsApp, Telegram, Viber, Messenger o TikTok, no solo en Instagram.</li>
+    <li>Quieres automatizar las respuestas en directos de Instagram o en menciones en historias.</li>
+    <li>Tienes pocos suscriptores y te cabe su plan gratis de 500.</li>
+  </ul>
+
+  <h2>¿Qué no hace ninguna de las dos?</h2>
+  <p>
+    Instagram solo deja responder a quien te comenta o te escribe: una respuesta privada por comentario y DMs dentro de
+    sus plazos. Ninguna herramienta oficial escribe a quien no te ha escrito ni envía mensajes masivos por Instagram.
+    Kalmaa, además, no funciona con TikTok ni envía mensajes dentro de WhatsApp: solo abre tu WhatsApp con un clic.
+  </p>
+
+  <p>
+    ¿Comparando más opciones? Mira las <a href="/alternativas">alternativas a ManyChat en español</a>, la comparativa
+    <a href="/alternativas/chatfuel">Kalmaa vs. Chatfuel</a> o la guía de
+    <a href="/respuesta-automatica-instagram">respuesta automática en Instagram</a>.
+  </p>
+
+  <p><a href={SITE.ctaHref}>Crea tu cuenta gratis y conecta tu Instagram</a>.</p>
+
+  <Sources sources={SENDPULSE_SOURCES} note="Consultadas el 16 de diciembre de 2026. Los precios de terceros pueden cambiar: revisa siempre su web oficial." />
+</Article>
