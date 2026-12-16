@@ -1,0 +1,2315 @@
+[
+  {
+    "query": "claude instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Conecta tu Instagram a Claude y crece sin parar",
+        "url": "https://josehernandezia.com/guias/conecta-instagram-claude",
+        "description": "Cómo conectar tu Instagram a Claude a través de Metricool, qué datos te da, 15 preguntas para copiar y los prompts que los convierten en guiones ..."
+      },
+      {
+        "position": 2,
+        "title": "conéctalo hoy y me cuentas 🔌",
+        "url": "https://www.instagram.com/reel/Dgx4yQxBaGA/",
+        "description": "Claude acaba de matar a Instagram Se llama Instagram Agent Skill y te maneja la cuenta en automático. Trae 13 skills: te escribe los guiones ..."
+      },
+      {
+        "position": 3,
+        "title": "Cómo hacer que Claude maneje tu Instagram - Focus",
+        "url": "https://recursos.focusagents.cloud/claude-instagram/",
+        "description": "Paso a paso en español para instalarle a Claude 13 herramientas gratis que revisan a tu competencia, escriben guiones, limpian lo que suena ..."
+      },
+      {
+        "position": 4,
+        "title": "Claude acaba de matar a Instagram. Ahora puedes ...",
+        "url": "https://www.instagram.com/reel/De-Z9OMgtAB/",
+        "description": ""
+      },
+      {
+        "position": 5,
+        "title": "13 skills de Claude para Instagram que hacen de community ...",
+        "url": "https://www.josemacanbe.com/es/blog/skills-claude-instagram-community-manager",
+        "description": "8 dic 2026 — ¿Qué son las 13 skills de Claude para Instagram? Son trece skills para Claude Code publicadas por Jake Schincariol en GitHub con licencia MIT."
+      },
+      {
+        "position": 6,
+        "title": "Claude maneja tu Instagram con 13 skills - Quantec Flow",
+        "url": "https://quantecflow.com/recursos/claude-maneja-instagram",
+        "description": "Claude para Instagram con 13 skills gratis que escriben guiones de reels, responden comentarios, califican tu perfil y planean la semana de ..."
+      },
+      {
+        "position": 7,
+        "title": "Comenta CLAUDE y te mando la guía completa para conectar ...",
+        "url": "https://www.instagram.com/reel/DfVbt8OB_x1/",
+        "description": ""
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "claude instagram\nPuedes usar Claude en Instagram tanto para seguir su cuenta oficial ( [Inicio del resaltado] @claudeai [Fin del resaltado] ) como para conectar tu cuenta de creador o empresa y analizar métricas, redactar copies o programar contenido mediante conectores MCP.⁠tododeia+3\n1. Cuenta oficial de Claude en Instagram\n- En @claudeai Anthropic comparte novedades, reels y flujos de trabajo (como Claude Code, conectores y casos de uso).⁠Instagram\n2. Conectar tu Instagram a Claude (vía MCP / conectores)\nLas cuentas personales no suelen exponer métricas ni publicación vía API, por lo que normalmente necesitas una cuenta de creador o empresa:⁠Instagram·Migue Baena | Inteligencia Artificial | ChatGPT | IA Tips+2\n- Conector en directorio (ej. Metricool): en Claude ve a Personalizar > Conectores, busca el integrador compatible (como Metricool), inicia sesión y autoriza el acceso para consultar alcance, mejores horas y programar publicaciones.⁠Metricool\n- MCP o puente de datos (ej. Porter, Composio, Zernio): añades la URL/conector MCP correspondiente para consultar datos bajo demanda, revisar comentarios o preparar calendarios sin exportar capturas a mano.⁠Instagram·Migue Baena | Inteligencia Artificial | ChatGPT | IA Tips+2\n- Extensión de navegador / flujos manuales: útiles para revisar piezas o borradores, aunque conviene limitar permisos y evitar automatizaciones agresivas que comprometan tu cuenta.\n3. Qué suele rendir mejor en la práctica\n- Análisis y estrategia: detectar patrones entre tus Reels o carruseles con mayor alcance y proponer ganchos o calendarios.\n- Producción asistida: guiones, reescritura de biografía y respuestas base, manteniendo siempre revisión humana antes de publicar.⁠Instagram·IAEmpresa | IA para captar clientes+4\nSi me indicas:\n- Tu objetivo (analizar métricas, programar posts, escribir guiones o seguir novedades)\n- Tipo de cuenta (personal, creador o empresa)\n- Herramientas que ya usas (por ejemplo, Metricool o Claude Code)\nTe indico el camino más sencillo y seguro para configurarlo.",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/DeSWLSRsmLt/?hl=es",
+          "title": "La IA de Claude ya puede gestionar tu Instagram 🤯 13 skills gratis ...",
+          "description": "La IA de Claude ofrece 13 habilidades gratuitas para gestionar cuentas de Instagram, cada una con una función específica. Estas ha..."
+        },
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1tqu6s9/has_anyone_connected_claude_to_instagram_for_reel/?tl=es-es",
+          "title": "¿Alguien ha conectado Claude a Instagram para el análisis de reels y la estrategia de contenidos? : r/ClaudeAI",
+          "description": "¡Gracias por los comentarios! Cuéntanos más sobre por qué este contenido no es útil. ... Sección de comentarios. ... Cómo conectar..."
+        },
+        {
+          "url": "https://portermetrics.com/es/tutorial/claude/chat-instagram/",
+          "title": "4 formas de conectar Instagram a Claude en 2026 (sin riesgo de ...",
+          "description": "Conectar Instagram con Claude mediante MCP. Para este tutorial usaremos el método MCP. Aquí tienes una breve explicación de qué es..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/Detyk-OiS_w/?hl=es",
+          "title": "¡Conecta Claude con Instagram y analiza tu contenido usando IA! 😱 ...",
+          "description": "Es posible conectar Claude a Instagram utilizando Composio como intermediario, incluso si el conector no aparece en la lista. Para..."
+        },
+        {
+          "url": "https://www.tododeia.com/community/conectar-claude-instagram",
+          "title": "Conectar Claude a Instagram · el conector personalizado que sí existe | tododeia",
+          "description": "Un puente no es un conector más * Claude ya sabe hablar con servidores de fuera; lo trae de fábrica. * Instagram ya tiene quien lo..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DevMyX4CFcz/?hl=es",
+          "title": "13 skills para Claude que te escriben, analizan y planifican el contenido. Tú ...",
+          "description": "Instagram Agent Skill se ha convertido en un equipo de contenido gratuito para Instagram. Esta herramienta ofrece 13 habilidades d..."
+        },
+        {
+          "url": "https://metricool.com/es/conectar-claude-con-instagram/",
+          "title": "Cómo Conectar Claude a Instagram con Metricool",
+          "description": "[Nuevo] Analizamos 317 millones de publicaciones para que planifiques 2027 con datos → * Data Studio. Integraciones de IA. Metrico..."
+        },
+        {
+          "url": "https://www.instagram.com/claudeai/reels/",
+          "title": "Claude by Anthropic (@claudeai) • Instagram photos and videos",
+          "description": "Claude by Anthropic (@claudeai): 453 posts, 2.7M followers; built by @anthropicai on claude.ai, desktop, and mobile. Models: Claud..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DfiF501pMqn/",
+          "title": "Ahora puedes conectar Claude directo con tu ...",
+          "description": "Ahora es posible conectar Claude directamente con una cuenta de Instagram. Esta conexión permite que Claude analice todas las publ..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo activar Claude en Instagram?",
+      "¿Cuál es la IA de Instagram?",
+      "¿Qué IA supera a Claude?",
+      "¿Cómo activar la IA de Instagram?"
+    ],
+    "relatedQueries": []
+  },
+  {
+    "query": "chatgpt instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "ChatGPT (@chatgpt) • Instagram photos and videos",
+        "url": "https://www.instagram.com/chatgpt/?hl=es",
+        "description": "you can order custom gifts with designs you. A few ..."
+      },
+      {
+        "position": 2,
+        "title": "How to Use ChatGPT on Instagram",
+        "url": "https://www.youtube.com/watch?v=wzIH_OAhb7g",
+        "description": ""
+      },
+      {
+        "position": 3,
+        "title": "ChatGPT India (@chatgptindia)",
+        "url": "https://www.instagram.com/chatgptindia/?hl=es",
+        "description": "341K followers · 7 following · 947 posts · @chatgptindia: “Pack your bags, we are going Skydiving”"
+      },
+      {
+        "position": 4,
+        "title": "Instagram a ChatGPT 2026: 4 formas gratis, sin baneo",
+        "url": "https://portermetrics.com/es/tutorial/chatgpt/instagram-chatgpt/",
+        "description": "Listo para chatear con tu Instagram? Abre ChatGPT, agrega el conector de Porter y haz tu primera pregunta. Si aún no tienes Porter, empieza una ..."
+      },
+      {
+        "position": 5,
+        "title": "Cómo Conectar ChatGPT con Instagram con Metricool",
+        "url": "https://metricool.com/es/conectar-instagram-con-chatgpt/",
+        "description": "Conecta Instagram con ChatGPT a través de Metricool para analizar métricas, encontrar patrones en tu contenido y programar publicaciones."
+      },
+      {
+        "position": 6,
+        "title": "How to install CHATGPT on your Instagram and Facebook to ...",
+        "url": "https://www.youtube.com/watch?v=UlNNhSBCJcM",
+        "description": ""
+      },
+      {
+        "position": 7,
+        "title": "Connect Instagram to ChatGPT (Plugin)",
+        "url": "https://windsor.ai/connect/instagram-to-chatgpt-integration/",
+        "description": "Connect Instagram to ChatGPT with the Windsor.ai plugin: ask about posts, Reels, Stories and followers, and publish posts or reply to ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Puedes usar ChatGPT para Instagram de dos formas principales:  [Inicio del resaltado] crear contenido manualmente o conectar tu cuenta mediante conectores y servidores MCP para analizar métricas y automatizar tareas [Fin del resaltado] .\n1. Crear y planificar contenido\n- Ideas y calendarios: Pídele calendarios semanales de Reels, posts o historias adaptados a tu nicho y audiencia.\n- Textos y guiones: Genera hooks, guiones para vídeos, pies de foto (captions) y hashtags.\n- Consejo práctico: Usa chats distintos para lluvia de ideas y para redactar textos finales así mantienes el orden.\n2. Conectar tu cuenta de Instagram a ChatGPT\nPara cuentas de empresa o creador, puedes enlazar Instagram con ChatGPT usando integraciones o conectores MCP (como Metricool, Windsor.ai o Porter Metrics):\n- Analítica: Consulta alcance, guardados, compartidos, crecimiento o qué formatos (Reels, carruseles, imágenes) rinden mejor.\n- Gestión y programación: Según la herramienta elegida, puedes preparar publicaciones, responder comentarios o programar contenido.\n¿Qué quieres hacer exactamente con ChatGPT e Instagram?\nCrear contenido (ideas, guiones, copys)Conectar tu cuenta para métricas o programaciónBuscar la cuenta oficial de ChatGPT en Instagram\nDime tu objetivo para darte los pasos o ejemplos concretos que necesitas.",
+      "sources": []
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo activar la IA en Instagram?",
+      "¿Cómo saber quién no te sigue en Instagram con ChatGPT?",
+      "¿Cómo usar IA en un chat de Instagram?",
+      "¿Qué hace la IA de Instagram?"
+    ],
+    "relatedQueries": [
+      "ChatGPT Instagram trend",
+      "ChatGPT Instagram unfollowers",
+      "ChatGPT Instagram post Generator",
+      "ChatGPT tricks Instagram",
+      "ChatGPT Instagram followers prompt",
+      "ChatGPT Instagram prompts",
+      "ChatGPT app",
+      "ChatGPT India login",
+      "ChatGPT Instagram trend",
+      "ChatGPT Instagram unfollowers",
+      "ChatGPT Instagram post Generator",
+      "ChatGPT tricks Instagram",
+      "ChatGPT Instagram followers prompt",
+      "ChatGPT Instagram prompts",
+      "ChatGPT app",
+      "ChatGPT India login"
+    ]
+  },
+  {
+    "query": "auto dm instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "10 maneras de usar la automatización de mensajes ...",
+        "url": "https://www.interakt.shop/es/blog/ways-to-use-instagram-dm-automation-to-boost-sales/",
+        "description": "La automatización de DM de Instagram es una herramienta poderosa para generar y calificar clientes potenciales sin intervención humana."
+      },
+      {
+        "position": 2,
+        "title": "How it works - Talkspike",
+        "url": "https://talkspike.com/how-it-works",
+        "description": ""
+      },
+      {
+        "position": 3,
+        "title": "Guía Paso a Paso para Automatizar Tus Respuestas de ...",
+        "url": "https://igdm.me/es/blog/step-by-step-guide-to-automate-your-instagram-replies",
+        "description": "Paso 1: Elige la Herramienta de Automatización Adecuada · Paso 2: Conecta Tu Cuenta de Instagram · Paso 3: Define Tus Disparadores de Auto-Respuesta · Paso 4: Crea ..."
+      },
+      {
+        "position": 4,
+        "title": "Automatización de DM de Instagram para community ...",
+        "url": "https://chat.simpliers.com/es/blog/automatizacion-de-dm-de-instagram-para-community-managers",
+        "description": "Una guía probada en el terreno para usar la automatización de DM de Instagram, resolver respuestas repetitivas, llevar varias cuentas a la ..."
+      },
+      {
+        "position": 5,
+        "title": "Automatizar tareas con Instagram DM y comentarios",
+        "url": "https://botize.com/es/app/instagram_messaging",
+        "description": "Conecta Instagram DM y comentarios con más de 200 apps y deja que las tareas se hagan solas. Describe lo que quieres y Botize lo construye. Sin código. Responde ..."
+      },
+      {
+        "position": 6,
+        "title": "Automatización de DMs de Instagram para agencias",
+        "url": "https://replyatlas.com/es/for/agencies",
+        "description": "Automatización de comentario a DM para cada cliente que manejas. Ofrece automatización de DMs con resultados medibles como servicio."
+      },
+      {
+        "position": 7,
+        "title": "Enviar DMs automáticos a comentarios con la ...",
+        "url": "https://simpliers.com/es/chat",
+        "description": "La automatización de DM de Instagram es un sistema que permite responder en segundos, con mensajes y contenidos preparados de antemano, las preguntas y ..."
+      },
+      {
+        "position": 8,
+        "title": "Automatización de DM en Instagram: qué está permitido y ...",
+        "url": "https://nicochat.com/es/blog/automatizacion-dm-instagram-permitido-vs-prohibido",
+        "description": "6 ago 2026 — Principio general: la automatización de DM está permitida como RESPUESTA a una acción del usuario, mediante la API oficial de Meta. El mensaje ..."
+      },
+      {
+        "position": 9,
+        "title": "How to Automate Instagram Direct Messages | Mass DM ...",
+        "url": "https://www.youtube.com/watch?v=NUaZ2l2RAlE",
+        "description": ""
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "auto dm instagram\nLa automatización de DM en Instagram (auto DM)  [Inicio del resaltado] envía respuestas o recursos por mensaje privado de forma automática cuando un usuario interactúa con tu cuenta [Fin del resaltado] , siempre que uses la API oficial de Meta y no envíes spam en frío.\nDisparadores habituales\n- Comentarios en posts o reels: el clásico «comenta LINK y te lo mando por privado».\n- Palabras clave en DM: respuestas guiadas ante consultas frecuentes.\n- Historias o anuncios: respuestas a menciones, reacciones o clics en Enviar mensaje.\n- Captación de leads: pedir correo, teléfono o segmentar intereses dentro del flujo.\nOpciones para configurarlo\n- Programación nativa en chat: si solo necesitas enviar un mensaje puntual a una hora concreta, entra en el chat, escribe el texto, mantén pulsado el botón de enviar y elige Programar mensaje.\n- Plataformas con API oficial: herramientas como Manychat o Botize permiten crear flujos visuales y conectar comentarios con DMs sin programar.\nQué evitar\n- Evita extensiones, scripts o apps paralelas que simulan sesiones iniciadas o hacen DM masivo en frío: incumplen las normas de Meta y arriesgan la cuenta. Si necesitas revisar qué entra dentro de las políticas, consulta la guía sobre automatización de DM permitida vs. prohibida en NicoChat.\nSi buscas una alternativa a los flujos típicos para filtrar interacciones antes de mandar enlaces, mira este tutorial:\nSi me cuentas:\n- Tu objetivo principal (enviar enlaces de reels, captar leads, atención al cliente)\n- El tipo de cuenta (creador, tienda, agencia)\nTe recomiendo un flujo concreto y qué herramienta encaja mejor.",
+      "sources": [
+        {
+          "url": "https://nicochat.com/es/blog/automatizacion-dm-instagram-permitido-vs-prohibido",
+          "title": "Automatización de DM en Instagram: qué está permitido y qué ...",
+          "description": "Todo lo que simula a un usuario con sesión iniciada, como extensiones y apps paralelas, viola las Condiciones de Uso y pone tu cue..."
+        },
+        {
+          "url": "https://botize.com/es/app/instagram_messaging",
+          "title": "Automatizar tareas con Instagram DM y comentarios - Botize",
+          "description": "Automatiza tareas con Instagram DM y comentarios. Conecta Instagram DM y comentarios con más de 200 apps y deja que las tareas se ..."
+        },
+        {
+          "url": "https://simpliers.com/es/chat",
+          "title": "Enviar DMs automáticos a comentarios con la automatización ...",
+          "description": "¿Qué es la automatización de DM en Instagram? La automatización de DM de Instagram es un sistema que permite responder en segundos..."
+        },
+        {
+          "url": "https://www.interakt.shop/es/blog/ways-to-use-instagram-dm-automation-to-boost-sales/",
+          "title": "10 maneras de usar la automatización de mensajes directos ...",
+          "description": "La automatización de DM de Instagram es una herramienta poderosa para generar y calificar clientes potenciales sin intervención hu..."
+        },
+        {
+          "url": "https://mailrelay.com/es/blog/2026/05/21/que-es-manychat/",
+          "title": "¿Qué es Manychat? Para qué sirve, cómo funciona y precios",
+          "description": "Manychat es una plataforma que automatiza conversaciones en Instagram, WhatsApp, Facebook Messenger y TikTok sin necesidad de prog..."
+        },
+        {
+          "url": "https://metricool.com/es/automatizar-mensajes-instagram/",
+          "title": "Cómo Enviar Mensajes Automáticos en Instagram - Metricool",
+          "description": "Para programar un DM en Instagram sigue estos pasos: * Ve al chat donde quieres programar el mensaje y escríbelo. * Deja pulsado e..."
+        },
+        {
+          "url": "https://igdm.me/es/blog/step-by-step-guide-to-automate-your-instagram-replies",
+          "title": "Guía Paso a Paso para Automatizar Tus Respuestas de ...",
+          "description": "Paso 1: Elige la Herramienta de Automatización Adecuada. Antes de comenzar, investiga y selecciona una herramienta de automatizaci..."
+        },
+        {
+          "url": "https://www.facebook.com/help/instagram/3738724653058102?locale=es_ES",
+          "title": "Programar un mensaje en un chat de Instagram - Facebook",
+          "description": "Programar un mensaje * Toca Mensajes en la parte inferior. * Toca una conversación en tu bandeja de entrada. * Toca Mensaje… en la..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo automatizar DM en Instagram?",
+      "¿Cómo poner un auto mensaje en Instagram?",
+      "¿Cómo activar el DM en Instagram?",
+      "¿Qué es el DM en IG?"
+    ],
+    "relatedQueries": []
+  },
+  {
+    "query": "como poner mensaje automatico en instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Cómo activar la autodestrucción de los mensajes en ...",
+        "url": "https://creapublicidadonline.es/blog/como-activar-la-autodestruccion-de-los-mensajes-en-instagram",
+        "description": "Una vez hayas capturado o elegido el contenido temporal a enviar te encontrarás con la posibilidad de seleccionar \"ver una sola vez\" si quieres ..."
+      },
+      {
+        "position": 2,
+        "title": "Mensaje privado automático al comentar en Instagram",
+        "url": "https://iaempresa.com/guias/automatizar-comentarios-instagram",
+        "description": "Cómo enviar un DM automático cuando comentan tu post o reel: las reglas de Meta, la opción gratis y ManyChat paso a paso con un flujo real."
+      },
+      {
+        "position": 3,
+        "title": "automatizar comentarios en Instagram con palabras clave",
+        "url": "https://alfredoguia.com/recursos/automatizar-comentarios-instagram/?srsltid=AY6E9616VQef6XSc_WuwzqJgUpAZR8rfLFtuTLiDNz9-SWJwdQ6qy3_0",
+        "description": "Aprende a automatizar comentarios en Instagram con palabras clave y convierte cada interacción en una conversación seguida desde tu CRM."
+      },
+      {
+        "position": 4,
+        "title": "Cómo configurar una respuesta automática en Instagram",
+        "url": "https://www.reddit.com/r/combin/comments/o4sc8k/how_to_set_up_auto_reply_on_instagram_direct/?tl=es-es",
+        "description": "Para hacerlo, ve a Configuración de la cuenta, entra en la sección «Privacidad - Mensajes» y activa abajo la opción Permitir acceso a los ..."
+      },
+      {
+        "position": 5,
+        "title": "Cómo programar un mensaje directo en Instagram sin ...",
+        "url": "https://mozoiloirratia.eus/como-programar-un-mensaje-directo-en-instagram-sin-utilizar-apps-de-terceros/",
+        "description": "La opción para programar envíos está activada por defecto. Para utilizarla, basta con abrir una conversación, escribir el texto deseado y mantener presionado el ..."
+      },
+      {
+        "position": 6,
+        "title": "Cómo responder automáticamente a los mensajes directos ...",
+        "url": "https://noticias.compudemano.com/discusion/como-responder-automaticamente-a-los-mensajes-directos-en-instagram.263158/",
+        "description": "Vamos a daros a conocer a AutoResponder for Instagram, una app que se encarga de automatizar las respuestas a todos los mensajes directos o DM ..."
+      },
+      {
+        "position": 7,
+        "title": "¿Cómo crear automatizaciones para tus comentarios?",
+        "url": "https://ayuda.mastershop.com/es/article/como-crear-automatizaciones-para-tus-comentarios-y-tus-lives-de-instagram-h4u3ri/",
+        "description": "1 dic 2026 — En este artículo te mostramos cómo crear automatizaciones para tus comentarios y tus lives de Instagram: responder, llevar a mensaje privado, ..."
+      },
+      {
+        "position": 8,
+        "title": "¿Cómo configuro mensajes automáticos en Instagram?",
+        "url": "https://es.quora.com/C%C3%B3mo-configuro-mensajes-autom%C3%A1ticos-en-Instagram",
+        "description": "Con una herramienta como manychat puedes automatizar mensajes y respuestas para posts específicos o todos en general. Puedes establecer menús de ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Para poner mensajes automáticos en Instagram  [Inicio del resaltado] necesitas tener una cuenta profesional (de empresa o creador). Puedes configurarlos desde la app, desde Meta Business Suite o con herramientas externas [Fin del resaltado] .\n1. Desde la app de Instagram (preguntas frecuentes y respuestas guardadas)\n- Preguntas frecuentes: ve a tu perfil, toca el menú ☰ > Configuración y privacidad > Controles y herramientas para creadores (o Herramientas profesionales) > Preguntas frecuentes. Añade preguntas comunes y su respuesta automática para que aparezcan como botones al iniciar un chat.\n- Respuestas guardadas (atajos): dentro de un chat, crea un atajo con una palabra clave para insertar un texto largo al instante cuando la escribas.\n2. Con Meta Business Suite (respuestas instantáneas y ausencia)\nEs ideal para responder nada más recibir un mensaje o indicar que estás fuera de horario.\n- Vincula tu cuenta profesional de Instagram a una página de Facebook y entra en Meta Business Suite.\n- Ve a Bandeja de entrada > Automatizaciones.\n- Activa Respuesta instantánea o Mensaje de ausencia, selecciona Instagram, escribe el texto y define los horarios si aplica.\n3. Programar un mensaje puntual\nSi solo quieres que un mensaje privado salga a una hora concreta, escríbelo en el chat, deja pulsado el botón de enviar y elige la fecha y hora.\nPara automatizaciones más avanzadas (como enviar enlaces al comentar una publicación o crear flujos), puedes revisar guías como las de Metricool o Respond.io.\nEstos vídeos te muestran paso a paso cómo activar respuestas automáticas y programar mensajes en Instagram:\nSi quieres que te dé pasos más concretos o ejemplos de texto, dime:\n- Tu tipo de cuenta (personal, creador o empresa)\n- Qué quieres automatizar (saludo inicial, ausencia, dudas frecuentes o respuestas a comentarios)",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=4b9IwlpBefI",
+          "title": "How to set up AUTOMATED MESSAGES on INSTAGRAM",
+          "description": "Instagram ha habilitado funciones de mensajería para mejorar los tiempos de respuesta con seguidores y clientes potenciales. Estas..."
+        },
+        {
+          "url": "https://hibotchat.com/respuesta-automatica-instagram-como-activarla-y-automatizar-toda-la-atencion-desde-un-solo-lugar/",
+          "title": "Respuesta automática Instagram: cómo activar y automatizarla - HiBot",
+          "description": "Respuesta automática Instagram: cómo activarla y automatizar toda la atención desde un solo lugar. ... Por esto, vender desde Inst..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DP_xtDagZ81/?hl=es",
+          "title": "Te muestro como poner Mensajes Automáticos en Instagram",
+          "description": "Para configurar mensajes automáticos en Instagram, se debe acceder a una página específica y dirigirse al menú de la izquierda, do..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xXFR4WdS2_o&t=5",
+          "title": "HOW TO ACTIVATE AUTOMATIC REPLIES ON INSTAGRAM",
+          "description": "Para activar las respuestas automáticas en Instagram, se necesita una cuenta profesional, ya sea de creador o de empresa. Se verif..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DQRoUF7EXz4/?hl=es",
+          "title": "¿Querés ahorrar tiempo respondiendo los mismos ...",
+          "description": "Existen dos maneras de activar respuestas automáticas en Instagram. Una forma es a través de Meta Business Suite, donde se debe ac..."
+        },
+        {
+          "url": "https://respond.io/es/blog/instagram-auto-reply",
+          "title": "Respuesta automática de Instagram: Tu guía práctica - Respond.io",
+          "description": "Respuesta automática de Instagram: Tu guía práctica. * Capturar desde anuncios. * Captura de redes sociales. * Captura de sitio we..."
+        },
+        {
+          "url": "https://metricool.com/es/automatizar-mensajes-instagram/",
+          "title": "Cómo Enviar Mensajes Automáticos en Instagram - Metricool",
+          "description": "[Nuevo] Analizamos 317 millones de publicaciones para que planifiques 2027 con datos → * Data Studio. Integraciones de IA. Metrico..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DUWbQjfEr44/?hl=es",
+          "title": "Cómo poner respuestas automáticas en Instagram 😎 Si querés aprender a ...",
+          "description": "Para tener respuestas guardadas en Instagram para mensajes privados, se debe acceder a un mensaje privado y seleccionar el símbolo..."
+        },
+        {
+          "url": "https://cincodias.elpais.com/smartlife/lifestyle/2024-12-17/como-programar-mensajes-instagram.html",
+          "title": "Cómo programar un mensaje privado en Instagram para que llegue cuando tú quieras | Lifestyle | SmartLife | Cinco Días",
+          "description": "Instagram permite programar mensajes directos (DM) y automatizarlos. Requisitos: Cuentas profesionales (empresa o creador), y solo..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DdKVAPDjf8I/",
+          "title": "✅ CÓMO CONFIGURAR RESPUESTAS AUTOMÁTICAS en ...",
+          "description": "Se puede configurar respuestas rápidas en Instagram en menos de un minuto. Esta función permite escribir una palabra clave o atajo..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo poner un mensaje de respuesta automática?",
+      "¿Cómo programar el envío de un mensaje en Instagram?",
+      "¿Cómo automatizar DM en Instagram?",
+      "¿Cómo puedo configurar un mensaje automático en Instagram para mi empresa?"
+    ],
+    "relatedQueries": []
+  },
+  {
+    "query": "mcp instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Instagram MCP server — 23 tools for the Graph API. Posts ...",
+        "url": "https://github.com/mcpware/instagram-mcp",
+        "description": "A Model Context Protocol (MCP) server that provides seamless integration with Instagram's Graph API, enabling AI applications to interact with Instagram ..."
+      },
+      {
+        "position": 2,
+        "title": "Instagram Servidores MCP",
+        "url": "https://mcpmarket.com/es/businesses/instagram",
+        "description": "Descubre servidores MCP que conectan clientes MCP como Claude y Cursor con tus herramientas favoritas. Explora MCP Market para empezar. Explorar. Búsqueda MCP ..."
+      },
+      {
+        "position": 3,
+        "title": "Instagram MCP Server for AI Agents",
+        "url": "https://composio.dev/toolkits/instagram",
+        "description": "With Composio, you connect Instagram once and then use it across different AI assistants without setting it up separately in each one. Connect your apps to ..."
+      },
+      {
+        "position": 4,
+        "title": "Instagram MCP Server",
+        "url": "https://mcpservers.org/servers/aleemhaider/instagram-mcp",
+        "description": "Setup · 1. Create a Meta App · 2. Link an Instagram Business/Creator account · 3. Get the required permissions · 4. Mint a long-lived Page token · 5. Configure ..."
+      },
+      {
+        "position": 5,
+        "title": "Construí un MCP de Instagram (Open Source)",
+        "url": "https://www.reddit.com/r/mcp/comments/1lyq2m6/i_built_an_instagram_mcp_open_source/?tl=es-419",
+        "description": ""
+      },
+      {
+        "position": 6,
+        "title": "jlbadano/ig-mcp: A production-ready Model Context ...",
+        "url": "https://github.com/jlbadano/ig-mcp",
+        "description": "A Model Context Protocol (MCP) server that provides seamless integration with Instagram's Graph API, enabling AI applications to interact with Instagram ..."
+      },
+      {
+        "position": 7,
+        "title": "Instagram MCP Server — Easy Connect",
+        "url": "https://www.gumloop.com/connectors/instagram-mcp",
+        "description": "The Instagram MCP server gives AI agents access to public Instagram data. We're talking Instagram posts, reels, hashtags, comments, follower counts, Instagram ..."
+      },
+      {
+        "position": 8,
+        "title": "Servidor MCP de Instagram - Bright Data",
+        "url": "https://brightdata.es/ai/mcp-server/instagram",
+        "description": "Un MCP para la web. Bright Data MCP para Instagram te permite extraer solo contenidos públicos de Instagram, historias, «reels», «hashtags» y comentarios, pero ..."
+      },
+      {
+        "position": 9,
+        "title": "Instagram MCP Server for Claude & ChatGPT (2026)",
+        "url": "https://www.inro.social/blog/mcp-for-instagram",
+        "description": "Inrō's MCP server connects Claude and ChatGPT to your Instagram. Analyze what content performs, query DMs and campaigns, run automations in plain language."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Un Instagram MCP (Model Context Protocol)  [Inicio del resaltado] es un servidor o conector que permite a asistentes de IA (como Claude, ChatGPT o Cursor) interactuar con Instagram [Fin del resaltado] : consultar métricas, publicar contenido, gestionar comentarios o leer y enviar mensajes directos (DM).\nQué suelen hacer\n- Publicación y gestión: crear posts, carruseles, reels o historias y revisar el estado del contenido.\n- Métricas (Insights): consultar alcance, interacciones, seguidores o rendimiento de hashtags y publicaciones.\n- Mensajes y comunidad: leer o responder DMs y comentarios en cuentas de negocio o creadores.\nOpciones principales\n- Código abierto (Graph API): proyectos como GitHub - ig-mcp o GitHub - instagram-mcp se conectan a la API oficial de Meta y se ejecutan en local o mediante npx. Requieren configurar una app de Meta, tokens y permisos (como Advanced Access para DMs).\n- Alojados / gestionados: plataformas como Composio o herramientas enfocadas en automatización y analítica (como Inrō, Adzviser o InvisibleAPI) simplifican la autenticación y el despliegue sin gestionar todo el entorno a mano.\n- Basados en sesión de navegador: algunos servidores consultan perfiles públicos usando una sesión activa del navegador, aunque implican más fragilidad y riesgos frente a cambios o bloqueos de la plataforma.\nSi me cuentas qué quieres hacer (publicar, ver métricas, responder DMs o investigar perfiles), qué cliente de IA vas a usar y si prefieres autohospedarlo o usar un servicio gestionado, te indico la opción y los pasos que mejor encajan contigo.",
+      "sources": [
+        {
+          "url": "https://github.com/mcpware/instagram-mcp",
+          "title": "GitHub - mcpware/instagram-mcp: Instagram MCP server — 23 tools for the Graph API. Posts, comments, DMs, stories, hashtags, reels, carousels, analytics. npx @mcpware/instagram-mcp · GitHub",
+          "description": "Repository navigation * Code. * Projects. ... instagram-mcp * Fork25. * Star106 (106)You must be signed in to star a repository. ."
+        },
+        {
+          "url": "https://github.com/jlbadano/ig-mcp",
+          "title": "jlbadano/ig-mcp: A production-ready Model Context Protocol ... - GitHub",
+          "description": "Repository navigation * Code. * Issues. * Discussions. * Actions. * Projects. ... ig-mcp * Fork71. * Star214 (214)You must be sign..."
+        },
+        {
+          "url": "https://composio.dev/toolkits/instagram",
+          "title": "Instagram MCP Server for AI Agents | Composio",
+          "description": "Instagram MCP Server by Composio: Hosted MCP and direct API integration with 33 tools for Claude, Cursor, ChatGPT, and other AI fr..."
+        },
+        {
+          "url": "https://www.gumloop.com/connectors/instagram-mcp",
+          "title": "Instagram MCP Server — Easy Connect - Gumloop",
+          "description": "The Instagram MCP server gives AI agents access to public Instagram data. We're talking Instagram posts, reels, hashtags, comments..."
+        },
+        {
+          "url": "https://mcp.so/servers/instagram-server-next-mcp",
+          "title": "Instagram MCP Server: Tools, Setup & Config",
+          "description": "Instagram MCP Server * Last updated. 2026-10-16. * duhlink. ... Instagram MCP Server config. ... This server doesn't expose a pars..."
+        },
+        {
+          "url": "https://adzviser.com/es/mcp/instagram-insights",
+          "title": "Instagram Insights MCP Servidor para Claude y ChatGPT - Adzviser",
+          "description": "Analiza datos de Instagram Insights junto con tus otros datos conectados mediante el servidor MCP de Adzviser, listo para usar: al..."
+        },
+        {
+          "url": "https://www.inro.social/blog/mcp-for-instagram",
+          "title": "Instagram MCP Server for Claude & ChatGPT (2026) – Inrō",
+          "description": "Inrō MCP Server: Connects Claude and ChatGPT to Instagram DM automation accounts via Meta's official API, offering 25 tools across..."
+        },
+        {
+          "url": "https://invisibleapi.ai/es/mcp/",
+          "title": "Servidor MCP de redes sociales para Instagram y X - InvisibleAPI",
+          "description": "Diez herramientas, un servidor. Organizaciones, cuentas sociales conectadas, trabajos de publicación y estadísticas de Instagram, ..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Qué es MCP y para qué sirve?",
+      "¿Cómo activar la IA de Instagram?",
+      "¿Cuál es el MCP de Meta?",
+      "¿Cuál es la IA de Instagram?"
+    ],
+    "relatedQueries": [
+      "Instagram MCP Claude",
+      "N8n mcp instagram",
+      "Mcp instagram GitHub",
+      "Composio Instagram",
+      "MCP TikTok",
+      "MCP Twitter",
+      "MCP youtube",
+      "MCP WhatsApp",
+      "Instagram MCP Claude",
+      "N8n mcp instagram",
+      "Mcp instagram GitHub",
+      "Composio Instagram",
+      "MCP TikTok",
+      "MCP Twitter",
+      "MCP youtube",
+      "MCP WhatsApp"
+    ]
+  },
+  {
+    "query": "chatbot instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Los mejores chatbots para Instagram de 2026: ventajas, ...",
+        "url": "https://respond.io/es/blog/best-instagram-chatbots",
+        "description": "Manychat es un constructor de chatbots basado en flujos para Instagram, Facebook Messenger y WhatsApp. Reestructuró sus precios en marzo de 2026 ..."
+      },
+      {
+        "position": 2,
+        "title": "El Modo IA ha respondido:",
+        "url": "https://www.youtube.com/watch?v=l_RVFhM1oYk&t=17",
+        "description": ""
+      },
+      {
+        "position": 3,
+        "title": "Start an Instagram chat with an AI",
+        "url": "https://help.instagram.com/963211828280354/",
+        "description": "Start a chat with an AI · Tap Messages at the bottom. · Tap Compose in the top right, then tap AI chats. · Tap a featured AI, or tap Search and type in what AI you ..."
+      },
+      {
+        "position": 4,
+        "title": "Crea un chatbot para Instagram gratis con nuestro creador ...",
+        "url": "https://sendpulse.com/latam/features/chatbot/instagram",
+        "description": "¿Cómo crear un chatbot en Instagram? Inicia sesión en tu cuenta de SendPulse, ve a la pestaña \"Chatbots\" y agrega la página de Instagram para la que deseas ..."
+      },
+      {
+        "position": 5,
+        "title": "Chatbot para Instagram con IA | Responde DMs 24/7",
+        "url": "https://tuasistenteconia.es/chatbot-instagram.html",
+        "description": "Chatbot de Instagram con IA: responde mensajes directos automáticamente, toma pedidos y agenda citas desde el DM. Convierte seguidores en clientes."
+      },
+      {
+        "position": 6,
+        "title": "Chatbot para Instagram Respuestas automáticas en minutos",
+        "url": "https://mavibot.ai/es/instagram",
+        "description": "Configura respuestas automáticas en 10 minutos. Usa tu automatización de Instagram para responder comentarios, enviar DMs, interactuar con tu audiencia y ..."
+      },
+      {
+        "position": 7,
+        "title": "Chatbot para Instagram: La guía definitiva",
+        "url": "https://www.kommo.com/es/blog/chatbot-instagram/",
+        "description": "Los chatbots de Instagram son asistentes virtuales para los vendedores que utilizan historias, reels y otras funciones para el marketing de ..."
+      },
+      {
+        "position": 8,
+        "title": "Tu guía completa para el chatbot de Instagram en 2026",
+        "url": "https://www.eesel.ai/es/blog/chatbot-instagram",
+        "description": "5 ago 2026 — En esencia, un chatbot de Instagram es un software de IA que automatiza conversaciones con tus seguidores en DMs, respuestas a historias y ..."
+      },
+      {
+        "position": 9,
+        "title": "Chatbot de Instagram: crea un bot de DM gratis",
+        "url": "https://www.flozic.ai/agents/es/conversational/instagram-bot",
+        "description": "Crea solo con IA un bot de Instagram que responde a los DM, contesta comentarios, convierte un comentario en un DM, cualifica el lead y lo ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Un chatbot de Instagram  [Inicio del resaltado] es un sistema o agente de IA que automatiza conversaciones con tus seguidores en mensajes directos (DM), respuestas a historias y comentarios de publicaciones para atender consultas 24/7, calificar clientes potenciales o cerrar ventas [Fin del resaltado] . También puede referirse a los chats de IA integrados dentro de la app para conversar desde la bandeja de mensajes.⁠Instagram+4\nQué puedes automatizar\n- Comentarios a DM: responder en público y enviar un enlace o recurso por mensaje privado cuando alguien comenta una palabra clave.\n- Soporte y FAQs: resolver dudas frecuentes, derivar a un humano y registrar tickets o contactos en un CRM.\n- Ventas y reservas: mostrar catálogo, tomar pedidos, agendar citas o enviar recordatorios.\n- Reglas nativas básicas: desde Meta Business Suite puedes configurar respuestas automáticas o instantáneas sencillas sin herramientas de terceros.⁠TuAsistenteconIA+6\nOpciones y cómo elegir\n- Automatización de comentarios y embudos: plataformas como Mavibot (con plan gratuito desde 50 mensajes/día y planes de pago como Start desde $9/mes o Business desde $39/mes) o tutoriales basados en ManyChat para campañas con palabras clave.\n- Bandeja omnicanal y soporte: opciones como Respond.io o suites con IA y CRM (como Kommo o Flozic) si necesitas coordinar Instagram, WhatsApp y equipo humano.\n- Creadores visuales sin código: herramientas como SendPulse para conectar una cuenta de empresa y armar flujos con disparadores.\n- Chatear con IA en la app: consulta el Centro de ayuda de Instagram sobre chats con IA si solo buscas iniciar conversaciones desde Mensajes.⁠Kommo+6\nSi prefieres ver el flujo de automatización de comentarios y mensajes directos en acción antes de configurar tu cuenta, este tutorial repasa el proceso paso a paso:\nCómo ponerlo en marcha\n- Usa una cuenta de creador o empresa vinculada según pida la API oficial de mensajería de Instagram.\n- Define disparadores claros (palabras clave, respuestas a historias o preguntas frecuentes) y un mensaje de derivación humana.\n- Prueba el flujo en vivo con comentarios y DMs reales antes de promocionarlo.⁠Respond.io+4\nSi me cuentas un poco más sobre tu caso, puedo recomendarte una opción concreta y un flujo inicial:\n- Objetivo principal (responder comentarios, soporte 24/7, agendar citas o vender)\n- Volumen aproximado de mensajes o comentarios al día\n- Presupuesto (plan gratuito o de pago)",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=8i_MxrCgDgk&t=16",
+          "title": "ManyChat Instagram | Tutorial en Español Actualizado 2025",
+          "description": "🚀 Chatbot Instagram 2025 | ManyChat Instagram | Tutorial en Español Actualizado 2025 y entregar un material entregar un ebook o e..."
+        },
+        {
+          "url": "https://help.instagram.com/963211828280354/",
+          "title": "Start an Instagram chat with an AI",
+          "description": "Start a chat with an AI. Tap Messages at the bottom. Tap Compose in the top right, then tap AI chats. Tap a featured AI, or tap Se..."
+        },
+        {
+          "url": "https://www.kommo.com/es/blog/chatbot-instagram/",
+          "title": "Chatbot para Instagram: La guía definitiva — Kommo",
+          "description": "Chatbot para Instagram: automatiza mensajería, genera clientes potenciales, distribuye contenidos, disponibilidad 24/7, procesa pe..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jDMc99z0m3c",
+          "title": "Cómo automatizar los chats y comentarios de Instagram con la ...",
+          "description": "Cómo automatizar los chats y comentarios de Instagram con la nueva IA (tutorial paso a paso) ¿qué pasaría si tu Instagram vendiera..."
+        },
+        {
+          "url": "https://respond.io/es/blog/best-instagram-chatbots",
+          "title": "Los mejores chatbots para Instagram de 2026 - Respond.io",
+          "description": "ManyChat — Constructor de chatbots sin código para la automatización de DMs y comentarios en Instagram, Facebook Messenger y Whats..."
+        },
+        {
+          "url": "https://www.flozic.ai/agents/es/conversational/instagram-bot",
+          "title": "Chatbot de Instagram: crea un bot de DM gratis - Flozic",
+          "description": "Creador de chatbots de Instagram: responde DM y comentarios. Crea solo con IA un bot de Instagram que responde a los DM, contesta ..."
+        },
+        {
+          "url": "https://tuasistenteconia.es/chatbot-instagram.html",
+          "title": "Chatbot para Instagram con IA | Responde DMs 24/7",
+          "description": "Chatbot de Instagram con IA: responde mensajes directos automáticamente, toma pedidos y agenda citas desde el DM. Convierte seguid..."
+        },
+        {
+          "url": "https://sendpulse.com/latam/features/chatbot/instagram",
+          "title": "Crea un chatbot para Instagram gratis con nuestro creador sin ...",
+          "description": "Cómo crear un chatbot para Instagram. Conecta un chatbot a tu cuenta de empresa de Instagram · Conecta un chatbot a tu cuenta de e..."
+        },
+        {
+          "url": "https://www.eesel.ai/es/blog/chatbot-instagram",
+          "title": "Tu guía completa para el chatbot de Instagram en 2026",
+          "description": "Entonces, ¿qué es realmente un chatbot de Instagram? En esencia, un chatbot de Instagram es un software de IA que automatiza conve..."
+        },
+        {
+          "url": "https://mavibot.ai/es/instagram",
+          "title": "Mensajes Automáticos Instagram | Automatizar Mensajes",
+          "description": "Mavibot: Automatiza comentarios, DMs y reacciones en Stories de Instagram sin programación; más de 15 000 empresas. Funciones: Res..."
+        },
+        {
+          "url": "https://metricool.com/es/automatizar-mensajes-instagram/",
+          "title": "Cómo Enviar Mensajes Automáticos en Instagram - Metricool",
+          "description": "Crea DM automáticos siguiendo estos pasos: * Ve al menú principal de Meta Business Suite y clica en Automatizaciones. * Elige la a..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo hacer un bot de Instagram?",
+      "¿Qué es un bot de Instagram?",
+      "¿Cómo saber si es un bot de Instagram?",
+      "¿Cómo puedo automatizar el chat de Instagram?"
+    ],
+    "relatedQueries": [
+      "Chatbot Instagram gratis",
+      "Bot de Instagram",
+      "Generador bots Instagram",
+      "Bothelp instagram",
+      "Bots Instagram gratis APK",
+      "Kommo Instagram",
+      "Seguidores falsos Instagram",
+      "Como comprar seguidores en Instagram gratis",
+      "Chatbot Instagram gratis",
+      "Bot de Instagram",
+      "Generador bots Instagram",
+      "Bothelp instagram",
+      "Bots Instagram gratis APK",
+      "Kommo Instagram",
+      "Seguidores falsos Instagram",
+      "Como comprar seguidores en Instagram gratis"
+    ]
+  },
+  {
+    "query": "bot instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Chatbot para Instagram Respuestas automáticas en minutos",
+        "url": "https://mavibot.ai/es/instagram",
+        "description": "Configura respuestas automáticas en 10 minutos. Usa tu automatización de Instagram para responder comentarios, enviar DMs, interactuar con tu audiencia y ..."
+      },
+      {
+        "position": 2,
+        "title": "Chatbot de Instagram: crea un bot de DM gratis",
+        "url": "https://www.flozic.ai/agents/es/conversational/instagram-bot",
+        "description": "Crea solo con IA un bot de Instagram que responde a los DM, contesta comentarios, convierte un comentario en un DM, cualifica el lead y lo ..."
+      },
+      {
+        "position": 3,
+        "title": "Chatbot de Instagram y herramienta de automatización ...",
+        "url": "https://bothelp.io/es",
+        "description": "La principal herramienta sin código para mensajes automáticos de Instagram. Aumenta tus seguidores, crea chatbots para mensajes directos e impulsa la ..."
+      },
+      {
+        "position": 4,
+        "title": "Instagram Bot Follower | Software Reviews & Alternatives",
+        "url": "https://crozdesk.com/software/instagram-bot-follower",
+        "description": "hace 3 días — Instagram Bot Follower currently scores 41/100 in the Marketing Automation category. This is based on press buzz (32/100), and other relevant ..."
+      },
+      {
+        "position": 5,
+        "title": "¿Cómo funcionan los bots de «me gusta» y seguidores en ...",
+        "url": "https://www.reddit.com/r/webdev/comments/vdep5s/how_do_telegram_and_instagram_like_and_follower/?tl=es-es",
+        "description": "He visto muchos paneles SMM que venden seguidores. Pero, por lo que sé, Telegram e Instagram exigen verificar el número de teléfono, y aun así ..."
+      },
+      {
+        "position": 6,
+        "title": "8 mejores bots para Instagram: likes, seguidores y DMs",
+        "url": "https://www.tidio.com/es/blog/bots-para-instagram/",
+        "description": "1 dic 2026 — Los 8 mejores bots y herramientas de automatización de Instagram en 2026 · 1. Tidio · 2. ManyChat · 3. Bot de Instagram de SendPulse · 4."
+      },
+      {
+        "position": 7,
+        "title": "Los 48 mejores servicios de bot de Instagram",
+        "url": "https://es.fiverr.com/gigs/instagram-bot",
+        "description": "Bot de Instagram: los mejores servicios freelance online. Subcontrata tu proyecto y recíbelo rápidamente. ¡Comienza ahora!"
+      },
+      {
+        "position": 8,
+        "title": "Chatbot para Instagram: La guía definitiva",
+        "url": "https://www.kommo.com/es/blog/chatbot-instagram/",
+        "description": "Los chatbots de Instagram son asistentes virtuales para los vendedores que utilizan historias, reels y otras funciones para el marketing de ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Un bot de Instagram  [Inicio del resaltado] es un software que automatiza tareas en la cuenta [Fin del resaltado]  —desde responder mensajes directos (DM) y convertir comentarios en conversaciones hasta programar publicaciones— y conviene separarlo en dos categorías: chatbots oficiales (seguros para marcas) y bots de crecimiento (con alto riesgo de bloqueo).\nChatbots oficiales (DM, comentarios y ventas)\nFuncionan sobre la API de mensajería de Meta y son los más recomendables para atención al cliente 24/7, captura de leads, reservas o catálogos en el chat.\n- ManyChat: muy usado para flujos de «comentario a DM» y respuestas a historias (plan gratuito y planes de pago desde $14/mes en facturación anual).\n- Tidio: bandeja unificada, flujos automatizados e IA (plan gratuito y planes desde $24/mes anuales).\n- SendPulse: automatización de comentarios, DMs e historias (plan gratuito y planes desde $9,60/mes anuales).\n- Chatfuel: enfoque en IA y captación de leads (desde $18/mes anuales).\n- Otras opciones de IA/flujos: MaviBot para automatización de mensajes en Instagram, Flozic o LetsBot.\nTutorial práctico para configurar respuestas automáticas a historias y comentarios en Instagram:\nBots de crecimiento y automatización no oficial\nHerramientas orientadas a follows, likes masivos o scripts que simulan el navegador (por ejemplo, con Selenium en Python) chocan con las políticas de Instagram y suelen provocar restricciones de cuenta o baja interacción real.\nCómo elegir sin arriesgar la cuenta\n- Prioriza la API oficial si vas a tocar DMs, ventas o soporte.\n- Define el disparador: palabra clave en un Reel, respuesta a historia o duda repetida en bandeja.\n- Mantén el salto a humano: deriva a una persona cuando la consulta se salga del guion.\nSi me cuentas:\n- Tu objetivo principal (atención al cliente, ventas por DM, captación de leads o desarrollo propio)\n- Si gestionas una cuenta de empresa/creador o un perfil personal\n- Tu presupuesto aproximado\nTe indico cuál encaja mejor y cómo montar el primer flujo.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=l_RVFhM1oYk",
+          "title": "Easy Instagram Bot with Python 2025",
+          "description": "El video presenta un nuevo proyecto para desarrollar un bot de Instagram utilizando Python. Se menciona que la creación de bots de..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mYssv87IUvg",
+          "title": "How I Built an Instagram Bot to Sell on Autopilot",
+          "description": "Es posible automatizar la cuenta de Instagram para conseguir clientes de forma automática. Esta estrategia puede ayudar a obtener ..."
+        },
+        {
+          "url": "https://www.reddit.com/r/influencermarketing/comments/1oqubrp/best_instagram_follower_bot_recommendations_that/?tl=es-es",
+          "title": "¿Qué bots para conseguir seguidores en Instagram siguen funcionando ...",
+          "description": "Ya casi no uso bots para conseguir seguidores; la mayoría acaba siendo detectada por Instagram. En su lugar, uso FollowSpy para ve..."
+        },
+        {
+          "url": "https://mavibot.ai/es/instagram",
+          "title": "Mensajes Automáticos Instagram | Automatizar Mensajes",
+          "description": "Funcionalidades * Reservas en línea. * Webinars y transmisiones. * Mesa de ayuda. * Constructor de chatbot. * Asistente de IA. * C..."
+        },
+        {
+          "url": "https://www.flozic.ai/agents/es/conversational/instagram-bot",
+          "title": "Chatbot de Instagram: crea un bot de DM gratis - Flozic",
+          "description": "Crea solo con IA un bot de Instagram que responde a los DM, contesta comentarios, convierte un comentario en un DM, cualifica el l..."
+        },
+        {
+          "url": "https://letsbot.net/es/instagram-bot.html",
+          "title": "Bot para DM de Instagram y bandeja | Gratis | LetsBot",
+          "description": "Un bot de IA responde al instante las preguntas frecuentes de Instagram y transfiere la conversación a una persona cuando hace fal..."
+        },
+        {
+          "url": "https://docs.aismarttalk.tech/es/ai-instagram-bot",
+          "title": "Bot de Instagram AI - Crea un Agente AI de Instagram para Negocios | AI SmartTalk",
+          "description": "Bot de Instagram AI (AI SmartTalk): Agente inteligente de IA para cuentas de negocio de Instagram que automatiza DMs 24/7, consult..."
+        },
+        {
+          "url": "https://www.tidio.com/es/blog/bots-para-instagram/",
+          "title": "8 mejores bots para Instagram: likes, seguidores y DMs",
+          "description": "Bots de Instagram: automatizan DMs, comentarios, follows, likes o publicaciones. Conversación y ventas: Tidio (bandeja unificada, ..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Qué es un bot de Instagram?",
+      "¿Cómo conseguir 1000 seguidores en Instagram gratis?",
+      "¿Cómo saber si es un bot Instagram?",
+      "¿Cómo ganar dinero con bots?"
+    ],
+    "relatedQueries": [
+      "Bot Instagram seguidores",
+      "Bot comentarios Instagram",
+      "Bots para likes en Instagram",
+      "Manychat",
+      "Bot likes",
+      "Bot Instagram seguidores",
+      "Bot comentarios Instagram",
+      "Bots para likes en Instagram",
+      "Manychat",
+      "Bot likes"
+    ]
+  },
+  {
+    "query": "respuesta automatica instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Cómo crear una respuesta automática en Instagram (2024)",
+        "url": "https://www.youtube.com/watch?v=eeb75FkzKsY",
+        "description": ""
+      },
+      {
+        "position": 2,
+        "title": "Respuesta automática Instagram: cómo activarla y ...",
+        "url": "https://hibotchat.com/respuesta-automatica-instagram-como-activarla-y-automatizar-toda-la-atencion-desde-un-solo-lugar/",
+        "description": "Opción 1: Activar mensaje de bienvenida automático · En tu perfil, presionas ☰ y luego Configuración y privacidad. · Ingresas a Herramientas profesionales."
+      },
+      {
+        "position": 3,
+        "title": "HOW TO ACTIVATE AUTOMATIC REPLIES ON INSTAGRAM",
+        "url": "https://www.youtube.com/watch?v=xXFR4WdS2_o",
+        "description": ""
+      },
+      {
+        "position": 4,
+        "title": "Respuesta automática de Instagram: Tu guía práctica",
+        "url": "https://respond.io/es/blog/instagram-auto-reply",
+        "description": "28 ago 2026 — Para configurar la respuesta automática en Instagram, primero debes conectar tu cuenta de Instagram Business a Meta Business Suite. Una vez que ..."
+      },
+      {
+        "position": 5,
+        "title": "How to set up AUTOMATED MESSAGES on INSTAGRAM",
+        "url": "https://www.youtube.com/watch?v=4b9IwlpBefI",
+        "description": ""
+      },
+      {
+        "position": 6,
+        "title": "Cómo Enviar Mensajes Automáticos en Instagram",
+        "url": "https://metricool.com/es/automatizar-mensajes-instagram/",
+        "description": "Ve al menú principal de Meta Business Suite y clica en Automatizaciones. · Elige la automatización que más te interese: respuesta instantánea o mensajes ..."
+      },
+      {
+        "position": 7,
+        "title": "¿Cómo responder mensajes automáticamente en ...",
+        "url": "https://www.instagram.com/reel/DXMnzXZhYho/?hl=es",
+        "description": ""
+      },
+      {
+        "position": 8,
+        "title": "¿Cómo configurar una respuesta automática Instagram?",
+        "url": "https://hibotchat.com/como-configurar-una-respuesta-automatica-instagram/",
+        "description": "Aquí explicamos paso a paso cómo configurar una respuesta automática Instagram, tipo de respuestas, beneficios clave y una herramienta útil."
+      },
+      {
+        "position": 9,
+        "title": "¿Cómo Crear Una Respuesta Automática En Instagram? (2026)",
+        "url": "https://www.youtube.com/watch?v=wLsF9ySzd7A",
+        "description": ""
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Para activar los mensajes automáticos en Instagram,  [Inicio del resaltado] necesitas tener una cuenta profesional (de empresa o creador) [Fin del resaltado] . Desde ahí puedes usar las funciones nativas de la app, Meta Business Suite o herramientas externas para flujos más avanzados.⁠YouTube·Susan Gorbina+3\nOpciones nativas en la app de Instagram\nLas funciones integradas son ideales para respuestas rápidas y dudas comunes sin salir de la app:⁠YouTube·Susan Gorbina+2\n- Preguntas frecuentes: Ve a Configuración y privacidad > Controles y herramientas para creadores (o Herramientas para empresas) > Preguntas frecuentes. Puedes añadir preguntas habituales y respuestas automáticas (incluso con enlaces) para que aparezcan como botones al iniciar un chat.⁠HiBot+2\n- Respuestas guardadas (atajos): En un mensaje directo, toca el icono + o de respuestas guardadas, crea un texto largo y asígnale un atajo (por ejemplo, /precios) para insertarlo rápido cuando escribas.⁠Instagram·SOMOS NUESTRA PROPIA RED: Academia de marketing digital+1\n- Programar un DM: Escribe el mensaje en el chat, mantén pulsado el botón Enviar y elige la fecha y hora.⁠Metricool+1\nAutomatización con Meta Business Suite\nSi vinculas tu cuenta profesional a una página de Facebook, puedes gestionar automatizaciones desde la bandeja de entrada de Meta Business Suite (o desde su sección de Automatizaciones):⁠HiBot+1\n- Mensaje instantáneo: Responde automáticamente la primera vez que alguien te escribe por mensaje directo.\n- Mensaje de ausencia: Avisa cuando estás fuera de horario o no disponible y define los días y horas en que se activa.⁠Instagram·Nicolas Lezcano | Agencia 247 Digital+2\nHerramientas externas para flujos y comentarios\nSi quieres enviar un DM automático cuando alguien comenta una palabra clave en un Reel o publicación, o crear flujos conversacionales y agentes de IA, necesitarás plataformas externas como Manychat, Metricool (con su función Flows), Respond.io o HiBot. Ten en cuenta que Instagram limita los mensajes automáticos a una ventana de 24 horas desde el último mensaje del usuario.⁠Respond.io+5\nSi me cuentas qué quieres automatizar (mensajes de bienvenida, respuestas a comentarios con palabras clave o atención al cliente), qué tipo de cuenta tienes y si buscas algo gratis o de pago, te indico el paso a paso exacto para tu caso.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=4b9IwlpBefI",
+          "title": "How to set up AUTOMATED MESSAGES on INSTAGRAM",
+          "description": "Instagram ha habilitado funciones de mensajería para mejorar los tiempos de respuesta con seguidores y clientes potenciales. Estas..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xXFR4WdS2_o&t=5",
+          "title": "HOW TO ACTIVATE AUTOMATIC REPLIES ON INSTAGRAM",
+          "description": "Para activar las respuestas automáticas en Instagram, se necesita una cuenta profesional, ya sea de creador o de empresa. Se verif..."
+        },
+        {
+          "url": "https://hibotchat.com/respuesta-automatica-instagram-como-activarla-y-automatizar-toda-la-atencion-desde-un-solo-lugar/",
+          "title": "Respuesta automática Instagram: cómo activar y automatizarla - HiBot",
+          "description": "Respuesta automática Instagram: cómo activarla y automatizar toda la atención desde un solo lugar. ... Por esto, vender desde Inst..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DP_xtDagZ81/?hl=es",
+          "title": "Te muestro como poner Mensajes Automáticos en Instagram",
+          "description": "Para configurar mensajes automáticos en Instagram, se debe acceder a una página específica y dirigirse al menú de la izquierda, do..."
+        },
+        {
+          "url": "https://metricool.com/es/automatizar-mensajes-instagram/",
+          "title": "Cómo Enviar Mensajes Automáticos en Instagram - Metricool",
+          "description": "[Nuevo] Analizamos 317 millones de publicaciones para que planifiques 2027 con datos → * Data Studio. Integraciones de IA. Metrico..."
+        },
+        {
+          "url": "https://respond.io/es/blog/instagram-auto-reply",
+          "title": "Respuesta automática de Instagram: Tu guía práctica",
+          "description": "Respuesta automática de Instagram: Tu guía práctica. * Capturar desde anuncios. * Captura de redes sociales. * Captura de sitio we..."
+        },
+        {
+          "url": "https://cincodias.elpais.com/smartlife/lifestyle/2024-12-17/como-programar-mensajes-instagram.html",
+          "title": "Cómo programar un mensaje privado en Instagram para que llegue cuando tú quieras | Lifestyle | SmartLife | Cinco Días",
+          "description": "Instagram permite programar mensajes directos (DM) y automatizarlos. Requisitos: Cuentas profesionales (empresa o creador), y solo..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DUWbQjfEr44/?hl=es",
+          "title": "Cómo poner respuestas automáticas en Instagram 😎 Si querés aprender a ...",
+          "description": "Para tener respuestas guardadas en Instagram para mensajes privados, se debe acceder a un mensaje privado y seleccionar el símbolo..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgxsbiaNFLp/",
+          "title": "¿Cómo vivir de crear contenido? El secreto está en automatizar ...",
+          "description": "Instagram y enviar mensajes automáticos por DM: ✦ Cuando alguien comenta o me pide información, Manychat le responde al momento co..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DbwVHBuix-G/",
+          "title": "🔥 Deja de responder manualmente y automatiza tu Instagram en 5 ...",
+          "description": "Para configurar respuestas automáticas basadas en comentarios, primero se debe acceder a la sección de automatización y crear una ..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DdKVAPDjf8I/",
+          "title": "✅ CÓMO CONFIGURAR RESPUESTAS AUTOMÁTICAS en ...",
+          "description": "Las respuestas rápidas en Instagram evitan tipear el mismo mensaje varias veces al día. Esta función permite responder las mismas ..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgyEeG7R9Qf/",
+          "title": "Lee cada mensaje y contesta como yo lo haría, con mis palabras. - Si alguien ...",
+          "description": "Instagram solo deja que las respuestas automáticas le escriban a un cliente durante las 24 horas siguientes a su último mensaje. D..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo activar las respuestas automáticas en Instagram?",
+      "¿Cómo quitar la respuesta automática en Instagram?",
+      "¿Cómo puedo automatizar las respuestas a comentarios en Instagram?",
+      "¿Cómo poner un mensaje de respuesta automática?"
+    ],
+    "relatedQueries": [
+      "Mensaje de bienvenida Instagram automático",
+      "Manychat",
+      "Meta Business Suite",
+      "Mensaje de bienvenida Instagram automático",
+      "Manychat",
+      "Meta Business Suite"
+    ]
+  },
+  {
+    "query": "respuestas automaticas instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Respuesta automática Instagram: cómo activarla y ...",
+        "url": "https://hibotchat.com/respuesta-automatica-instagram-como-activarla-y-automatizar-toda-la-atencion-desde-un-solo-lugar/",
+        "description": "Vas a escribir el texto que quieres que se envíe automáticamente y guardas los cambios. Aquí un ejemplo: ¡Hola! . En breve te atenderemos."
+      },
+      {
+        "position": 2,
+        "title": "How to set up AUTOMATED MESSAGES on INSTAGRAM",
+        "url": "https://www.youtube.com/watch?v=4b9IwlpBefI",
+        "description": ""
+      },
+      {
+        "position": 3,
+        "title": "Cómo Enviar Mensajes Automáticos en Instagram",
+        "url": "https://metricool.com/es/automatizar-mensajes-instagram/",
+        "description": "Ve al menú principal de Meta Business Suite y clica en Automatizaciones. · Elige la automatización que más te interese: respuesta instantánea o mensajes ..."
+      },
+      {
+        "position": 4,
+        "title": "¿Querés ahorrar tiempo respondiendo los mismos comentarios ...",
+        "url": "https://www.instagram.com/reel/DQRoUF7EXz4/?hl=es",
+        "description": ""
+      },
+      {
+        "position": 5,
+        "title": "HOW TO ACTIVATE AUTOMATIC REPLIES ON INSTAGRAM",
+        "url": "https://www.youtube.com/watch?v=xXFR4WdS2_o",
+        "description": ""
+      },
+      {
+        "position": 6,
+        "title": "Cómo Crear Respuestas Automáticas en Instagram",
+        "url": "https://www.tiktok.com/@jorgelfince/video/7519183686772772102?lang=es",
+        "description": ""
+      },
+      {
+        "position": 7,
+        "title": "Respuesta automática de Instagram: Tu guía práctica",
+        "url": "https://respond.io/es/blog/instagram-auto-reply",
+        "description": "28 ago 2026 — Para configurar la respuesta automática en Instagram, primero debes conectar tu cuenta de Instagram Business a Meta Business Suite. Una vez que ..."
+      },
+      {
+        "position": 8,
+        "title": "Cómo crear una respuesta automática en Instagram (2024)",
+        "url": "https://www.youtube.com/watch?v=eeb75FkzKsY",
+        "description": ""
+      },
+      {
+        "position": 9,
+        "title": "Cómo automatizar mensajes en Instagram para captar y ...",
+        "url": "https://www.kommo.com/es/blog/automatizar-mensajes-instagram/",
+        "description": "Aprende cómo automatizar mensajes en Instagram con IA para responder 24/7, mensajes y comentarios, captar leads y convertir interacción en más ventas hoy ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Para activar los mensajes automáticos en Instagram,  [Inicio del resaltado] necesitas tener una cuenta profesional (de empresa o creador) [Fin del resaltado] . Desde ahí puedes usar las funciones nativas de la app, Meta Business Suite o herramientas externas para flujos más avanzados.⁠YouTube·Susan Gorbina+3\nOpciones nativas en la app de Instagram\nLas funciones integradas son ideales para respuestas rápidas y dudas comunes sin salir de la app:⁠YouTube·Susan Gorbina+2\n- Preguntas frecuentes: Ve a Configuración y privacidad > Controles y herramientas para creadores (o Herramientas para empresas) > Preguntas frecuentes. Puedes añadir preguntas habituales y respuestas automáticas (incluso con enlaces) para que aparezcan como botones al iniciar un chat.⁠HiBot+2\n- Respuestas guardadas (atajos): En un mensaje directo, toca el icono + o de respuestas guardadas, crea un texto largo y asígnale un atajo (por ejemplo, /precios) para insertarlo rápido cuando escribas.⁠Instagram·SOMOS NUESTRA PROPIA RED: Academia de marketing digital+1\n- Programar un DM: Escribe el mensaje en el chat, mantén pulsado el botón Enviar y elige la fecha y hora.⁠Metricool+1\nAutomatización con Meta Business Suite\nSi vinculas tu cuenta profesional a una página de Facebook, puedes gestionar automatizaciones desde la bandeja de entrada de Meta Business Suite (o desde su sección de Automatizaciones):⁠HiBot+1\n- Mensaje instantáneo: Responde automáticamente la primera vez que alguien te escribe por mensaje directo.\n- Mensaje de ausencia: Avisa cuando estás fuera de horario o no disponible y define los días y horas en que se activa.⁠Instagram·Nicolas Lezcano | Agencia 247 Digital+2\nHerramientas externas para flujos y comentarios\nSi quieres enviar un DM automático cuando alguien comenta una palabra clave en un Reel o publicación, o crear flujos conversacionales y agentes de IA, necesitarás plataformas externas como Manychat, Metricool (con su función Flows), Respond.io o HiBot. Ten en cuenta que Instagram limita los mensajes automáticos a una ventana de 24 horas desde el último mensaje del usuario.⁠Respond.io+5\nAquí tienes un vídeo que resume cómo configurar respuestas automáticas en Instagram:\nSi me cuentas qué quieres automatizar (mensajes de bienvenida, respuestas a comentarios con palabras clave o atención al cliente), qué tipo de cuenta tienes y si buscas algo gratis o de pago, te indico el paso a paso exacto para tu caso.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=4b9IwlpBefI",
+          "title": "How to set up AUTOMATED MESSAGES on INSTAGRAM",
+          "description": "Instagram ha habilitado funciones de mensajería para mejorar los tiempos de respuesta con seguidores y clientes potenciales. Estas..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xXFR4WdS2_o&t=5",
+          "title": "HOW TO ACTIVATE AUTOMATIC REPLIES ON INSTAGRAM",
+          "description": "Para activar las respuestas automáticas en Instagram, se necesita una cuenta profesional, ya sea de creador o de empresa. Se verif..."
+        },
+        {
+          "url": "https://hibotchat.com/respuesta-automatica-instagram-como-activarla-y-automatizar-toda-la-atencion-desde-un-solo-lugar/",
+          "title": "Respuesta automática Instagram: cómo activar y automatizarla - HiBot",
+          "description": "Respuesta automática Instagram: cómo activarla y automatizar toda la atención desde un solo lugar. ... Por esto, vender desde Inst..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DP_xtDagZ81/?hl=es",
+          "title": "Te muestro como poner Mensajes Automáticos en Instagram",
+          "description": "Para configurar mensajes automáticos en Instagram, se debe acceder a una página específica y dirigirse al menú de la izquierda, do..."
+        },
+        {
+          "url": "https://metricool.com/es/automatizar-mensajes-instagram/",
+          "title": "Cómo Enviar Mensajes Automáticos en Instagram - Metricool",
+          "description": "[Nuevo] Analizamos 317 millones de publicaciones para que planifiques 2027 con datos → * Data Studio. Integraciones de IA. Metrico..."
+        },
+        {
+          "url": "https://respond.io/es/blog/instagram-auto-reply",
+          "title": "Respuesta automática de Instagram: Tu guía práctica",
+          "description": "Respuesta automática de Instagram: Tu guía práctica. * Capturar desde anuncios. * Captura de redes sociales. * Captura de sitio we..."
+        },
+        {
+          "url": "https://cincodias.elpais.com/smartlife/lifestyle/2024-12-17/como-programar-mensajes-instagram.html",
+          "title": "Cómo programar un mensaje privado en Instagram para que llegue cuando tú quieras | Lifestyle | SmartLife | Cinco Días",
+          "description": "Instagram permite programar mensajes directos (DM) y automatizarlos. Requisitos: Cuentas profesionales (empresa o creador), y solo..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DUWbQjfEr44/?hl=es",
+          "title": "Cómo poner respuestas automáticas en Instagram 😎 Si querés aprender a ...",
+          "description": "Para tener respuestas guardadas en Instagram para mensajes privados, se debe acceder a un mensaje privado y seleccionar el símbolo..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgxsbiaNFLp/",
+          "title": "¿Cómo vivir de crear contenido? El secreto está en automatizar ...",
+          "description": "Instagram y enviar mensajes automáticos por DM: ✦ Cuando alguien comenta o me pide información, Manychat le responde al momento co..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DbwVHBuix-G/",
+          "title": "🔥 Deja de responder manualmente y automatiza tu Instagram en 5 ...",
+          "description": "Para configurar respuestas automáticas basadas en comentarios, primero se debe acceder a la sección de automatización y crear una ..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DdKVAPDjf8I/",
+          "title": "✅ CÓMO CONFIGURAR RESPUESTAS AUTOMÁTICAS en ...",
+          "description": "Las respuestas rápidas en Instagram evitan tipear el mismo mensaje varias veces al día. Esta función permite responder las mismas ..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgyEeG7R9Qf/",
+          "title": "Lee cada mensaje y contesta como yo lo haría, con mis palabras. - Si alguien ...",
+          "description": "Instagram solo deja que las respuestas automáticas le escriban a un cliente durante las 24 horas siguientes a su último mensaje. D..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo hacer una respuesta automática en Instagram?",
+      "¿Cómo quitar las respuestas automáticas en Instagram?",
+      "¿Cómo puedo automatizar los comentarios en Instagram?",
+      "¿Cómo colocar respuestas automáticas?"
+    ],
+    "relatedQueries": [
+      "Mensaje de bienvenida Instagram automático",
+      "Manychat",
+      "Meta Business Suite",
+      "Mensaje de bienvenida Instagram automático",
+      "Manychat",
+      "Meta Business Suite"
+    ]
+  },
+  {
+    "query": "bot para instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Chatbot de Instagram y herramienta de automatización ...",
+        "url": "https://bothelp.io/es",
+        "description": "La principal herramienta sin código para mensajes automáticos de Instagram. Aumenta tus seguidores, crea chatbots para mensajes directos e impulsa la ..."
+      },
+      {
+        "position": 2,
+        "title": "Chatbot de Instagram: crea un bot de DM gratis",
+        "url": "https://www.flozic.ai/agents/es/conversational/instagram-bot",
+        "description": "Crea un chatbot de Instagram gratis que responde automáticamente a los DM y comentarios, solo con IA. Prueba gratuita."
+      },
+      {
+        "position": 3,
+        "title": "SEGUIDORES BOT PARA INSTAGRAM : r/learnpython",
+        "url": "https://www.reddit.com/r/learnpython/comments/1k000qs/instagram_bot_followers/?tl=es-es",
+        "description": "Llevo unos meses usando BoostUpRank.com y la verdad es que funciona bien para conseguir seguidores de calidad (no seguidores falsos de India o ..."
+      },
+      {
+        "position": 4,
+        "title": "Chatbot para Instagram: La guía definitiva",
+        "url": "https://www.kommo.com/es/blog/chatbot-instagram/",
+        "description": "Los chatbots de Instagram son asistentes virtuales para los vendedores que utilizan historias, reels y otras funciones para el marketing de ..."
+      },
+      {
+        "position": 5,
+        "title": "8 mejores bots para Instagram: likes, seguidores y DMs",
+        "url": "https://www.tidio.com/es/blog/bots-para-instagram/",
+        "description": "1 dic 2026 — Los 8 mejores bots y herramientas de automatización de Instagram en 2026 · 1. Tidio · 2. ManyChat · 3. Bot de Instagram de SendPulse · 4."
+      },
+      {
+        "position": 6,
+        "title": "Crea un Agente AI de Instagram para Negocios",
+        "url": "https://docs.aismarttalk.tech/es/ai-instagram-bot",
+        "description": "Crea un bot de Instagram con IA para automatizar DMs, impulsar ventas y interactuar con clientes 24/7. Transforme Instagram en un potente canal de ventas ..."
+      },
+      {
+        "position": 7,
+        "title": "Los mejores chatbots para Instagram de 2026: ventajas, ...",
+        "url": "https://respond.io/es/blog/best-instagram-chatbots",
+        "description": "Para equipos B2C de mercado medio que evalúan la automatización en Instagram: compara respond.io, Manychat, Tidio y 7 más en precios, ..."
+      },
+      {
+        "position": 8,
+        "title": "Los 48 mejores servicios de bot de Instagram",
+        "url": "https://es.fiverr.com/gigs/instagram-bot",
+        "description": "Contamos con una increíble selección de servicios freelance de bots para Instagram para elegir. ... Tiktok bot, automation bot, facebook bot, instagram bot, ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Los bots para Instagram se dividen principalmente entre  [Inicio del resaltado] automatización de mensajes y atención al cliente (seguros si usan la API oficial de Meta) y bots para inflar seguidores, likes o interacciones automáticas [Fin del resaltado]  (altamente arriesgados y penalizados por la plataforma).\nBots de mensajes y ventas (recomendados para negocios)\nSirven para responder comentarios, enviar mensajes directos (DMs) automáticos, captar leads o resolver dudas frecuentes.\n- ManyChat: muy popular para flujos de \"comentario a DM\" y captación de clientes; cuenta con plan gratuito y opciones de pago.\n- Tidio: combina bandeja unificada, flujos automatizados e inteligencia artificial para soporte y ventas.\n- SendPulse / BotHelp / Chatfuel: plataformas orientadas a automatizar DMs, respuestas a historias, embudos y atención multicanal.\nBots para seguidores y likes (alto riesgo)\nPrometen ganar seguidores o automatizar follows, likes y comentarios masivos.\n- Riesgo de bloqueo o shadowban: Instagram detecta con frecuencia estos comportamientos automatizados y puede limitar acciones, suspender o restringir la cuenta.\n- Mala calidad de audiencia: los seguidores falsos o de granjas de bots no interactúan de forma real, bajan la tasa de engagement y restan alcance orgánico.\n- Riesgo de seguridad: entregar contraseñas o accesos no oficiales a terceros expone la cuenta y los datos personales.\nAlternativas más seguras para crecer\n- Programación oficial: herramientas como Meta Business Suite, Buffer o Later permiten planificar publicaciones sin arriesgar la cuenta.\n- Crecimiento orgánico y colaboraciones: publicar contenido relevante, responder manualmente o con flujos oficiales y conectar con comunidades reales de tu sector.\nAquí tienes un video que explica qué son las granjas de bots y cómo inflan métricas en redes sociales:\nSi me cuentas qué objetivo buscas (atender clientes por DM, captar leads o hacer crecer una cuenta) y si es para una marca o perfil personal, podré recomendarte opciones más ajustadas y seguras para tu caso.",
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/influencermarketing/comments/1oqubrp/best_instagram_follower_bot_recommendations_that/?tl=es-es",
+          "title": "¿Qué bots para conseguir seguidores en Instagram siguen funcionando ...",
+          "description": "Ya casi no uso bots para conseguir seguidores; la mayoría acaba siendo detectada por Instagram. En su lugar, uso FollowSpy para ve..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DBMRG-cOriO/?hl=es",
+          "title": "Estos son las granjas de bots que se usan para inflar métricas en redes ...",
+          "description": "Son instalaciones donde se utilizan múltiples teléfonos con tarjetas SIM, internet y direcciones IP propias para simular usuarios ..."
+        },
+        {
+          "url": "https://www.outfame.com/es/instagram-bot",
+          "title": "Mejor bot de Instagram: seguidores reales (2026) | Outfame",
+          "description": "Outfame: bot de Instagram con IA para seguidores reales (1,000 a 4,000+ al mes; más de 300/semana en plan Grow), sin contraseña (u..."
+        },
+        {
+          "url": "https://www.tidio.com/es/blog/bots-para-instagram/",
+          "title": "8 mejores bots para Instagram: likes, seguidores y DMs",
+          "description": "Bots de Instagram: automatizan DMs, comentarios, follows, likes o publicaciones. Conversación y ventas: Tidio (bandeja unificada, ..."
+        },
+        {
+          "url": "https://docs.aismarttalk.tech/es/ai-instagram-bot",
+          "title": "Bot de Instagram AI - Crea un Agente AI de Instagram para Negocios | AI SmartTalk",
+          "description": "Bot de Instagram AI (AI SmartTalk): Agente inteligente de IA para cuentas de negocio de Instagram que automatiza DMs 24/7, consult..."
+        },
+        {
+          "url": "https://bothelp.io/es",
+          "title": "Chatbot de Instagram y herramienta de automatización de DM | BotHelp",
+          "description": "BotHelp: Herramienta sin código para mensajes directos automáticos de Instagram, chatbots, generación de clientes potenciales y au..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/C85EDEaO9lN/?hl=es",
+          "title": "Esto te interesa…👇🏼 Tener seguidores que son bots en ...",
+          "description": "Tener seguidores que son bots en Instagram puede inicialmente parecer una manera rápida de aumentar la popularidad y la percepción..."
+        },
+        {
+          "url": "https://autogramer.com/es",
+          "title": "1 Instagram Bot & Herramienta de Automatización - Autogramer",
+          "description": "¿Qué es Autogramer? Bot de Instagram basado en Inteligencia Artificial. Los bots de Instagram de Autogramer (IG bot) ayudan a auto..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/Ctu6tUMP6Iy/?hl=es",
+          "title": "🤖 El uso de \"bots\" para aumentar seguidores | @camurolon en",
+          "description": "Se puede comprar seguidores, pero estos son bots, lo que significa que son una fachada y no representan una comunidad real. Tener ..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo conseguir 1000 seguidores en Instagram gratis?",
+      "¿Cómo crear un bot de Instagram?",
+      "¿Qué es tener bots en Instagram?",
+      "¿Es legal usar bots?"
+    ],
+    "relatedQueries": [
+      "Bots Instagram seguidores",
+      "Bots Instagram gratis APK",
+      "Bot mensajes instagram",
+      "Seguidores para Instagram",
+      "Bots para likes en Instagram",
+      "Seguidores para Instagram gratis",
+      "Bots visualizaciones Instagram",
+      "Como conseguir bots",
+      "Bots Instagram seguidores",
+      "Bots Instagram gratis APK",
+      "Bot mensajes instagram",
+      "Seguidores para Instagram",
+      "Bots para likes en Instagram",
+      "Seguidores para Instagram gratis",
+      "Bots visualizaciones Instagram",
+      "Como conseguir bots"
+    ]
+  },
+  {
+    "query": "manychat precio",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Información de precios, desde gratis hasta Pro",
+        "url": "https://manychat.com/es/pricing",
+        "description": "Planes que escalan contigo · Free · $0 · Essential · $17$14/mo · Pro · $39$29/mo · Business · $99$69/mo. $828 USD con pago anual (30% de ..."
+      },
+      {
+        "position": 2,
+        "title": "El Modo IA ha respondido:",
+        "url": "https://manychat.com/es/pricing",
+        "description": ""
+      },
+      {
+        "position": 3,
+        "title": "Planes y Precios de Manychat",
+        "url": "https://help.manychat.com/es/collections/19797097-planes-y-precios-de-manychat",
+        "description": "Planes y Precios de Manychat · Contactos activos · Plan Advanced · Plan Business · Plan Essential · Plan Free · Plan Pro · Suscripción a Manychat: Cómo elegir la ..."
+      },
+      {
+        "position": 4,
+        "title": "Plan Pro",
+        "url": "https://help.manychat.com/es/articles/17742197-plan-pro",
+        "description": "USD 39/mes (suscripción mensual). USD 29/mes (suscripción anual, facturada anualmente; 25 % de ahorro). El plan incluye hasta 2500 contactos ..."
+      },
+      {
+        "position": 5,
+        "title": "Automatización de redes sociales para creadores de ...",
+        "url": "https://manychat.com/es",
+        "description": "Vende más, conecta mejor y multiplica tu audiencia con automatizaciones en Instagram, WhatsApp, TikTok y Messenger."
+      },
+      {
+        "position": 6,
+        "title": "ManyChat: precios, funciones y opiniones",
+        "url": "https://www.getapp.es/software/2055161/manychat",
+        "description": "ManyChat es una plataforma de IA conversacional diseñada para ayudar a las empresas del sector de comercio electrónico a automatizar las conversaciones por ..."
+      },
+      {
+        "position": 7,
+        "title": "ManyChat - Opiniones, precios y características",
+        "url": "https://www.capterra.es/software/206636/manychat",
+        "description": "Qué piensan los usuarios de ManyChat? Lee las opiniones y opiniones verificadas, descubre sus características y el nivel de usabilidad, consulta los precios ..."
+      },
+      {
+        "position": 8,
+        "title": "Guía de precios para WhatsApp",
+        "url": "https://help.manychat.com/es/articles/17742132-guia-de-precios-para-whatsapp",
+        "description": "En este artículo, explicaremos la estructura de precios de WhatsApp y cómo se categorizan los diferentes tipos de mensajes."
+      },
+      {
+        "position": 9,
+        "title": "Manychat's new 2026 prices: everything you need to know",
+        "url": "https://www.youtube.com/watch?v=i4lz9IoiyrM",
+        "description": ""
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Los planes de Manychat van  [Inicio del resaltado] desde $0 al mes (Free) hasta desde $139 USD/mes (Advanced) en facturación anual (con opciones Essential desde $14 USD/mes, Pro desde $29 USD/mes y Business desde $69 USD/mes) [Fin del resaltado] . La disponibilidad exacta puede variar según la antigüedad de la cuenta y la región.\nPlanes y tarifas (modelo vigente desde 2026)\n- Free ($0): hasta 25 contactos activos/mes, 1 usuario y 1 asiento en Inbox, hasta 2 canales (Instagram, TikTok, Messenger o Telegram; sin WhatsApp, SMS ni email), hasta 4 automatizaciones activas y marca de Manychat.\n- Essential (desde $14 USD/mes anual): ahorra un 18 % frente al pago mensual.\n- Pro (desde $29 USD/mes anual / $39 USD/mes mensual): 25 % de ahorro anual; incluye 14 días de prueba, hasta 2.500 contactos activos/mes, 3 usuarios, 2 asientos en Inbox (ampliables a 3 por $25 USD/asiento), hasta 3 canales, automatizaciones ilimitadas, IA, API e integraciones (como WhatsApp, SMS, email o CRM).\n- Business (desde $69 USD/mes anual): 30 % de ahorro anual; pensado para mayor volumen (por encima de 2.500 contactos activos) y más asientos/enrutamiento.\n- Advanced (desde $139 USD/mes anual): 30 % de ahorro anual para operaciones a gran escala.\nCómo se cobra de verdad\n- Contactos activos mensuales: cada persona con la que interactúas cuenta una vez al mes. Si te pasas, no se corta el servicio: se aplica excedente (en Pro, $0,038/contacto en anual o $0,05 en mensual).\n- WhatsApp aparte: los mensajes facturables de plantillas se descuentan de la Billetera de Manychat según mercado y categoría. En España (tarifas vigentes desde el 1 de octubre de 2026): $0,0813 (Marketing), $0,0230 (Utilidad) y $0,0200 (Servicio).\nSi quieres revisar el desglose por tramo de contactos, consulta la Guía de precios para WhatsApp de Manychat o la colección de Planes y Precios de Manychat.\nPara afinar qué plan te sale mejor, dime:\n- Canales principales (por ejemplo, solo Instagram o también WhatsApp)\n- Contactos activos estimados al mes\n- Tamaño del equipo que necesita Inbox\nCon eso te calculo el encaje y si te conviene pagar al año o al mes.",
+      "sources": [
+        {
+          "url": "https://manychat.com/es/pricing",
+          "title": "Información de precios, desde gratis hasta Pro | Manychat",
+          "description": "Elige tu plan * Free. $0. Empieza gratis ahoraEmpieza gratis ahoraEmpieza gratis ahora. * Essential. Desde $14 USD/mes. PruébaloPr..."
+        },
+        {
+          "url": "https://help.manychat.com/es/collections/19797097-planes-y-precios-de-manychat",
+          "title": "Planes y Precios de Manychat",
+          "description": "Estamos actualizando nuestro sistema de soporte. Nuestro widget no está disponible por un momento mientras terminamos el cambio. V..."
+        },
+        {
+          "url": "https://help.manychat.com/es/articles/17742132-guia-de-precios-para-whatsapp",
+          "title": "Guía de precios para WhatsApp – Centro de ayuda de Manychat",
+          "description": "Estamos actualizando nuestro sistema de soporte. Nuestro widget no está disponible por un momento mientras terminamos el cambio. V..."
+        },
+        {
+          "url": "https://help.manychat.com/es/articles/17742197-plan-pro",
+          "title": "Plan Pro - Manychat Help",
+          "description": "Estamos actualizando nuestro sistema de soporte. Nuestro widget no está disponible por un momento mientras terminamos el cambio. V..."
+        },
+        {
+          "url": "https://help.manychat.com/es/articles/17742215-suscripcion-a-manychat-como-elegir-la-adecuada-para-ti",
+          "title": "Suscripción a Manychat: Cómo elegir la adecuada para ti",
+          "description": "Estamos actualizando nuestro sistema de soporte. Nuestro widget no está disponible por un momento mientras terminamos el cambio. V..."
+        },
+        {
+          "url": "https://help.manychat.com/es/articles/17742189-plan-free",
+          "title": "Plan Free - Manychat Help",
+          "description": "Estamos actualizando nuestro sistema de soporte. Nuestro widget no está disponible por un momento mientras terminamos el cambio. V..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cuánto cuesta Manychat al mes?",
+      "¿Es Manychat gratuito?",
+      "¿Cuáles son las mejores alternativas gratuitas a Manychat?",
+      "¿Qué puedo hacer con Manychat gratis?"
+    ],
+    "relatedQueries": [
+      "Manychat WhatsApp",
+      "Manychat es gratis",
+      "Manychat Español",
+      "Manychat suscripciones",
+      "Manychat como funciona",
+      "Manychat Barcelona",
+      "Manychat iniciar sesion",
+      "App Manychat",
+      "Manychat WhatsApp",
+      "Manychat es gratis",
+      "Manychat Español",
+      "Manychat suscripciones",
+      "Manychat como funciona",
+      "Manychat Barcelona",
+      "Manychat iniciar sesion",
+      "App Manychat"
+    ]
+  },
+  {
+    "query": "que es manychat",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "ManyChat: Potencia tu Chat Marketing con automatización ...",
+        "url": "https://bryanprotto.com/manychat-potencia-tu-chat-marketing-conautomatizacion-para-incrementar-ventas-en-instagram-whatsapp-y-messenger-y-tus-plataformas-mas-utilizadas/",
+        "description": "ManyChat: Potencia tu Chat Marketing con automatización para Incrementar Ventas en Instagram, WhatsApp y Messenger y tus plataformas más ..."
+      },
+      {
+        "position": 2,
+        "title": "Manychat + Instagram: Todo lo que necesitas saber",
+        "url": "https://www.superarmeonline.com/blog/manychat-instagram-todo-lo-que-necesitas-saber",
+        "description": "Aprende a usar Manychat en Instagram para automatizar, captar leads y potenciar tu negocio de forma segura y efectiva."
+      },
+      {
+        "position": 3,
+        "title": "ManyChat. Acerca de, conectores, integraciones",
+        "url": "https://hellip.com/es/product/manychat.html",
+        "description": "ManyChat es una plataforma de marketing y automatización diseñada específicamente para la creación de chatbots en aplicaciones de mensajería populares como ..."
+      },
+      {
+        "position": 4,
+        "title": "Manychat » Sistemas de Facturación y Gestión",
+        "url": "https://sistemasdefacturacionygestion.com.ar/capacitacion/manychat/",
+        "description": "ManyChat es una herramienta que te permite crear mensajes automatizados en Facebook Messenger para marketing, ventas y soporte en pocos minutos. Puedes crear ..."
+      },
+      {
+        "position": 5,
+        "title": "Automatiza tus redes sociales con ManyChat",
+        "url": "https://blog.interius.com.mx/automatiza-tus-redes-sociales-con-manychat",
+        "description": "Particularmente, ManyChat es una herramienta digital que realiza acciones automáticas con el servicio de Facebook Messenger o Instagram Direct ..."
+      },
+      {
+        "position": 6,
+        "title": "Manychat - Plataforma líder para automatizar chat… - Hublio",
+        "url": "https://hublio.io/herramientas-digitales/automatiza-chat-marketing-y-ventas-en-instagram-whatsapp-y-messenger",
+        "description": "Manychat. Plataforma líder para automatizar chat marketing y ventas en Instagram, WhatsApp y Messenger. Marketing & Crecimiento."
+      },
+      {
+        "position": 7,
+        "title": "Qué es y cómo usar ManyChat",
+        "url": "https://andreinaespino.com/blogs/news/que-es-y-como-usar-manychat?srsltid=AY6E961gz7I_rc9XqJJpVoi_bv42GU951NBShjNL7jxaPbPa1pAY8RdV",
+        "description": "ManyChat es una aplicación externa vinculada a Facebook que nos ayuda a realizar acciones automáticas y en bloque con el servicio de ..."
+      },
+      {
+        "position": 8,
+        "title": "ManyChat | Cursos Online",
+        "url": "https://productosdigitales.genixacademy.com/manychat/",
+        "description": "Automatiza, capta clientes y vende con ManyChat. es el sistema paso a paso para conectar Instagram, TikTok y WhatsApp Business en una sola central de mensajes ..."
+      },
+      {
+        "position": 9,
+        "title": "¿Qué Puedes Automatizar con ManyChat? Casos de Uso ...",
+        "url": "https://turbodigitalagency.com/blog/que-puedes-automatizar-con-manychat-casos-de-uso-reales-y-efectivos/",
+        "description": "ManyChat no es solo una herramienta para responder mensajes automáticos. Es una plataforma de automatización conversacional completa que permite ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Manychat es una  [Inicio del resaltado] plataforma de automatización de mensajes y chatbots [Fin del resaltado]  pensada para que creadores de contenido, marcas y negocios atiendan chats, capten clientes potenciales y vendan sin saber programar. Funciona sobre canales como Instagram, WhatsApp, TikTok, Facebook Messenger, SMS y correo electrónico, y es partner oficial de Meta y TikTok.\nEjemplos de uso habituales\n- Comentarios que abren DMs: un usuario comenta una palabra clave (por ejemplo, «GUÍA») en un Reel o publicación de Instagram y recibe al instante un mensaje directo con el enlace o recurso.\n- Entrega de lead magnets y promos: envío automático de catálogos, códigos de descuento, accesos a webinars o enlaces de reserva.\n- Atención 24/7 y sorteos: respuestas a dudas frecuentes, saludos a nuevos seguidores, gestión de menciones en historias y traspaso a un agente humano cuando hace falta.\n- Captación y CRM: recogida de emails o teléfonos, etiquetas por interés y conexión con herramientas externas (como hojas de cálculo, CRMs o flujos en Make/Zapier).\nTérminos y alternativas relacionadas\nNo tiene un sinónimo exacto como palabra suelta, pero en marketing digital suele agruparse bajo etiquetas como chat marketing, automatización de DM, bot conversacional o plataforma de mensajería automatizada. Entre las alternativas más citadas en el sector están herramientas de chatbots y automatización como ChatBot, Chatfuel o suites centradas en correo/CRM para el seguimiento posterior.\nPrecios y límites a tener en cuenta\nCuenta con un plan Free ($0) y planes de pago (como Essential, Pro, Business o Advanced, desde unos $14–$29 USD/mes según el plan y la facturación) calculados en función de los contactos activos al mes. Si quieres revisar el detalle vigente o abrir cuenta, puedes consultar Manychat en español o la página de precios de Manychat. Como puntos a vigilar: la dependencia de las reglas de las plataformas (como Meta) y el escalado de coste al crecer la base de contactos.\nSi prefieres ver el editor visual y un flujo de ventas en acción antes de probarlo, estos vídeos recorren la interfaz y sus automatizaciones:\nSi me indicas:\n- Tu canal principal (Instagram, WhatsApp, TikTok, etc.)\n- Tu objetivo (captar leads, vender productos, soporte)\n- El volumen aproximado de contactos al mes\nPuedo proponerte un flujo base y orientarte sobre qué plan encaja mejor.",
+      "sources": [
+        {
+          "url": "https://manychat.com/es",
+          "title": "Automatización de redes sociales para creadores de contenido | Manychat",
+          "description": "Manychat: Automatización de redes sociales para creadores de contenido y marcas (+2M confían; Meta Business Partner; partner verif..."
+        },
+        {
+          "url": "https://manychat.com/es/pricing",
+          "title": "Información de precios, desde gratis hasta Pro - Manychat",
+          "description": "Elige tu plan * Free. $0. Empieza gratis ahoraEmpieza gratis ahoraEmpieza gratis ahora. * Essential. Desde $14 USD/mes. PruébaloPr..."
+        },
+        {
+          "url": "https://www.b2chat.io/blog/mensajeria-instantanea/manychat-que-es-como-funciona/",
+          "title": "ManyChat: ¿qué es y cómo funciona?",
+          "description": "ManyChat: plataforma de automatización de mensajes y chatbots para Facebook Messenger, Instagram y WhatsApp; captación de leads, e..."
+        },
+        {
+          "url": "https://manychat.com/blog/es/como-empezar-con-la-automatizacion-de-dms-de-instagram-4-automatizaciones-que-necesitas-%F0%9F%A4%A9/",
+          "title": "Cómo empezar con la Automatización de DMs de Instagram (4 Automatizaciones que necesitas) 🤩 - Manychat Blog",
+          "description": "Automatización de DMs de Instagram con Manychat: plataforma aprobada por Meta para construir embudos de ventas, responder pregunta..."
+        },
+        {
+          "url": "https://mailrelay.com/es/blog/2026/05/21/que-es-manychat/",
+          "title": "¿Qué es Manychat? Para qué sirve, cómo funciona y precios",
+          "description": "* WhatsApp. Servidor MCP. * Recursos. BlogArtículos útiles e ideas interesantes de marketing. Base de conocimientoGuías para utili..."
+        },
+        {
+          "url": "https://www.aprendemaslatam.com/que-es-manychat",
+          "title": "Qué es Manychat y para que sirve? - Aprende +",
+          "description": "¿Qué es Manychat y para qué sirve? Manychat es una plataforma de automatización de mensajes y chatbots para Facebook Messenger, In..."
+        },
+        {
+          "url": "https://www.tiktok.com/@pmv.agency/video/7386816759690464518?lang=es",
+          "title": "¿Qué es ManyChat? La herramienta que automatiza tus ventas en ...",
+          "description": "ManyChat sirve para automatizar la entrega de productos digitales a través de mensajes directos en respuesta a comentarios en publ..."
+        },
+        {
+          "url": "https://www.gptbots.ai/es_ES/blog/manychat-review",
+          "title": "ManyChat: análisis completo 2026 – funciones, ventajas, desventajas y ...",
+          "description": "ManyChat: análisis completo 2026 – funciones, ventajas, desventajas y precios * GPTBots/ * ManyChat: análisis completo 2026 – func..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cuánto cuesta Manychat al mes?",
+      "¿Manychat es gratis o se paga?",
+      "¿Cuáles son las mejores alternativas gratuitas a Manychat?",
+      "¿Cómo se usa el Manychat?"
+    ],
+    "relatedQueries": []
+  },
+  {
+    "query": "alternativa a manychat",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "El Modo IA ha respondido:",
+        "url": "https://manychat.com/es/pricing",
+        "description": ""
+      },
+      {
+        "position": 2,
+        "title": "10 mejores alternativas y competidores de Manychat en ...",
+        "url": "https://respond.io/es/blog/manychat-alternative",
+        "description": "Las 10 mejores alternativas a Manychat: Respond.io, SleekFlow, Wati, Trengo, Rasayel, Kommo, Chatfuel, Interakt, Bird y Podium."
+      },
+      {
+        "position": 3,
+        "title": "5 Alternativas a ManyChat para Automatizar Mensajes",
+        "url": "https://metricool.com/es/alternativas-a-manychat/",
+        "description": "Buscas alternativas a ManyChat? Comparamos Metricool Flows, Chatfuel, Tidio, LinkDM y Meta Business Suite para automatizar mensajes y ..."
+      },
+      {
+        "position": 4,
+        "title": "¿Hay alguna buena alternativa a Manychat para crear ...",
+        "url": "https://www.reddit.com/r/webdev/comments/1ggam1q/are_there_any_good_manychat_alternatives_for/?tl=es-es",
+        "description": "He estado usando Manychat para crear agentes de IA. La interfaz de usuario es amigable, pero siento que estoy limitado por las opciones de personalización. ..."
+      },
+      {
+        "position": 5,
+        "title": "Alternativa a Manychat con Whaticket y Wäbot IA incluida",
+        "url": "https://whaticket.com/alternativa-manychat/",
+        "description": "Buscas una alternativa a Manychat? Con Whaticket atiendes WhatsApp, Instagram, TikTok y Web Chat, con Wäbot IA incluida. Prueba gratis 14 días."
+      },
+      {
+        "position": 6,
+        "title": "Alternativa a ManyChat para WhatsApp con CRM y Equipo ...",
+        "url": "https://plazbot.com/alternativas/manychat",
+        "description": "Buscas una alternativa a ManyChat? Compara Plazbot para WhatsApp: bandeja para tu equipo, CRM con embudos, agentes de IA ilimitados y API oficial, ..."
+      },
+      {
+        "position": 7,
+        "title": "Las 15 mejores alternativas a ManyChat",
+        "url": "https://www.capterra.es/alternatives/206636/manychat",
+        "description": "Las 15 mejores alternativas a ManyChat · Birdeye · Pipedrive · inconnect · Amio · SAAS First · ChatBot · Tidio · Chatsi. Por Chatsi Tech. 5,0 (3) Opiniones."
+      },
+      {
+        "position": 8,
+        "title": "Alternativa a ManyChat en 2026: 8 opciones comparadas",
+        "url": "https://www.builderbot.cloud/es/blog/alternativas-a-manychat",
+        "description": "Ocho alternativas a ManyChat en 2026 con precios leídos en su web oficial: Respond.io, Wati, Chatfuel, YCloud, Botpress y BuilderBot Cloud ..."
+      },
+      {
+        "position": 9,
+        "title": "Alternativa a ManyChat para WhatsApp y web con IA",
+        "url": "https://ada-assistant.com/alternativas/manychat",
+        "description": "ManyChat frente a Ada Assistant: Instagram y automatizaciones de marketing o un asistente con IA entrenado con tu web para WhatsApp."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Las mejores alternativas a Manychat dependen de si buscas  [Inicio del resaltado] automatizar Instagram/Facebook, gestionar WhatsApp en equipo o integrar chat web con IA [Fin del resaltado] :\nPara Instagram, Facebook y crecimiento social\n- Meta Business Suite: Opción nativa y gratuita de Meta para automatizaciones básicas como respuestas a comentarios por palabra clave o mensajes automáticos en Instagram y Messenger.\n- Chatfuel: Constructor visual sin código enfocado en el ecosistema de Meta (Instagram, Messenger y WhatsApp), con plan gratuito y planes de pago accesibles.\n- LinkDM / Link to DM: Alternativas centradas en automatizar comentarios y DMs en Instagram para captar leads y enviar enlaces sin depender de los escalados de precio por contacto de Manychat.\nPara WhatsApp y atención multicanal en equipo\n- Respond.io: Bandeja de entrada multicanal con automatización e IA pensada para equipos que gestionan alto volumen de mensajes en WhatsApp, redes sociales y chat web.\n- Wati: Muy enfocada en la API de WhatsApp Business para envíos masivos, captación de leads y automatización de soporte.\n- Whaticket: Reúne WhatsApp, Instagram, Facebook y TikTok en una bandeja compartida con funciones de IA y cobro orientado a usuarios/conexiones en lugar de escalar solo por contactos.\nPara web, e-commerce y chatbots con IA\n- Tidio: Combina chat en vivo, automatizaciones y asistente de IA (Lyro), con plan gratuito e integración directa con tiendas online como Shopify.\n- Kommo: Plataforma orientada a ventas y mensajería (incluido WhatsApp) con flujos automatizados y seguimiento de oportunidades en embudo.\n- Botpress: Buena opción si buscas construir bots conversacionales más personalizados con IA.\nSi me cuentas qué canales usas más (Instagram, WhatsApp, web), tu objetivo principal (captar leads, vender, soporte en equipo) y tu presupuesto aproximado, te ayudo a elegir la opción que mejor encaja contigo.",
+      "sources": [
+        {
+          "url": "https://respond.io/es/blog/manychat-alternative",
+          "title": "10 mejores alternativas y competidores de Manychat en 2026",
+          "description": "10 mejores alternativas y competidores de Manychat en 2026. * Capturar desde anuncios. * Captura de redes sociales. * Captura de s..."
+        },
+        {
+          "url": "https://resources.rework.com/es/tools/chat-messaging/best-manychat-alternatives",
+          "title": "Mejores Alternativas a ManyChat en 2026: 10 Herramientas de ... - Rework",
+          "description": "Table_title: Tabla de Comparación Rápida Table_content: | Herramienta | Mejor Para | Precio Inicial | Fortaleza Principal | Limita..."
+        },
+        {
+          "url": "https://metricool.com/es/alternativas-a-manychat/",
+          "title": "5 Alternativas a ManyChat para Automatizar Mensajes - Metricool",
+          "description": "Buscas alternativas a ManyChat? Comparamos Metricool Flows, Chatfuel, Tidio, LinkDM y Meta Business Suite para automatizar mensaje..."
+        },
+        {
+          "url": "https://whaticket.com/alternativa-manychat/",
+          "title": "Alternativa a Manychat con Whaticket y Wäbot IA incluida",
+          "description": "Responde los chats de tu empresa en WhatsApp y redes sociales con tu información, incluido en tu plan. ... Organiza cada conversac..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=povu7-HRbQw&t=5",
+          "title": "La Mejor Alternativa a Manychat es Esta (Instagram DM)",
+          "description": "Link to DM se presenta como una alternativa a Manychat para automatizar interacciones en Instagram. Se destaca por ofrecer 2000 co..."
+        },
+        {
+          "url": "https://www.tidio.com/es/blog/alternativas-manychat/",
+          "title": "10 alternativas a ManyChat y apps similares comparadas",
+          "description": "Alternativas a ManyChat: Tidio (e-commerce, atención web, Lyro IA, plan gratuito); CreatorFlow e InstantDM (Instagram, tarifa fija..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DSTTyTwACJ1/",
+          "title": "Alternativa gratuita a ManyChat ✅ con la que podrás hacer ...",
+          "description": "Existe una alternativa gratuita a ManyChat para realizar automatizaciones de mensajes y utilizar otras herramientas desde Meta. Es..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DUQ-Ji4ifqa/",
+          "title": "¿Usar Meta o ManyChat? 👀 Ambas siguen siendo muy buenas ...",
+          "description": "Meta Business Suite está enfocándose en su herramienta de automatizaciones. Se sugiere tener cuidado al utilizar ManyChat de forma..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cuánto vale la mensualidad de ManyChat?",
+      "¿Es ManyChat gratis?",
+      "¿Qué puedo hacer con ManyChat gratis?",
+      "¿Cuál es la mejor alternativa a WhatsApp?"
+    ],
+    "relatedQueries": [
+      "Alternativas a ManyChat para Instagram",
+      "Chatfuel",
+      "SendPulse",
+      "Tidio",
+      "Wati",
+      "Whaticket",
+      "CreatorFlow",
+      "Respodio",
+      "Alternativas a ManyChat para Instagram",
+      "Chatfuel",
+      "SendPulse",
+      "Tidio",
+      "Wati",
+      "Whaticket",
+      "CreatorFlow",
+      "Respodio"
+    ]
+  },
+  {
+    "query": "sendpulse",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "SendPulse: Plataforma de marketing por correo y chatbots ...",
+        "url": "https://sendpulse.com/latam",
+        "description": "Plataforma multicanal de marketing digital con CRM gratuito, ideal para campañas de email, notificaciones web push, SMS y chatbots para Facebook, Tele..."
+      },
+      {
+        "position": 2,
+        "title": "SendPulse - Wikipedia, la enciclopedia libre",
+        "url": "https://es.wikipedia.org/wiki/SendPulse",
+        "description": "SendPulse es una plataforma de marketing digital y automatización de ventas que permite a los usuarios crear campañas automatizadas de correo electrónico y ..."
+      },
+      {
+        "position": 3,
+        "title": "SendPulse: Email Marketing - Apps en Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.sendpulse.sendpulse&hl=es_419",
+        "description": "SendPulse es una plataforma de email marketing con un CRM de ventas integrado, que usan más de 200,000 clientes. La app te deja a la mano todo el camino del ..."
+      },
+      {
+        "position": 4,
+        "title": "Sendpulse. Qué es, cómo funciona y por qué usarlo en 2026",
+        "url": "https://nocodehackers.es/herramientas/sendpulse",
+        "description": "Sendpulse nos permite combinar y configurar envíos de correo, notificaciones web push y flujos de SMS dependiendo de variables, eventos y acciones que tus ..."
+      },
+      {
+        "position": 5,
+        "title": "SendPulse Chatbots - App Store - Apple",
+        "url": "https://apps.apple.com/es/app/sendpulse-chatbots/id1541130793",
+        "description": "La aplicación SendPulse Chatbots es una versión móvil de los chats con suscriptores de Telegram, WhatsApp, Facebook Messenger y Instagram que te brinda la ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "live",
+      "content": "SendPulse es una\n- Email marketing y automatización: editor de arrastrar y soltar, plantillas, formularios/pop-ups y flujos activados por eventos (como bienvenidas o carritos abandonados).\n- Chatbots sin código: automatización y atención en canales como WhatsApp, Instagram, Facebook Messenger, Telegram, TikTok y Viber.\n- CRM de ventas: seguimiento del embudo desde la captación del lead hasta el cierre del trato.\n- Canales extra y constructores: campañas de SMS, notificaciones web push, creadores de sitios web/landing pages y cursos en línea.\n- Integraciones: conexión con herramientas externas (incluidas Make y n8n) y apps móviles para gestión sobre la marcha.⁠NocodeHackers+7\nPlan gratuito y precios\n- Plan gratuito: disponible sin límite de tiempo según la ficha oficial; en reseñas se suele citar un límite orientativo de hasta 500 suscriptores y 15.000 correos al mes con restricciones en funciones avanzadas (como segmentación o pruebas A/B).\n- Planes de pago: varían según volumen de contactos, mensajes o canales (por ejemplo, se han mencionado planes de correo desde 7 €/mes y tarifas independientes para chatbots/SMS), por lo que conviene revisar la tabla vigente antes de contratar.\nPara quién encaja mejor\n- Pymes, tiendas online o creadores que quieren consolidar varios canales sin pagar herramientas separadas.\n- Equipos que priorizan automatización conversacional (especialmente WhatsApp/redes) conectada a un CRM básico.\n- Si buscas más contexto o comparativas, revisa la reseña de SendPulse en Findstack o la ficha de SendPulse en Wikipedia.\nSi me cuentas tu canal principal (email, WhatsApp, CRM), el tamaño aproximado de tu lista y si operas en España/UE, puedo ayudarte a valorar si encaja o a comparar alternativas.",
+      "sources": []
+    },
+    "peopleAlsoAsk": [
+      "¿Qué es SendPulse?",
+      "¿SendPulse es gratuito?",
+      "¿Cuál es la mejor plataforma gratuita de email marketing?",
+      "¿Cuál es la mejor plataforma para email marketing?"
+    ],
+    "relatedQueries": [
+      "Sendpulse Login",
+      "SendPulse AI",
+      "SendPulse WhatsApp",
+      "SendPulse chatbot",
+      "SendPulse alternative",
+      "SendPulse email",
+      "SendPulse SMTP",
+      "SendPulse Free plan",
+      "Sendpulse Login",
+      "SendPulse AI",
+      "SendPulse WhatsApp",
+      "SendPulse chatbot",
+      "SendPulse alternative",
+      "SendPulse email",
+      "SendPulse SMTP",
+      "SendPulse Free plan"
+    ]
+  },
+  {
+    "query": "respond io",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Respond.io | AI-Powered Customer Conversation Platform",
+        "url": "https://respond.io/",
+        "description": "Respond.io unifies WhatsApp Business Calls, Messenger Calls and VoIP in the same thread as your messages and emails. It also connects with your CRM for full ..."
+      },
+      {
+        "position": 2,
+        "title": "respond.io • Instagram photos and videos",
+        "url": "https://www.instagram.com/respond.io/?hl=es",
+        "description": "An AI-powered customer conversation platform built to boost sales and marketing over WhatsApp API, VoIP, TikTok, Messenger and more. respond.io. Follow."
+      },
+      {
+        "position": 3,
+        "title": "respond.io - Inbox - Apps en Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.respond.inbox.io&hl=es_VE",
+        "description": "Respond.io es una plataforma de conversación con clientes donde equipos humanos y agentes de IA gestionan conversaciones de WhatsApp, Instagram, TikTok, ..."
+      },
+      {
+        "position": 4,
+        "title": "Respond.io",
+        "url": "https://www.youtube.com/@respondio",
+        "description": "Respond.io is an AI-powered platform that helps businesses maximize leads and enable sales over chat. By leveraging every conversation as an opportunity for ..."
+      },
+      {
+        "position": 5,
+        "title": "¿Qué es respond.io y para qué sirve? Guía completa 2026",
+        "url": "https://respond.rableb.com/guias/que-es-respond-io",
+        "description": "respond.io es una plataforma de gestión de conversaciones que unifica WhatsApp, Instagram, Messenger, email y más en una sola bandeja, con automatizaciones y ..."
+      }
+    ],
+    "paid": [
+      {
+        "title": "Sıradan Chatbot Değil AI Agent | Whatsapp ve Ses AI AjanlarıRespond.io Official Site | Get Pricing | Nothing Beats Respond.ioYapay Zekâ Destekli - EntaLead - Yapay Zekâ CRM",
+        "url": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwi71eeI4deYAxVfTG8EHYgmClEYACICCAEQARoCamY&co=1&ase=2&gclid=EAIaIQobChMIu9XniOHXmAMVX0xvBB2IJgpREAAYASAAEgKhDPD_BwE&cid=CAASugHkaDd2KMwVr-s1dOHK9JXKbDajAir9BoruEyI4MOT_BvQOugfj2wxFgsNkO8ajriTBcPq0pBe55XGDWGNAWZ6kdwo6TEB_hUUf8gw3w3Vp8WwdlazqhUbPV3h7FjXh_6RgqPAOzGLF_RZQZPhtSRN0b3KhEAPHw6g_XuYMCUfDJLDZVReS_v97AwlyL00qF3b0Z0YSA9E7ijn7up2FujYTx7rtD96OBP7DXOlSTNf8PW333nFdtAlZbOs&cce=2&category=acrcp_v1_32&sig=AOD64_1HHF4vqz-T3Vm_bB-hKNcSGFrguQ&q&nis=4&adurl=https://exairon.com/tr/whatsapp-business-api-tr/?utm_term%3Drespond.io_e%26utm_device%3Dc%26utm_creative%3D712068674845%26utm_campaign%3DWhatsapp-Bus%26adgroupid%3D173734173784%26loc_interest_ms%3D1012785%26loc_physical_ms%3D9214268%26feeditemid%3D%26adposition%3D%26utm_source%3Dgoogle%26utm_medium%3Dcpc%26gad_source%3D1%26gad_campaignid%3D21666642208%26gbraid%3D0AAAAAoPwR65NpInRUiXpfJfquj4pTuICm%26gclid%3DEAIaIQobChMIu9XniOHXmAMVX0xvBB2IJgpREAAYASAAEgKhDPD_BwE"
+      }
+    ],
+    "aiOverview": {
+      "type": "static",
+      "content": "Respond.io is  [Inicio del resaltado] an AI-powered customer conversation platform for B2C sales, marketing, and support that unifies messaging apps, voice calls, and email into a single team inbox [Fin del resaltado] . Founded in 2017, it serves over 10,000 brands globally (including Toyota, British Airways, and Decathlon) and works alongside CRMs rather than replacing them.⁠Respond.io+4\nKey Features\n- Omnichannel Inbox: Connects WhatsApp Business API, Instagram, Facebook Messenger, TikTok, Telegram, RCS, email, and voice calls in one place.⁠Instagram·respond.io+1\n- AI & Automation: Offers AI Agents for lead qualification, routing, and outreach, plus workflow automation, smart routing, broadcasts, and sentiment analysis.⁠Facebook·respond.io+2\n- CRM & Calendar Sync: Integrates with tools like HubSpot, Salesforce, Pipedrive, Google Calendar, and Calendly to sync contact data and book appointments.⁠Rableb+1\n- Analytics & Surveys: Tracks agent performance, conversation metrics, and customer satisfaction (CSAT) surveys.⁠YouTube·DILMER+1\nPricing Overview\n- Starter: Starts at $79/month billed annually ($99/month billed monthly).⁠www.getmacha.com\n- Higher Tiers: Growth, Advanced, and Enterprise plans scale based on monthly active contacts and seats (for example, $159/month for Growth and $279/month for Advanced at 1,000 monthly active contacts).⁠HubSpot Marketplace+2\nIf you tell me what you're looking to do with Respond.io—such as comparing pricing tiers, setting up specific channels (like WhatsApp or Instagram), or integrating a CRM—I can share more tailored details.",
+      "sources": []
+    },
+    "peopleAlsoAsk": [
+      "What is respond.io used for?",
+      "Is respond.io a CRM?",
+      "Which country is respond.io from?",
+      "Is Respondio a free tool?"
+    ],
+    "relatedQueries": [
+      "Respond io login",
+      "Respond io prices",
+      "App respond io",
+      "Respond io docs",
+      "Respond io linkedin",
+      "Respond io precios",
+      "Respond io whatsapp api",
+      "Respond io whatsapp business",
+      "Respond io login",
+      "Respond io prices",
+      "App respond io",
+      "Respond io docs",
+      "Respond io linkedin",
+      "Respond io precios",
+      "Respond io whatsapp api",
+      "Respond io whatsapp business"
+    ]
+  },
+  {
+    "query": "manychat whatsapp",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "¿Te bloquean WhatsApp por enviar mensajes masivos? ...",
+        "url": "https://www.instagram.com/reel/DXAl45IFSWt/",
+        "description": "11 abr 2026 — ¿Te bloquean WhatsApp por enviar mensajes masivos? Utiliza ManyChat, una plataforma con integración oficial que te permite automatizar ..."
+      },
+      {
+        "position": 2,
+        "title": "ManyChat. Acerca de, conectores, integraciones",
+        "url": "https://hellip.com/es/product/manychat.html",
+        "description": "ManyChat es una herramienta versátil y escalable que permite a las empresas automatizar sus mensajes en diversas plataformas. Con su constructor visual de flujo ..."
+      },
+      {
+        "position": 3,
+        "title": "Conociendo ManyChat y conexión con WhatsApp",
+        "url": "https://agenciabizinn.com/cursos/configura-tu-chatbot-inteligente-en-whatsapp-con-manychat-curso-completo-11-videos/lecci%C3%B3n/conociendo-manychat-y-conexion-con-whatsapp/",
+        "description": "Hi, Welcome back! Keep me signed in. Forgot Password? Sign In. Shopping Cart. Number of items in cart: 0. Your cart is empty. Total: $0.00; Checkout."
+      },
+      {
+        "position": 4,
+        "title": "Qué es ManyChat y cómo automatiza conversaciones",
+        "url": "https://creativedigital.com.co/blog/que-es-manychat-y-como-ayuda-a-crecer",
+        "description": "ManyChat es una plataforma de automatización conversacional que permite crear bots inteligentes para redes sociales y plataformas de mensajería ..."
+      },
+      {
+        "position": 5,
+        "title": "ManyChat + WhatsApp + ChatGPT paso a paso (2026)",
+        "url": "https://dilmerloayza19.com/ia/chatbot-ventas-manychat-whatsapp-chatgpt/",
+        "description": "Para crear un chatbot de ventas con IA en WhatsApp usando ManyChat: define qué debe lograr el bot, planifica la conversación, prepara una base ..."
+      },
+      {
+        "position": 6,
+        "title": "Manychat para automatizar mensajes",
+        "url": "https://www.youtube.com/watch?v=SbolVA5QTaI",
+        "description": ""
+      },
+      {
+        "position": 7,
+        "title": "¿Qué es ManyChat y Cómo Puede Revolucionar tu ...",
+        "url": "https://ingenierosdemarketing.com.co/que-es-manychat-y-como-puede-revolucionar-tu-marketing-digital/",
+        "description": "Imaginas poder automatizar conversaciones, capturar leads y aumentar tus ventas en Instagram, Facebook y WhatsApp sin perder el toque personal?"
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "manychat whatsapp\nManychat WhatsApp  [Inicio del resaltado] te permite automatizar respuestas, calificar clientes potenciales, enviar campañas y centralizar chats de WhatsApp Business usando la API de Cloud de Meta [Fin del resaltado] .⁠Manychat+1\nFunciones principales\n- Automatización 24/7: Responde preguntas frecuentes, guía conversaciones y usa asistentes de IA.\n- Captación y remarketing: Captura leads desde anuncios, guarda datos en campos personalizados y envía campañas con plantillas (Marketing, Utilidad o Servicio).\n- Gestión de equipo y CRM: Permite pasar a atención humana cuando hace falta y conectar herramientas como CRM u hojas de cálculo.⁠Manychat Help Center+3\nFormas de conectar tu número\nSegún la guía de métodos de vinculación de Manychat y las instrucciones para vincular WhatsApp, puedes:\n- Conectar un número existente: Migrarlo a la API de Cloud (el historial previo no se transfiere automáticamente, conviene hacer copia de seguridad).\n- Usar coexistencia: Vincular tu cuenta de WhatsApp Business junto con Manychat según disponibilidad y requisitos de la cuenta.\n- Comprar un número nuevo: Obtener una línea dedicada directamente en la configuración.⁠YouTube·Silvia Triana+3\nCostes de mensajería en España\nAdemás del plan de Manychat, los mensajes facturables se pagan desde tu Billetera de Manychat según la tarifa de Meta por mensaje entregado (vigente desde el 1 de octubre de 2026). En España, las tarifas por mensaje son:⁠Manychat Help Center\n- Marketing: $0,0813 USD\n- Utilidad: $0,0230 USD\n- Servicio: $0,0200 USD⁠Manychat Help Center\nLos mensajes que te envían los usuarios son gratuitos, y aplican excepciones gratuitas en ventanas de punto de entrada gratuito.⁠Manychat Help Center\n¿Qué necesitas hacer exactamente con Manychat y WhatsApp? Cuéntame si buscas:\nConectar un número (existente, nuevo o en coexistencia)Armar un flujo (captación de leads, soporte o remarketing)Estimar costes de mensajes según volumen y país\nAsí te doy los pasos concretos o el cálculo que mejor encaje contigo.\nManychatConnect with your Customers Instantly on WhatsApp | ManychatManychat WhatsApp: Automatiza respuestas, califica clientes potenciales, ejecuta campañas de remarketing con Listas de Marketing y...Manychat Help CenterCómo vincular WhatsApp a Manychat: elijamos el mejor método – Centro de ayuda de ManychatEstamos actualizando nuestro sistema de soporte. Nuestro widget no está disponible por un momento mientras terminamos el cambio. V...YouTube·Alvaro Patiño - Chatbots22:27Cómo crear una automatización en WhatsApp para pedir datos y ...Manychat Help CenterGuía de precios para WhatsApp – Centro de ayuda de ManychatEstamos actualizando nuestro sistema de soporte. Nuestro widget no está disponible por un momento mientras terminamos el cambio. V...YouTube·Silvia Triana2mHow to AUTOMATE WhatsApp with ManyChat - 2026 TutorialYouTube·Alvaro Patiño - Chatbots5mComo Instalar Chatbot en WhatsApp con Manychat desde 0 - Mini-curso ...YouTube·Ivan Rodriguez9m🤖 Create a Chatbot on WhatsApp with Manychat 2025 with AI",
+      "sources": []
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo usar Manychat para WhatsApp?",
+      "¿Manychat es gratis o se paga?",
+      "¿Qué es y para qué sirve Manychat?",
+      "¿Cuánto vale Manychat al mes?"
+    ],
+    "relatedQueries": []
+  },
+  {
+    "query": "manychat instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Manychat + Instagram: Todo lo que necesitas saber",
+        "url": "https://www.superarmeonline.com/blog/manychat-instagram-todo-lo-que-necesitas-saber",
+        "description": "Aprende a usar Manychat en Instagram para automatizar, captar leads y potenciar tu negocio de forma segura y efectiva."
+      },
+      {
+        "position": 2,
+        "title": "El Modo IA ha respondido:",
+        "url": "https://manychat.com/product/instagram",
+        "description": ""
+      },
+      {
+        "position": 3,
+        "title": "Turn Instagram DMs into Sales [Here's How to Build an ...",
+        "url": "https://www.youtube.com/watch?v=i-FZVbXBuXs",
+        "description": ""
+      },
+      {
+        "position": 4,
+        "title": "Sin título",
+        "url": "https://app.manychat.com/registration/channelConnection/instagramMeta",
+        "description": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page."
+      },
+      {
+        "position": 5,
+        "title": "How To Use ManyChat on Instagram (Step-by-Step Tutorial)",
+        "url": "https://www.youtube.com/watch?v=OSkgMu7CclY",
+        "description": ""
+      },
+      {
+        "position": 6,
+        "title": "133: Automatizar en Instagram con Manychat",
+        "url": "https://borjagiron.com/133-automatizar-en-instagram-con-manychat/",
+        "description": "La automatización aplica para Instagram, Facebook y WhatsApp, además de Email, SMS y Shopify, con CRM para gestionar conversaciones. Precio."
+      },
+      {
+        "position": 7,
+        "title": "AUTOMATICALLY RESPOND TO DMs ON INSTAGRAM",
+        "url": "https://www.youtube.com/watch?v=esK0EhZ3VL4",
+        "description": ""
+      },
+      {
+        "position": 8,
+        "title": "Tips to Succeed on Instagram as an Ecommerce Brand",
+        "url": "https://manychat.com/blog/succeed-ig-ecommerce/",
+        "description": "Various tools can help you work efficiently on Instagram. We're proud to offer Instagram DM Automation by Manychat, which automates many of your ..."
+      },
+      {
+        "position": 9,
+        "title": "How to Use ManyChat to Automate Instagram DMs (A 2024 ...",
+        "url": "https://junoschool.org/article/how-to-use-manychat-instagram-dm-automation/",
+        "description": "30 abr 2026 — Before you can begin with instagram keyword automation, you need to link your Instagram account to ManyChat. This is the foundational step ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "manychat instagram\nManychat for Instagram is  [Inicio del resaltado] a chat marketing automation tool that replies to comments, Story mentions, and DMs automatically to drive engagement, capture leads, and send links [Fin del resaltado] . Because it is an official Meta Business Partner, it uses approved API access without requiring coding.⁠Manychat+3\nKey Features\n- Comment-to-DM: Automatically sends a direct message with a link, checklist, or resource when someone comments a set keyword on a post or Reel.⁠Manychat+2\n- Follow-to-DM & Story Replies: Welcomes new followers, prompts non-followers to follow before unlocking a resource, and responds to Story replies or mentions.⁠Manychat+2\n- Lead Capture & Sales: Collects emails/phone numbers, tags leads, answers FAQs, and books calls or sales conversations.⁠Manychat+1\n- Flow & AI Builders: Lets you build automations from templates, a visual flow builder, or AI prompts.⁠Manychat+1\nSetup Requirements\n- Account Type: You need an Instagram Business or Creator account (personal accounts aren't supported).⁠Manychat Help Center\n- Connection Options: You can connect directly via Instagram for quick setup, via Meta (recommended for features like Follow-to-DM and Conversion API tracking with a Meta Business Portfolio), or via Meta Business Suite.⁠Manychat Help Center\n- Pricing: Manychat offers a free plan/trial to start, with paid Pro features for more advanced flows and volume.⁠Manychat+2\nAre you looking to set up a specific automation (like comment-to-DM or welcome DMs), troubleshoot a connection issue, or compare plans? Let me know what you're building so I can walk you through the exact steps.",
+      "sources": [
+        {
+          "url": "https://manychat.com/product/instagram",
+          "title": "Manychat for Instagram",
+          "description": "Manychat for Instagram: Automates Instagram engagement, sending links, replying to comments and DMs, getting new followers, collec..."
+        },
+        {
+          "url": "https://manychat.com/",
+          "title": "Chat Marketing Made Easy with Manychat",
+          "description": "Manychat: Chat marketing automation platform used by 2M+ creators, marketers, and brands; Meta Business Partner and TikTok Marketi..."
+        },
+        {
+          "url": "https://get.manychat.com/use-case/comment-to-dm",
+          "title": "Comment-to-DM Automation by Manychat",
+          "description": "Manychat Comment-to-DM Automation: Instantly DM everyone who comments on a specific post or reel or any post or reel; used by over..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YnepkAEC12I&t=269",
+          "title": "How To Use Manychat Instagram Automation: Send DMs & Boost ...",
+          "description": "ManyChat is an official Instagram partner, a status beyond mere permission to access Instagram's API. This partnership means that ..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/Df-e-Geht2W/",
+          "title": "Publi. Comenta CRECER y te envío el enlace para probar Manychat Pro ...",
+          "description": "Manychat permite automatizar el proceso que ocurre después de que alguien comenta en una publicación de Instagram. Con esta herram..."
+        },
+        {
+          "url": "https://help.manychat.com/en/articles/17741886-how-to-connect-instagram-to-manychat",
+          "title": "How to connect Instagram to Manychat – Manychat Help Center",
+          "description": "Requirements: Professional Instagram account (Business or Creator); personal accounts can't be used. Connection methods: Via Meta ..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgPEkTEPiI8/",
+          "title": "\"Comment \"GROW\" to get Manychat and automate your ...",
+          "description": "ManyChat automates Instagram comment and DM replies by sending pre-set resources based on keywords. Users select a post, define a ..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "Does Manychat work on Instagram?",
+      "What is Manychat in Instagram?",
+      "Is Manychat for Instagram free?",
+      "How to get 20,000 followers on Instagram?"
+    ],
+    "relatedQueries": []
+  },
+  {
+    "query": "chatfuel",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "ChatFuel, A Simple Review [2026 Update]",
+        "url": "https://scottmax.com/es/consejo/chatfuel-una-simple-revision/",
+        "description": "Con un análisis en profundidad, ChatFuel ofrece valiosas perspectivas sobre el rendimiento del chatbot, el comportamiento de los usuarios y las métricas de ..."
+      },
+      {
+        "position": 2,
+        "title": "Boost Your Business Sales with WhatsApp and AI",
+        "url": "https://www.youtube.com/watch?v=sZBhn5O8zb8",
+        "description": ""
+      },
+      {
+        "position": 3,
+        "title": "Chatfuel AI: Crea bots de mensajería con esta herramienta",
+        "url": "https://serinteligenciaartificial.com/chatfuel-ai/",
+        "description": "ChatFuel AI es una plataforma de inteligencia artificial con la que puedes crear chatbots de servicio al cliente."
+      },
+      {
+        "position": 4,
+        "title": "Automatización del marketing con IA: ventajas y ejemplos",
+        "url": "https://chatfuel.com/es/blog/ai-marketing-automation",
+        "description": "10 ene 2024 — Chatfuel está integrado con ChatGPT, por lo que sus chatbots pueden interactuar con los clientes en conversaciones similares a las humanas. Se ..."
+      },
+      {
+        "position": 5,
+        "title": "Chatbot de WhatsApp: cómo crear uno para tu negocio",
+        "url": "https://chatfuel.com/es/blog/whatsapp-chatbot",
+        "description": "4 dic 2026 — Chatfuel. El plan Business cuesta $20 USD al mes e incluye $20 USD en créditos para respuestas de IA y tarifas de WhatsApp. · Las tarifas de ..."
+      },
+      {
+        "position": 6,
+        "title": "Alternativa a Chatfuel 2026 | IA para WhatsApp sin ...",
+        "url": "https://answerforme.io/es/alternativas/chatfuel",
+        "description": "Chatfuel es una plataforma reconocida en el mercado de chatbots y automatización de mensajería. Sin embargo, la mayoría de estas herramientas fueron ..."
+      },
+      {
+        "position": 7,
+        "title": "Chatfuel",
+        "url": "https://beauty.chatfuel.com/",
+        "description": "Ayudo a 150,000 negocios de estética y belleza en LATAM a reservar más clientes. Cargando la encuesta. 87%"
+      },
+      {
+        "position": 8,
+        "title": "Mejore la atención al cliente con automatización de IA ...",
+        "url": "https://chatfuel.com/es/blog/customer-support-AI",
+        "description": "Qué hace un asistente de IA para ventas por WhatsApp: responde con tu catálogo, comparte tu enlace de pago y pasa el chat a tu equipo."
+      },
+      {
+        "position": 9,
+        "title": "🟣 How to INCREASE your Sales with CHATFUEL + WhatsApp",
+        "url": "https://www.youtube.com/watch?v=q6gzWqaDegg",
+        "description": ""
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "chatfuel\nChatfuel es una  [Inicio del resaltado] plataforma sin código para crear y gestionar chatbots y agentes de IA en canales de mensajería como WhatsApp, Instagram, Facebook Messenger, TikTok y sitios web [Fin del resaltado] . Está pensada sobre todo para pymes, creadores y agencias que quieren automatizar ventas, captación de leads y atención al cliente.⁠YouTube·Emprender Mejor+3\nQué hace\n- Automatización con IA: Integra inteligencia artificial (como ChatGPT) entrenable con datos de tu negocio para responder preguntas, calificar leads y hacer seguimientos.\n- Flujos visuales y campañas: Permite armar flujos sin programar, usar palabras clave, responder comentarios/historias/Reels en Instagram, enviar transmisiones y conectar anuncios Click-to-Chat.\n- Gestión y ventas: Incluye bandeja de entrada, funciones tipo CRM, enlaces de pago e integraciones con herramientas externas.⁠Descubre.vc+3\nPrecios de referencia\n- Plan Business: Desde $20 USD/mes (o $216 USD/año, equivalente a $18 USD/mes en pago anual), con créditos incluidos para uso de IA y tarifas de WhatsApp.\n- Prueba gratis: Suele ofrecer una prueba gratuita de 7 días (con tarjeta y créditos iniciales) y, aparte, aplican las tarifas de mensajería de WhatsApp de Meta según país y categoría. Si se agotan los créditos de IA, las respuestas de IA se pausan hasta recargar o subir de plan.⁠Chatfuel+1\nSi quieres ver planes, canales y funciones oficiales, puedes revisar Chatfuel.\nSi me cuentas qué quieres lograr (por ejemplo, atención al cliente en WhatsApp, ventas en Instagram o compararla con otra herramienta), te indico cómo enfocarla o qué alternativas revisar.",
+      "sources": [
+        {
+          "url": "https://chatfuel.com/es/pricing",
+          "title": "Planes y Precios con Prueba Gratuita - Chatfuel",
+          "description": "Cobro anual: US$216 al año, equivalente a US$18 al mes, con US$240 de uso para el año. Si se acaban los créditos, las respuestas d..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=q6gzWqaDegg",
+          "title": "🟣 How to INCREASE your Sales with CHATFUEL + WhatsApp ✅",
+          "description": "Quieres aumentar tus ventas en la temporada alta? Chatfuel es la solución que necesitas: https://bit.ly/3SQkeOD - Código promocion..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=P0gDpmb7f6U",
+          "title": "Cómo calificar leads automáticamente con IA en Chatfuel",
+          "description": "Pasas horas respondiendo a personas que solo preguntan y nunca compran? En este tutorial te enseño paso a paso cómo usar la IA de ..."
+        },
+        {
+          "url": "https://chatfuel.com/es/blog/customer-support-AI",
+          "title": "Mejore la atención al cliente con automatización de IA ...",
+          "description": "# Mejore la atención al cliente con automatización de IA ... * Producto Back Producto CanalesFacebookInstagramWhatsAppTikTokSitio ..."
+        },
+        {
+          "url": "https://www.descubre.vc/chatfuel",
+          "title": "Chatfuel | Startup en Descubre VC",
+          "description": "Plataforma SaaS que permite a pymes crear y gestionar chatbots para canales de mensajería. Estados Unidos Fundada en 2015 42 emple..."
+        },
+        {
+          "url": "https://chatfuel.com/es/blog/ai-marketing-automation",
+          "title": "Automatización del marketing con IA: ventajas y ejemplos",
+          "description": "Ejemplos de IA en la automatización del marketing. Chatbots con IA de Chatfuel. Los chatbots solían ser buenos, pero ahora, con la..."
+        },
+        {
+          "url": "https://chatfuel.com/es/blog/whatsapp-chatbot",
+          "title": "Chatbot de WhatsApp: cómo crear uno para tu negocio",
+          "description": "Chatfuel. El plan Business cuesta $20 USD al mes e incluye $20 USD en créditos para respuestas de IA y tarifas de WhatsApp. Incluy..."
+        },
+        {
+          "url": "https://scottmax.com/es/consejo/chatfuel-una-simple-revision/",
+          "title": "ChatFuel, A Simple Review [2026 Update] • Scottmax.com",
+          "description": "Con un análisis en profundidad, ChatFuel ofrece valiosas perspectivas sobre el rendimiento del chatbot, el comportamiento de los u..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Qué hace ChatFuel?",
+      "¿Cuánto cuesta Chatfuel?",
+      "¿Qué quiere decir chabot?",
+      "¿Cómo saber si estoy hablando con un boot?"
+    ],
+    "relatedQueries": []
+  },
+  {
+    "query": "enlace whatsapp instagram",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Cómo agregar un enlace de Whatsapp para Instagram",
+        "url": "https://www.kommo.com/es/blog/enlace-de-whatsapp/",
+        "description": "A través de un enlace · Crear una historia con la imagen del logo de Whatsapp. · Haz clic en el icono Adjuntar . · Selecciona Enlace . · Inserta el enlace de ..."
+      },
+      {
+        "position": 2,
+        "title": "HOW TO PUT A WHATSAPP LINK ON INSTAGRAM 2026",
+        "url": "https://www.youtube.com/watch?v=qevtcO7Scx4",
+        "description": ""
+      },
+      {
+        "position": 3,
+        "title": "¿Cómo poner el enlace de WhatsApp en ...",
+        "url": "https://www.instagram.com/reel/DS7fAwbjSM7/?hl=es",
+        "description": ""
+      },
+      {
+        "position": 4,
+        "title": "Enlace de WhatsApp para Instagram: Cómo añadir ...",
+        "url": "https://respond.io/es/blog/whatsapp-link-for-instagram",
+        "description": "Crea una nueva historia. Sube una foto con el logo de WhatsApp e inserta tu enlace de WhatsApp en la historia. Publicar la historia cuando ..."
+      },
+      {
+        "position": 5,
+        "title": "Cómo añadir una cuenta de WhatsApp Business a un perfil ...",
+        "url": "https://faq.whatsapp.com/647574060315065/?locale=es_ES",
+        "description": "Vincular tu cuenta de Instagram a la aplicación WhatsApp Business · En la pestaña Herramientas, toca Facebook e Instagram. · Toca Instagram > Continuar. · Ingresa ..."
+      },
+      {
+        "position": 6,
+        "title": "How to Put the WHATSAPP LINK on INSTAGRAM 2025",
+        "url": "https://www.youtube.com/watch?v=Mz1ue3Xmw6c&vl=es-ES",
+        "description": ""
+      },
+      {
+        "position": 7,
+        "title": "¿Cómo poner el link de WhatsApp en Instagram? 3 opciones",
+        "url": "https://www.tiendanube.com/blog/como-poner-link-de-whatsapp-en-instagram/",
+        "description": "Para poner el link de WhatsApp en el perfil de Instagram tienes que ir a Editar perfil > Enlaces > Agregar enlace externo y pegar tu link. Es el ..."
+      },
+      {
+        "position": 8,
+        "title": "Crea un link a tu whatsapp en tu perfil de ...",
+        "url": "https://www.instagram.com/reel/DR8HU2JjfQT/",
+        "description": ""
+      },
+      {
+        "position": 9,
+        "title": "¿Dónde colocar tu link de WhatsApp en Instagram?",
+        "url": "https://aunoa.ai/blog/donde-colocar-tu-link-de-whatsapp-en-instagram/",
+        "description": "1 dic 2026 — Los 5 lugares donde debes poner tu link: · 1. Bio de Instagram: · 2. Instagram Stories: · 3. Botón de Contacto: · 4. Reels y Feed: · 5."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Para crear un enlace directo de WhatsApp y ponerlo en Instagram, usa el formato https://wa.me (por ejemplo, https://wa.me para un número en España, sin signos +, espacios ni guiones) y pégalo en Editar perfil > Enlaces > Agregar enlace externo.⁠YouTube·Roberto Peñacastro+1\n1. Crear el enlace de WhatsApp\n- Enlace básico: Escribe https://wa.me/ seguido del código de país y tu número completo (en España el código es 34).\n- Con mensaje predefinido (opcional): Añade ?text= y usa %20 para los espacios, por ejemplo: https://wa.me.\n2. Añadirlo a tu perfil de Instagram\n- Entra en tu perfil de Instagram y toca Editar perfil.\n- Selecciona Enlaces y luego Agregar enlace externo.\n- Pega tu URL de wa.me, pon un título como WhatsApp y guarda los cambios.⁠YouTube·Roberto Peñacastro+2\nOtras formas de conectarlo\n- Botón de contacto: Si tienes cuenta profesional en Instagram y usas WhatsApp Business, puedes vincularlo desde Editar perfil > Opciones de contacto > WhatsApp Business.\n- Historias: Usa el sticker Enlace con tu URL de WhatsApp y guárdalo en Destacadas si quieres que quede fijo.⁠Respond.io+2\nMira este tutorial paso a paso para añadir el enlace de WhatsApp a tu perfil de Instagram:\nSi me indicas si es para un negocio o cuenta personal y si quieres un mensaje automático al abrir el chat, te ayudo a armar el enlace exacto y elegir la mejor ubicación en tu perfil.",
+      "sources": [
+        {
+          "url": "https://www.tiendanube.com/blog/como-poner-link-de-whatsapp-en-instagram/",
+          "title": "Cómo poner el link de WhatsApp en Instagram: 3 formas fáciles",
+          "description": "Link de WhatsApp en Instagram: formato https://wa.me/ con código de país sin \"+\", espacios ni guiones; mensaje opcional con ?text="
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=oqeTLHLBUts&t=75",
+          "title": "¿Cómo poner link de WhatsApp en Instagram? 💬 | Guía completa",
+          "description": "Primero, se inicia sesión en la cuenta de Instagram desde el celular y se va al perfil tocando el avatar. Luego, se da clic en el ..."
+        },
+        {
+          "url": "https://aunoa.ai/blog/donde-colocar-tu-link-de-whatsapp-en-instagram/",
+          "title": "¿Dónde poner tu Link de WhatsApp en Instagram? 5 lugares clave",
+          "description": "WhatsApp links in Instagram: 5 key placements: Bio (permanently visible, clickable, with CTA), Instagram Stories (link sticker), o..."
+        },
+        {
+          "url": "https://respond.io/es/blog/whatsapp-link-for-instagram",
+          "title": "Enlace de WhatsApp para Instagram: Cómo añadir WhatsApp a Instagram",
+          "description": "Enlace de WhatsApp para Instagram: Cómo añadir WhatsApp a Instagram. * Capturar desde anuncios. * Captura de redes sociales. * Cap..."
+        },
+        {
+          "url": "https://www.youtube.com/shorts/mZlddzj6IcI",
+          "title": "How to Add WhatsApp to Instagram 🔸️",
+          "description": "Para poner el enlace de WhatsApp en la descripción de Instagram, se debe ir a la foto de perfil y seleccionar 'editar perfil'. Lue..."
+        },
+        {
+          "url": "https://whatsapppilot.esafqa.com/es/blog/add-whatsapp-link-to-instagram",
+          "title": "Link de WhatsApp para Instagram: bio, botón e historias",
+          "description": "Cómo poner el link de WhatsApp en Instagram. Para poner el link de WhatsApp en Instagram, crea un enlace wa.me con tu número y pég..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cómo obtener el enlace de WhatsApp?",
+      "¿Cómo se pone el enlace de Instagram en WhatsApp?",
+      "¿Por qué no funciona el enlace de WhatsApp en Instagram?",
+      "¿Cómo enlazar el WhatsApp con Instagram?"
+    ],
+    "relatedQueries": [
+      "Link de WhatsApp para Instagram historia",
+      "Poner enlace de WhatsApp en Instagram",
+      "Haz link de WhatsApp",
+      "Link de WhatsApp gratis",
+      "WhatsApp de Instagram",
+      "Convertidor de link WhatsApp",
+      "Comprimir link de WhatsApp",
+      "Crear wa link gratis",
+      "Link de WhatsApp para Instagram historia",
+      "Poner enlace de WhatsApp en Instagram",
+      "Haz link de WhatsApp",
+      "Link de WhatsApp gratis",
+      "WhatsApp de Instagram",
+      "Convertidor de link WhatsApp",
+      "Comprimir link de WhatsApp",
+      "Crear wa link gratis"
+    ]
+  },
+  {
+    "query": "mejores alternativas a manychat",
+    "resultsTotal": null,
+    "ownPosition": null,
+    "ownUrl": null,
+    "aiOverviewMentionsBrand": false,
+    "organic": [
+      {
+        "position": 1,
+        "title": "10 mejores alternativas y competidores de Manychat en ...",
+        "url": "https://respond.io/es/blog/manychat-alternative",
+        "description": "Las 10 mejores alternativas a Manychat: Respond.io, SleekFlow, Wati, Trengo, Rasayel, Kommo, Chatfuel, Interakt, Bird y Podium."
+      },
+      {
+        "position": 2,
+        "title": "¿Hay alguna buena alternativa a Manychat para crear ...",
+        "url": "https://www.reddit.com/r/webdev/comments/1ggam1q/are_there_any_good_manychat_alternatives_for/?tl=es-es",
+        "description": "He estado usando Manychat para crear agentes de IA. La interfaz de usuario es amigable, pero siento que estoy limitado por las opciones de personalización. ..."
+      },
+      {
+        "position": 3,
+        "title": "Las 15 mejores alternativas a ManyChat",
+        "url": "https://www.capterra.es/alternatives/206636/manychat",
+        "description": "Las 15 mejores alternativas a ManyChat · Birdeye · Pipedrive · inconnect · Amio · SAAS First · ChatBot · Tidio · Chatsi. Por Chatsi Tech. 5,0 (3) Opiniones."
+      },
+      {
+        "position": 4,
+        "title": "5 Alternativas a ManyChat para Automatizar Mensajes",
+        "url": "https://metricool.com/es/alternativas-a-manychat/",
+        "description": "Buscas alternativas a ManyChat? Comparamos Metricool Flows, Chatfuel, Tidio, LinkDM y Meta Business Suite para automatizar mensajes y ..."
+      },
+      {
+        "position": 5,
+        "title": "10 alternativas a ManyChat y apps similares comparadas",
+        "url": "https://www.tidio.com/es/blog/alternativas-manychat/",
+        "description": "La mejor para e-commerce y atención en la web: Tidio. · Las mejores para creadores de Instagram con poco presupuesto: CreatorFlow e InstantDM."
+      },
+      {
+        "position": 6,
+        "title": "Mejores Alternativas a ManyChat en 2026",
+        "url": "https://resources.rework.com/es/tools/chat-messaging/best-manychat-alternatives",
+        "description": "10 abr 2026 — Las mejores alternativas a ManyChat en 2026 son Respond.io, Tidio, Chatfuel, Rework, WATI, MobileMonkey, Crisp, Drift, Freshchat y Sleekflow. La ..."
+      },
+      {
+        "position": 7,
+        "title": "Alternativa a ManyChat para WhatsApp con CRM y Equipo ...",
+        "url": "https://plazbot.com/alternativas/manychat",
+        "description": "Buscas una alternativa a ManyChat? Compara Plazbot para WhatsApp: bandeja para tu equipo, CRM con embudos, agentes de IA ilimitados y API oficial, ..."
+      },
+      {
+        "position": 8,
+        "title": "Las 20 mejores alternativas a ManyChat",
+        "url": "https://www.getapp.es/alternatives/2055161/manychat",
+        "description": "ManyChat: Alternativas · ManyChat · Birdeye · Amio · Pipedrive · inconnect · SAAS First · Tidio · ChatBot · 4,6 (66). Crea tu primer bot en 10 minutos. Saber ..."
+      }
+    ],
+    "paid": [],
+    "aiOverview": {
+      "type": "static",
+      "content": "Las mejores alternativas a ManyChat dependen de si priorizas WhatsApp, atención al cliente con IA, automatización de comentarios en Instagram o control técnico:  [Inicio del resaltado] Respond.io, Tidio, Chatfuel, Wati y Metricool Flows [Fin del resaltado]  destacan entre las opciones más sólidas.\nMejores opciones según tu enfoque\n- Respond.io (bandeja multicanal y volumen alto): ideal para equipos de ventas y soporte que manejan WhatsApp y redes en un mismo lugar, con API sólida (desde ~$79/mes en plan Team; sin CRM nativo).\n- Tidio (e-commerce, web e IA): combina chat en vivo, automatizaciones y agente de IA (Lyro) con integración nativa en tiendas como Shopify (plan gratuito y de pago desde ~$29/mes).\n- Chatfuel (ecosistema Meta sin código): constructor visual para Instagram y Messenger con acceso directo a la API (plan gratuito y de pago desde ~$14,99/mes según nivel).\n- Wati (WhatsApp Business API): pensada para campañas, difusión y automatización centrada en WhatsApp (desde ~$49/mes; limitada a ese canal).\n- Metricool Flows y Meta Business Suite (Instagram/DM y gestión social): útiles si quieres automatizar respuestas a comentarios/DMs sin sumar otro stack; Meta Business Suite cubre lo básico gratis, mientras que Metricool integra flujos con programación y analítica.\n- GoHighLevel, n8n o Botpress (CRM o IA a medida): alternativas cuando buscas embudos completos, agentes más personalizables o flujos autohospedados, a cambio de mayor configuración o mantenimiento.\nPara revisar comparativas completas por canal y precios, puedes consultar la guía de alternativas a ManyChat de Respond.io o la comparativa de alternativas a ManyChat de Rework.\nQué suele pesar en el cambio\nQuienes evalúan salir de ManyChat suelen chocar con el escalado de costos por contactos o asientos, la falta de CRM/pipeline nativo o la rigidez al diseñar agentes de IA más complejos.\nEn comunidades técnicas y de marketing, el debate suele girar entre la comodidad de los flujos listos y la libertad para diseñar agentes o automatizaciones más profundas.\n“La interfaz de usuario es amigable, pero siento que estoy limitado por las opciones de personalización.”\n“Sí, ese es el dilema con Manychat. Es fácil de usar, pero se vuelve restrictivo cuando quieres tener más control.”\n“Al final, la cosa va de cuánto quieres trastear vs. cuánto tiempo quieres dedicarle al mantenimiento.”\nSi me compartes:\n- Canales principales (Instagram, WhatsApp, web, etc.)\n- Volumen aproximado de contactos o tamaño del equipo\n- Presupuesto mensual objetivo\npuedo acotar la recomendación a 2 o 3 opciones y estimar el encaje de migración.",
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/webdev/comments/1ggam1q/are_there_any_good_manychat_alternatives_for/?tl=es-es",
+          "title": "¿Hay alguna buena alternativa a Manychat para crear ...",
+          "description": "Chitchatbot.ai es una gran alternativa a ManyChat. Es más barato y mejor para construir agentes de IA. indishmarketer. •. hace 1 a..."
+        },
+        {
+          "url": "https://resources.rework.com/es/tools/chat-messaging/best-manychat-alternatives",
+          "title": "Mejores Alternativas a ManyChat en 2026 - Rework",
+          "description": "Las mejores alternativas a ManyChat en 2026 son Respond.io, Tidio, Chatfuel, Rework, WATI, MobileMonkey, Crisp, Drift, Freshchat y..."
+        },
+        {
+          "url": "https://respond.io/es/blog/manychat-alternative",
+          "title": "10 mejores alternativas y competidores de Manychat en 2026",
+          "description": "Las 10 mejores alternativas a Manychat: Respond.io, SleekFlow, Wati, Trengo, Rasayel, Kommo, Chatfuel, Interakt, Bird y Podium. El..."
+        },
+        {
+          "url": "https://metricool.com/es/alternativas-a-manychat/",
+          "title": "5 Alternativas a ManyChat para Automatizar Mensajes - Metricool",
+          "description": "[Nuevo] Analizamos 317 millones de publicaciones para que planifiques 2027 con datos → * Data Studio. Analítica. Integraciones de ..."
+        },
+        {
+          "url": "https://www.tidio.com/es/blog/alternativas-manychat/",
+          "title": "10 alternativas a ManyChat y apps similares comparadas",
+          "description": "Alternativas a ManyChat: Tidio (e-commerce, atención web, Lyro IA, plan gratuito); CreatorFlow e InstantDM (Instagram, tarifa fija..."
+        },
+        {
+          "url": "https://www.tiktok.com/@oswaldo.avilesi/video/7522492392361020678",
+          "title": "Alternativas a ManyChat para WhatsApp: por qué cambiar",
+          "description": "Alternativas a ManyChat para WhatsApp: por qué cambiar estas son las tres razones por las cuales decidí. dejar número uno tus cost..."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DSTTyTwACJ1/",
+          "title": "Alternativa gratuita a ManyChat ✅ con la que podrás hacer ...",
+          "description": "Alternativa gratuita a ManyChat ✅ con la que podrás hacer automatizaciones de mensajes y otras herramientas. 💬\n\nTodo lo haces des..."
+        }
+      ]
+    },
+    "peopleAlsoAsk": [
+      "¿Cuáles son las 3 mejores plataformas de chatbot?",
+      "¿Cuánto vale la mensualidad de ManyChat?",
+      "¿Cuál es el mejor chat bot?",
+      "¿Es ManyChat gratis?"
+    ],
+    "relatedQueries": [
+      "Alternativas a ManyChat para Instagram",
+      "Chatfuel",
+      "SendPulse",
+      "Tidio",
+      "CreatorFlow",
+      "Respodio",
+      "Respond",
+      "Wati",
+      "Alternativas a ManyChat para Instagram",
+      "Chatfuel",
+      "SendPulse",
+      "Tidio",
+      "CreatorFlow",
+      "Respodio",
+      "Respond",
+      "Wati"
+    ]
+  }
+]
