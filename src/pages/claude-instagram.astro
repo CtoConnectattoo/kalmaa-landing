@@ -4,58 +4,87 @@ import { SITE } from '../data/site';
 
 const faqs = [
   {
+    q: '¿Cómo activo Claude en Instagram?',
+    a: 'Claude no se activa dentro de Instagram: se conecta desde Claude. Añades Kalmaa como conector personalizado en Claude, conectas tu cuenta profesional de Instagram con el inicio de sesión oficial y, desde ese momento, le pides a Claude lo que quieras hacer en tu Instagram.',
+  },
+  {
     q: '¿Funciona con el plan gratis de Claude?',
-    a: 'Sí. Claude permite añadir un conector propio también en su plan gratis, así que puedes usar Kalmaa sin pagar Claude.',
+    a: 'Sí. Claude permite añadir un conector personalizado también en su plan gratis, así que puedes usar Kalmaa sin pagar Claude. Kalmaa tampoco te cobra por usar tu IA.',
   },
   {
     q: '¿Claude responde solo a mis clientes?',
-    a: 'Claude responde cuando se lo pides. Lo que funciona solo, las 24 horas, son tus automatizaciones por palabra clave.',
+    a: 'Claude responde cuando se lo pides. Lo que funciona solo, las 24 horas, son tus automatizaciones por palabra clave, que puedes crear pidiéndoselas a Claude.',
+  },
+  {
+    q: '¿Puedo usarlo desde el móvil?',
+    a: 'Sí. El conector se añade una vez desde claude.ai en el ordenador y después lo tienes también en la app de Claude del móvil, con la misma cuenta.',
   },
   {
     q: '¿Puedo usar Claude y ChatGPT a la vez?',
     a: 'Sí. Kalmaa se conecta a tu Instagram y puedes usarlo desde las dos.',
   },
+  {
+    q: '¿Es seguro para mi cuenta?',
+    a: 'Kalmaa usa la API oficial de Instagram y el inicio de sesión oficial, sin pedirte la contraseña, y respeta sus límites: solo responde a quien te comenta o te escribe.',
+  },
+];
+
+const compare = [
+  ['Plan necesario para conectar Kalmaa', 'También el gratis (un conector personalizado)', 'Un plan que admita conectores propios con escritura (Business, Enterprise o Edu) mientras Kalmaa no esté en su directorio'],
+  ['Dónde se añade', 'Personalizar → Conectores', 'Ajustes de conectores de ChatGPT'],
+  ['Qué puedes pedirle', 'Responder, leer la bandeja, priorizar y crear automatizaciones', 'Lo mismo'],
+  ['Lo que funciona solo', 'Tus automatizaciones por palabra clave', 'Tus automatizaciones por palabra clave'],
 ];
 ---
 
 <Article
-  title="Claude e Instagram: responde comentarios y DMs | Kalmaa"
-  description="Cómo usar Claude con Instagram para responder comentarios, historias y DMs y crear mensajes automáticos. Funciona también en el plan gratis de Claude."
+  title="Conecta Instagram con Claude: guía paso a paso | Kalmaa"
+  description="Cómo conectar Claude con Instagram en 3 minutos para responder comentarios, historias y DMs y crear mensajes automáticos. Funciona con Claude gratis."
   eyebrow="Guía · Claude + Instagram"
-  h1="Claude e Instagram: responde Instagram con Claude"
-  answer="Claude puede trabajar con tu Instagram a través de un conector. Con Kalmaa, conectas tu cuenta profesional de Instagram, añades Kalmaa como conector en Claude y le pides que responda comentarios, historias y DMs o que cree automatizaciones por palabra clave. Funciona también en el plan gratis de Claude."
-  updated="2026-11-26"
+  h1="Cómo conectar Claude con Instagram, paso a paso"
+  answer="Claude se conecta a Instagram con un conector. Con Kalmaa, añades Kalmaa como conector personalizado en Claude (Personalizar → Conectores), conectas tu cuenta profesional de Instagram con el inicio de sesión oficial y le pides a Claude que responda comentarios, historias y DMs o que cree automatizaciones por palabra clave. Funciona también en el plan gratis de Claude y tarda unos 3 minutos."
+  updated="2026-12-16"
+  published="2026-11-10"
   faqs={faqs}
 >
-  <h2>Qué le puedes pedir a Claude</h2>
+  <h2>¿Qué necesitas antes de empezar?</h2>
   <ul>
-    <li>«Responde a quien ha comentado PRECIO en mi último Reel y pásales el enlace de reservas.»</li>
-    <li>«¿Qué me han preguntado hoy por DM?»</li>
-    <li>«Si alguien responde a mi historia, envíale el código de descuento.»</li>
-    <li>«Resume las preguntas que más se repiten esta semana.»</li>
-    <li>«¿A quién tengo que contestar primero hoy?»</li>
+    <li><strong>Una cuenta de Claude</strong>, gratis o de pago.</li>
+    <li>
+      <strong>Una cuenta profesional de Instagram</strong> (de empresa o de creador). Si la tuya es personal, se cambia
+      gratis desde la configuración de Instagram.
+    </li>
+    <li>
+      <strong>El acceso a los mensajes activado</strong> en Instagram, para que Claude pueda leer y responder tus DMs
+      (en la configuración de mensajes, en las herramientas conectadas).
+    </li>
+    <li><strong>Una cuenta de Kalmaa</strong>, que puedes crear gratis durante el paso a paso.</li>
   </ul>
 
-  <h2>Cómo se conecta</h2>
-  <ol>
-    <li>
-      <strong>Conecta tu Instagram a Kalmaa</strong> con tu cuenta profesional y el inicio de sesión oficial de
-      Instagram.
-    </li>
-    <li>
-      <strong>Añade Kalmaa como conector en Claude.</strong> Te guiamos paso a paso. Si quieres entender cómo funciona
-      por dentro, lee <a href="/mcp-instagram">qué es un MCP para Instagram</a>.
-    </li>
-    <li><strong>Pídeselo a Claude</strong> con tus palabras.</li>
-  </ol>
-
-  <h2 id="megaprompt">Paso a paso y megaprompt</h2>
+  <h2 id="paso-a-paso">¿Cómo conecto Claude con Instagram?</h2>
   <ol>
     <li>En Claude, entra en <strong>Personalizar → Conectores</strong> y pulsa <strong>Añadir conector personalizado</strong>.</li>
     <li>Ponle de nombre <strong>Kalmaa</strong> y pega este enlace: <code>https://app.kalmaa.io/api/mcp</code>. Pulsa <strong>Conectar</strong> y después <strong>Permitir</strong>.</li>
     <li>Entra en Kalmaa (o crea tu cuenta gratis), conecta tu Instagram con el inicio de sesión oficial y vuelve a pulsar <strong>Permitir</strong>.</li>
-    <li>Abre un chat nuevo en Claude, copia este megaprompt, cambia <code>[TU ENLACE]</code> por tu web, tu WhatsApp o tu guía y pégalo:</li>
+    <li>Abre un chat nuevo en Claude y comprueba que el conector Kalmaa está activado en el menú de herramientas del chat.</li>
+    <li>Pídele algo sencillo para probar: «¿Qué me han comentado en mi última publicación?».</li>
   </ol>
+  <p>
+    Si quieres entender cómo funciona por dentro, lee <a href="/mcp-instagram">qué es un MCP para Instagram</a>.
+  </p>
+
+  <h2>¿Qué le puedes pedir a Claude en tu Instagram?</h2>
+  <ul>
+    <li><strong>Responder comentarios por DM:</strong> «Responde a quien ha comentado PRECIO en mi último Reel y pásales el enlace de reservas».</li>
+    <li><strong>Leer tu bandeja:</strong> «¿Qué me han preguntado hoy por DM?».</li>
+    <li><strong>Priorizar:</strong> «¿A quién tengo que contestar primero hoy?». Claude ordena tus DMs por intención de compra, clientes y tiempo que queda para responder.</li>
+    <li><strong>Crear automatizaciones:</strong> «Si alguien responde a mi historia, envíale el código de descuento». Desde ese momento funciona sola, las 24 horas.</li>
+    <li><strong>Resumir:</strong> «Resume las preguntas que más se repiten esta semana».</li>
+    <li><strong>Llevar a WhatsApp:</strong> «A quien pregunte por una cita, mándale un botón a mi WhatsApp».</li>
+  </ul>
+
+  <h2 id="megaprompt">¿Qué megaprompt uso para empezar?</h2>
+  <p>Copia este texto en un chat nuevo de Claude, cambia <code>[TU ENLACE]</code> por tu web, tu WhatsApp o tu guía y pégalo:</p>
   <pre class="prompt"><code>Eres mi community manager de Instagram. Usa el conector de Kalmaa.
 1. Lee los comentarios de mis últimas 10 publicaciones y mis DMs de los últimos 7 días.
 2. Ordena mi bandeja: a quién tengo que contestar primero (quién pregunta precio, quién ya es cliente, a quién se le acaba el plazo de 24 h) y por qué.
@@ -66,21 +95,38 @@ const faqs = [
   <p>
     Claude te ordena la bandeja y te deja las respuestas escritas; las envía cuando tú le das el visto bueno. La
     respuesta automática, una vez activa, funciona sola: cada persona que comente la palabra recibe el DM al momento,
-    también con Claude cerrado.
+    también con Claude cerrado. Para elegir la palabra y el mensaje, mira
+    <a href="/como-poner-mensaje-automatico-instagram">cómo poner un mensaje automático en Instagram</a>.
   </p>
 
-  <h2>Por qué Claude es buena opción para empezar</h2>
+  <h2>¿Por qué no funciona? Problemas frecuentes</h2>
+  <ul>
+    <li><strong>Claude dice que no tiene acceso a Instagram:</strong> el conector no está activado en ese chat. Actívalo en el menú de herramientas del chat.</li>
+    <li><strong>No ve tus DMs:</strong> falta activar el acceso a los mensajes en la configuración de Instagram, o la cuenta no es profesional.</li>
+    <li><strong>No puede responder un DM antiguo:</strong> Instagram solo deja responder dentro de las 24 horas desde el último mensaje de la persona.</li>
+    <li><strong>No puede responder un comentario por privado:</strong> Instagram permite una respuesta privada por comentario, dentro de los 7 días siguientes.</li>
+    <li><strong>En el plan gratis de Claude ya tienes otro conector:</strong> el gratis admite uno; quita el otro o usa un plan de pago.</li>
+  </ul>
+
+  <h2>¿Claude o ChatGPT para Instagram?</h2>
+  <table>
+    <thead>
+      <tr><th></th><th>Claude</th><th>ChatGPT</th></tr>
+    </thead>
+    <tbody>
+      {compare.map(([k, a, b]) => <tr><td><strong>{k}</strong></td><td>{a}</td><td>{b}</td></tr>)}
+    </tbody>
+  </table>
   <p>
-    En Claude, los conectores propios funcionan también en el plan gratis (uno). Si todavía no pagas ninguna IA, es la
-    forma más sencilla de probar Kalmaa. Si ya usas ChatGPT, mira la guía de <a href="/chatgpt-instagram"
-      >ChatGPT e Instagram</a
-    >.
+    Si todavía no pagas ninguna IA, Claude es la forma más sencilla de empezar. Si ya usas ChatGPT, mira la guía de
+    <a href="/chatgpt-instagram">ChatGPT e Instagram</a>.
   </p>
 
-  <h2>Dentro de las reglas de Instagram</h2>
+  <h2>¿Qué no hace?</h2>
   <p>
-    Kalmaa solo responde a quien te comenta o te escribe, nunca envía mensajes masivos y respeta los límites de
-    Instagram. No funciona con TikTok. Más sobre disparadores y reglas en la guía de
+    Kalmaa solo responde a quien te comenta o te escribe: no escribe a quien no te ha escrito y no envía mensajes
+    masivos. Claude no contesta solo las 24 horas: lo automático son tus automatizaciones por palabra clave. No funciona
+    con TikTok. Más sobre disparadores y reglas en la guía de
     <a href="/respuesta-automatica-instagram">respuesta automática en Instagram</a>.
   </p>
 
