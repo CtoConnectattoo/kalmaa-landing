@@ -1,0 +1,144 @@
+{
+  "project": "kalmaa",
+  "date": "2026-12-16",
+  "dryRun": false,
+  "startedAt": "2026-12-16T10:45:07.635Z",
+  "maxMinutes": 25,
+  "sources": {
+    "gsc": "29 filas consulta/página, 1 clics, 16 URLs inspeccionadas (10 indexadas)",
+    "apify": "20 SERPs; GEO aiOverview+aiMode+chatGpt+perplexity (8 preguntas); volúmenes=ideas_es+mx+es"
+  },
+  "steps": {
+    "serp": "ok: 20 resultados en 681 s",
+    "geo.aiOverview": "ok: 8 resultados en 302 s",
+    "geo.aiMode": "ok: 8 resultados en 125 s",
+    "geo.chatGpt": "ok: 8 resultados en 1401 s",
+    "geo.perplexity": "ok: 8 resultados en 104 s",
+    "volumes.es": "ok: 36 resultados en 46 s",
+    "volumes.mx": "ok: 36 resultados en 23 s",
+    "volumes.ideas_es": "ok: 72 resultados en 7 s",
+    "gsc.credencial": "ok (JSON legible)",
+    "gsc.token": "ok",
+    "gsc.rendimiento": "ok: 29 filas consulta/página, 1 clics, 197 impresiones",
+    "gsc.inspeccion": "ok: 16 URLs, 10 indexadas"
+  },
+  "apifyRuns": [
+    {
+      "step": "serp",
+      "actor": "apify/google-search-scraper",
+      "id": "bfbdkGpvlnuShRwPu",
+      "status": "SUCCEEDED",
+      "usd": 0.06559999999999999,
+      "seconds": 681,
+      "items": 20
+    },
+    {
+      "step": "geo.aiOverview",
+      "actor": "apify/google-search-scraper",
+      "id": "APshhVQ3XtmXIdQ1v",
+      "status": "SUCCEEDED",
+      "usd": 0.0242,
+      "seconds": 302,
+      "items": 8
+    },
+    {
+      "step": "geo.aiMode",
+      "actor": "apify/google-search-scraper",
+      "id": "RDjuK2HpPqEBXUQV0",
+      "status": "SUCCEEDED",
+      "usd": 0.0347,
+      "seconds": 125,
+      "items": 8
+    },
+    {
+      "step": "geo.chatGpt",
+      "actor": "apify/google-search-scraper",
+      "id": "9VmAhgTnSMGAMJHGP",
+      "status": "SUCCEEDED",
+      "usd": 0.0417,
+      "seconds": 1401,
+      "items": 8
+    },
+    {
+      "step": "geo.perplexity",
+      "actor": "apify/google-search-scraper",
+      "id": "CEZbHhDf38dYJ2Bbv",
+      "status": "SUCCEEDED",
+      "usd": 0.0837,
+      "seconds": 104,
+      "items": 8
+    },
+    {
+      "step": "volumes.es",
+      "actor": "wrenfield-data/keyword-search-volume",
+      "id": "w1nwpuiQa6L1JQBQm",
+      "status": "SUCCEEDED",
+      "usd": 0.36219999999999997,
+      "seconds": 46,
+      "items": 36
+    },
+    {
+      "step": "volumes.mx",
+      "actor": "wrenfield-data/keyword-search-volume",
+      "id": "d4383FfI09VGNdYJh",
+      "status": "SUCCEEDED",
+      "usd": 0.3452,
+      "seconds": 23,
+      "items": 36
+    },
+    {
+      "step": "volumes.ideas_es",
+      "actor": "wrenfield-data/keyword-search-volume",
+      "id": "uL80tXvNIYYZyDRhu",
+      "status": "SUCCEEDED",
+      "usd": 0,
+      "seconds": 7,
+      "items": 72
+    }
+  ],
+  "estimatedCostUsd": 1.739,
+  "costUsd": 0.957,
+  "notes": [],
+  "status": "ok",
+  "problems": [],
+  "finished": true,
+  "seconds": 1402,
+  "budget": {
+    "monthlyUsd": 6,
+    "spentBeforeUsd": 0,
+    "plannedUsd": 1.739,
+    "breakdown": {
+      "serp": 0.09,
+      "geo": 0.28,
+      "volumes": 1.369
+    }
+  },
+  "sitemap": {
+    "sitemaps": [
+      "https://kalmaa.io/sitemap-index.xml",
+      "https://kalmaa.io/sitemap-0.xml"
+    ],
+    "urls": 16
+  },
+  "gsc": {
+    "startDate": "2026-11-16",
+    "endDate": "2026-12-13",
+    "clicks": 1,
+    "impressions": 197,
+    "rows": {
+      "queryPage": 29,
+      "page": 10,
+      "country": 17
+    }
+  },
+  "indexation": {
+    "inspected": 16,
+    "indexed": 10,
+    "errors": 0
+  },
+  "brand": {
+    "geoMentions": [],
+    "serpRanked": [],
+    "aiOverviewMentions": []
+  }
+}

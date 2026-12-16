@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/CtoConnectattoo/seo-geo-kit/main/schema/config.schema.json",
+  "project": "kalmaa",
+  "repo": "CtoConnectattoo/kalmaa-landing",
+  "brand": { "name": "Kalmaa", "mentionPatterns": ["kalmaa"] },
+  "site": "https://kalmaa.io",
+  "sitemaps": ["/sitemap-index.xml"],
+  "language": "es",
+  "gsc": { "property": "sc-domain:kalmaa.io", "inspectMax": 100 },
+  "serp": { "country": "es", "language": "es" },
+  "volumeMarkets": [
+    { "key": "es", "location": "Spain", "language": "Spanish" },
+    { "key": "mx", "location": "Mexico", "language": "Spanish" }
+  ],
+  "ideas": { "location": "Spain", "language": "Spanish", "max": 100, "minSearchVolume": 10 },
+  "thresholds": {
+    "newPage": [{ "field": "es", "min": 30 }, { "field": "hisp", "min": 200 }],
+    "weeklyLimits": { "newPages": 1, "optimizations": 2 }
+  },
+  "apify": { "monthlyBudgetUsd": 6 },
+  "build": { "command": "npm run build", "outputDirs": [".vercel/output/static"], "trailingSlash": false },
+  "audit": {
+    "mainSelector": "main",
+    "minWords": 300,
+    "thinContentExclude": ["aviso-legal", "privacidad", "cookies", "terminos", "precios", "404"],
+    "orphanExclude": ["aviso-legal", "privacidad", "cookies", "terminos", "404"]
+  },
+  "forbiddenClaims": [
+    { "pattern": "env[ií]os? masivos?", "why": "promete envíos masivos (Instagram no lo permite)" },
+    { "pattern": "follow to dm", "why": "menciona Follow to DM" },
+    { "pattern": "ventas garantizadas|garantiza(mos)? (ventas|resultados)", "why": "promete ventas garantizadas" },
+    { "pattern": "escribe(mos)? primero a|escribir primero a", "why": "promete escribir primero (Instagram solo deja responder)" },
+    { "pattern": "automatiza(r|mos)?\\b[^.]{0,40}\\btiktok", "why": "promete automatizar TikTok (fuera de producto)" }
+  ],
+  "negationWords": ["no", "nunca", "sin", "tampoco", "ni"],
+  "rules": {
+    "files": ["CLAUDE.md", "seo/README.md"],
+    "skills": ["kalmaa-branding"],
+    "drive": ["Claude → 00 MAPA DE PROYECTOS", "Kalmaa · ManyChat en español (00 LÉEME y 00 BRIEF PARA CLAUDE CODE)"]
+  },
+  "pageRecipe": "Astro 7 estático en Vercel con trailingSlash 'never' (URLs sin barra final). Guía o comparativa nueva en src/pages/<slug>.astro (o src/pages/alternativas/<slug>.astro) con el layout src/layouts/Article.astro, como respuesta-automatica-instagram.astro o alternativas/manychat.astro: props title, description, h1, eyebrow, answer (respuesta directa al principio), updated (AAAA-MM-DD de hoy) y faqs (genera el JSON-LD); un único H1 lo pinta el layout, el resto H2. Las fuentes se citan con src/components/Sources.astro y src/data/sources.ts. Añadir la página al pie en src/data/site.ts (FOOTER.guias o FOOTER.comparativas) y enlazarla con texto natural desde 2-3 páginas relacionadas. CTA: SITE.ctaHref (registro en app.kalmaa.io). Antes del PR: npm run build, auditoría del kit en build y grep -rn \"VERIFICAR\\|COMPLETAR\\|CONFIRMAR\" src sin resultados.",
+  "protectedPaths": [
+    "src/pages/index.astro",
+    "src/pages/precios.astro",
+    "src/pages/aviso-legal.astro",
+    "src/pages/privacidad.astro",
+    "src/pages/cookies.astro",
+    "src/pages/terminos.astro",
+    "src/layouts/Legal.astro",
+    "astro.config.mjs",
+    "vercel.json",
+    "public/robots.txt",
+    "supabase/"
+  ],
+  "pr": { "base": "main", "branchPrefix": "seo/" }
+}
