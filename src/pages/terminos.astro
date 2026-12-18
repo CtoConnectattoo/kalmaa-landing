@@ -1,6 +1,13 @@
 ---
 import Legal from '../layouts/Legal.astro';
-import { SITE, PRICING } from '../data/site';
+import { SITE } from '../data/site';
+// Términos §4 congelados con los planes del 9 nov mientras el abogado revisa los del 8 dic (kalmaa-landing#10 y #13).
+// Así este PR cambia los precios de la web sin tocar el texto legal. Al fusionar #13, volver a PRICING.
+const PRICING = {
+  free: { name: 'Gratis', price: '0 €' },
+  pro: { name: 'Pro', monthly: 12, yearlyPerMonth: 9, yearlyTotal: 108 },
+  latam: { monthly: 8, yearlyPerMonth: 6 },
+};
 const mail = `mailto:${SITE.contactEmail}`;
 const { free, pro, latam } = PRICING;
 ---
