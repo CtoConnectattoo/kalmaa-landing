@@ -7,9 +7,9 @@ const { free, pro, latam } = PRICING;
 
 <Legal
   title="Términos de uso | Kalmaa"
-  description="Condiciones de uso de la app de Kalmaa: cuenta, planes, uso aceptable en Instagram, límites, responsabilidad, baja y encargo del tratamiento."
+  description="Condiciones de uso de la app de Kalmaa: cuenta, planes, pago y cancelación, uso aceptable en Instagram, responsabilidad, baja y encargo del tratamiento."
   h1="Términos de uso"
-  updated="23 de noviembre de 2026"
+  updated="8 de diciembre de 2026"
 >
   <p>
     Estos términos regulan el uso de la app de Kalmaa (app.kalmaa.io) y de su conector para IA. Al crear tu cuenta los
@@ -46,26 +46,75 @@ const { free, pro, latam } = PRICING;
     <li>Los datos que nos des tienen que ser ciertos.</li>
   </ul>
 
-  <h2>4. Planes y precios</h2>
+  {/* PENDIENTE DE REVISIÓN POR EL ABOGADO (kalmaa-landing#10): todo el §4, en especial pago, desistimiento y uso razonable. */}
+  <h2>4. Planes, precios y pago</h2>
   <ul>
     <li>
-      <strong>{free.name}</strong> ({free.price}, sin tarjeta): 2 automatizaciones activas y hasta 1.000 mensajes directos al mes.
-      Al llegar al límite de mensajes del mes, las automatizaciones se pausan hasta el mes siguiente y te avisamos
-      antes.
+      <strong>{free.name}</strong> ({free.price}, sin tarjeta): una cuenta de Instagram con flujos, automatizaciones y
+      mensajes directos sin tope, sujetos a un uso razonable (ver abajo) y a los límites de Instagram. Los mensajes
+      llevan la firma «Hecho con Kalmaa».
     </li>
     <li>
-      <strong>Prueba de {pro.name}</strong>: al registrarte tienes 14 días de {pro.name} gratis, sin tarjeta. Al
-      acabar pasas a {free.name}: se quedan activas las automatizaciones que permite ese plan y se pausan las demás.
+      <strong>Prueba de {pro.name}</strong>: al registrarte tienes 14 días de {pro.name} gratis, sin tarjeta y sin
+      compromiso. Al acabar pasas a {free.name}, salvo que hayas contratado {pro.name}.
     </li>
     <li>
-      <strong>{pro.name}</strong>: {pro.monthly} €/mes o {pro.yearlyPerMonth} €/mes con pago anual ({pro.yearlyTotal} €/año); en Latinoamérica, {latam.monthly} USD/mes o {latam.yearlyPerMonth} USD/mes con pago anual. Los precios
-      no incluyen el IVA ni otros impuestos aplicables.
+      <strong>{pro.name}</strong>: {pro.monthly} €/mes o {pro.yearlyTotal} €/año; en Latinoamérica, {latam.monthly} USD/mes.
+      Incluye lo de {free.name} sin la firma «Hecho con Kalmaa». Lo que incluye cada plan se
+      detalla en <a href="/precios">kalmaa.io/precios</a>. Los precios no incluyen el IVA ni otros impuestos
+      aplicables, que se añaden según tu país.
     </li>
   </ul>
+
+  <h3>Uso razonable</h3>
   <p>
-    El pago del plan {pro.name} todavía no está disponible en la app. Cuando lo activemos, te informaremos antes de las
-    condiciones de pago, renovación y cancelación, y del proveedor de pagos. Podemos cambiar los planes y precios
-    avisándote con al menos 30 días de antelación; el cambio no afecta a un periodo que ya hayas pagado.
+    «Ilimitado» significa sin tope de flujos, automatizaciones ni mensajes dentro del uso normal de una cuenta de
+    Instagram y de los límites que pone Instagram (como mucho 750 respuestas privadas por hora, una respuesta privada
+    por comentario en los 7 días siguientes y mensajes directos dentro de las 24 horas desde el último mensaje de la
+    persona). No es uso razonable revender Kalmaa, usarlo para envíos masivos o llevar varias marcas o negocios
+    desde una misma cuenta. Si vemos un uso así, te avisaremos y, si sigue, podemos limitar el ritmo de envío.
+  </p>
+
+  <h3>Pago y renovación</h3>
+  <ul>
+    <li>
+      {pro.name} se paga por adelantado, al mes o al año, con tarjeta a través de Stripe, nuestro proveedor de pagos.
+      No guardamos los datos de tu tarjeta.
+    </li>
+    <li>
+      La suscripción se renueva sola al final de cada periodo, por el mismo plazo y al precio vigente, hasta que la
+      canceles.
+    </li>
+    <li>
+      Si un cobro falla, te avisamos para que actualices el pago. Si no se resuelve, tu cuenta pasa a {free.name}, sin
+      perder tus datos.
+    </li>
+  </ul>
+
+  <h3>Cancelación</h3>
+  <p>
+    Puedes cancelar {pro.name} desde tu panel en cualquier momento. La cancelación tiene efecto al final del periodo
+    que ya has pagado: hasta entonces sigues con {pro.name} y después pasas a {free.name}. No devolvemos la parte del
+    periodo en curso, salvo que la ley lo exija.
+  </p>
+
+  <h3>Derecho de desistimiento</h3>
+  <p>
+    Kalmaa está pensado para un uso profesional. Si contratas {pro.name} para tu negocio o actividad profesional, no
+    tienes la condición de consumidor y no se aplica este derecho. Si contratas como consumidor, tienes 14 días
+    naturales desde la contratación para desistir sin dar motivos, escribiéndonos a <a href={mail}
+      >{SITE.contactEmail}</a
+    >. Como {pro.name} empieza a funcionar en cuanto lo contratas y a petición tuya, si desistes en ese plazo te
+    devolvemos lo pagado menos la parte proporcional del servicio prestado hasta que nos lo comuniques, en un máximo
+    de 14 días y por el mismo medio de pago. Los 14 días de prueba gratis no son una contratación y no cuentan para
+    este plazo.
+  </p>
+
+  <h3>Cambios de precio</h3>
+  <p>
+    Podemos cambiar los planes y precios avisándote por email o en la app con al menos 30 días de antelación. El cambio
+    se aplica a partir de tu siguiente renovación y nunca a un periodo que ya hayas pagado; si no estás de acuerdo,
+    puedes cancelar antes de que se aplique.
   </p>
 
   <h2>5. Uso aceptable</h2>
