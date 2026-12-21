@@ -1,0 +1,115 @@
+{
+  "project": "kalmaa",
+  "date": "2026-12-21",
+  "dryRun": false,
+  "startedAt": "2026-12-21T07:06:31.581Z",
+  "maxMinutes": 25,
+  "sources": {
+    "gsc": "30 filas consulta/página, 1 clics, 17 URLs inspeccionadas (13 indexadas)",
+    "apify": "error: fallaron geo.perplexity, serp, geo.aiMode, geo.aiOverview, geo.chatGpt · apify/google-search-scraper: 403 { \"error\": { \"type\": \"platform-feature-disabled\", \"message\": \"Monthly usage hard limit exceeded\" } }"
+  },
+  "steps": {
+    "serp": "error: apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}",
+    "geo.aiOverview": "error: apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}",
+    "geo.aiMode": "error: apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}",
+    "geo.chatGpt": "error: apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}",
+    "geo.perplexity": "error: apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}",
+    "gsc.credencial": "ok (JSON legible)",
+    "gsc.token": "ok",
+    "gsc.rendimiento": "ok: 30 filas consulta/página, 1 clics, 203 impresiones",
+    "gsc.inspeccion": "ok: 17 URLs, 13 indexadas"
+  },
+  "apifyRuns": [
+    {
+      "step": "serp",
+      "actor": "apify/google-search-scraper",
+      "id": null,
+      "status": "LANZANDO",
+      "usd": 0,
+      "seconds": 0,
+      "error": "apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
+    },
+    {
+      "step": "geo.aiOverview",
+      "actor": "apify/google-search-scraper",
+      "id": null,
+      "status": "LANZANDO",
+      "usd": 0,
+      "seconds": 0,
+      "error": "apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
+    },
+    {
+      "step": "geo.aiMode",
+      "actor": "apify/google-search-scraper",
+      "id": null,
+      "status": "LANZANDO",
+      "usd": 0,
+      "seconds": 0,
+      "error": "apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
+    },
+    {
+      "step": "geo.chatGpt",
+      "actor": "apify/google-search-scraper",
+      "id": null,
+      "status": "LANZANDO",
+      "usd": 0,
+      "seconds": 0,
+      "error": "apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
+    },
+    {
+      "step": "geo.perplexity",
+      "actor": "apify/google-search-scraper",
+      "id": null,
+      "status": "LANZANDO",
+      "usd": 0,
+      "seconds": 0,
+      "error": "apify/google-search-scraper: 403 {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
+    }
+  ],
+  "estimatedCostUsd": 0,
+  "costUsd": 0,
+  "notes": [],
+  "status": "parcial",
+  "problems": [
+    {
+      "source": "apify",
+      "kind": "error",
+      "detail": "error: fallaron geo.perplexity, serp, geo.aiMode, geo.aiOverview, geo.chatGpt · apify/google-search-scraper: 403 { \"error\": { \"type\": \"platform-feature-disabled\", \"message\": \"Monthly usage hard limit exceeded\" } }"
+    }
+  ],
+  "finished": true,
+  "seconds": 27,
+  "budget": {
+    "monthlyUsd": 6,
+    "spentBeforeUsd": 0.957,
+    "plannedUsd": 0.37,
+    "breakdown": {
+      "serp": 0.09,
+      "geo": 0.28,
+      "volumes": 0
+    }
+  },
+  "sitemap": {
+    "sitemaps": [
+      "https://kalmaa.io/sitemap-index.xml",
+      "https://kalmaa.io/sitemap-0.xml"
+    ],
+    "urls": 17
+  },
+  "gsc": {
+    "startDate": "2026-11-21",
+    "endDate": "2026-12-18",
+    "clicks": 1,
+    "impressions": 203,
+    "rows": {
+      "queryPage": 30,
+      "page": 12,
+      "country": 18
+    }
+  },
+  "indexation": {
+    "inspected": 17,
+    "indexed": 13,
+    "errors": 0
+  }
+}
