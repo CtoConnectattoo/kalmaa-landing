@@ -1,0 +1,180 @@
+[
+  {
+    "url": "https://kalmaa.io/",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-12-18T10:04:39Z",
+    "googleCanonical": "https://kalmaa.io/",
+    "userCanonical": "https://kalmaa.io/"
+  },
+  {
+    "url": "https://kalmaa.io/alternativas",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-12-16T19:39:19Z",
+    "googleCanonical": "https://kalmaa.io/alternativas",
+    "userCanonical": "https://kalmaa.io/alternativas"
+  },
+  {
+    "url": "https://kalmaa.io/alternativas/chatfuel",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-12-18T22:20:39Z",
+    "googleCanonical": "https://kalmaa.io/alternativas/chatfuel",
+    "userCanonical": "https://kalmaa.io/alternativas/chatfuel"
+  },
+  {
+    "url": "https://kalmaa.io/alternativas/manychat",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-11-11T12:56:17Z",
+    "googleCanonical": "https://kalmaa.io/alternativas/manychat",
+    "userCanonical": "https://kalmaa.io/alternativas/manychat"
+  },
+  {
+    "url": "https://kalmaa.io/alternativas/sendpulse",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-12-18T22:19:54Z",
+    "googleCanonical": "https://kalmaa.io/alternativas/sendpulse",
+    "userCanonical": "https://kalmaa.io/alternativas/sendpulse"
+  },
+  {
+    "url": "https://kalmaa.io/aviso-legal",
+    "verdict": "NEUTRAL",
+    "coverageState": "Descubierta: actualmente sin indexar",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+  },
+  {
+    "url": "https://kalmaa.io/chatgpt-instagram",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-12-18T22:19:15Z",
+    "googleCanonical": "https://kalmaa.io/chatgpt-instagram",
+    "userCanonical": "https://kalmaa.io/chatgpt-instagram"
+  },
+  {
+    "url": "https://kalmaa.io/claude-instagram",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-12-18T22:18:07Z",
+    "googleCanonical": "https://kalmaa.io/claude-instagram",
+    "userCanonical": "https://kalmaa.io/claude-instagram"
+  },
+  {
+    "url": "https://kalmaa.io/como-poner-mensaje-automatico-instagram",
+    "verdict": "NEUTRAL",
+    "coverageState": "Rastreada: actualmente sin indexar",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-12-16T19:38:32Z",
+    "googleCanonical": "https://kalmaa.io/como-poner-mensaje-automatico-instagram",
+    "userCanonical": "https://kalmaa.io/como-poner-mensaje-automatico-instagram"
+  },
+  {
+    "url": "https://kalmaa.io/cookies",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-11-17T12:16:57Z",
+    "googleCanonical": "https://kalmaa.io/cookies",
+    "userCanonical": "https://kalmaa.io/cookies"
+  },
+  {
+    "url": "https://kalmaa.io/manychat-precio",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-11-11T12:53:57Z",
+    "googleCanonical": "https://kalmaa.io/manychat-precio",
+    "userCanonical": "https://kalmaa.io/manychat-precio"
+  },
+  {
+    "url": "https://kalmaa.io/mcp-instagram",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-11-11T12:50:45Z",
+    "googleCanonical": "https://kalmaa.io/mcp-instagram",
+    "userCanonical": "https://kalmaa.io/mcp-instagram"
+  },
+  {
+    "url": "https://kalmaa.io/precios",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-11-11T12:54:55Z",
+    "googleCanonical": "https://kalmaa.io/precios",
+    "userCanonical": "https://kalmaa.io/precios"
+  },
+  {
+    "url": "https://kalmaa.io/privacidad",
+    "verdict": "NEUTRAL",
+    "coverageState": "Descubierta: actualmente sin indexar",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+  },
+  {
+    "url": "https://kalmaa.io/que-es-manychat",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-11-11T12:53:57Z",
+    "googleCanonical": "https://kalmaa.io/que-es-manychat",
+    "userCanonical": "https://kalmaa.io/que-es-manychat"
+  },
+  {
+    "url": "https://kalmaa.io/respuesta-automatica-instagram",
+    "verdict": "PASS",
+    "coverageState": "Enviada e indexada",
+    "indexingState": "INDEXING_ALLOWED",
+    "robotsTxtState": "ALLOWED",
+    "pageFetchState": "SUCCESSFUL",
+    "lastCrawlTime": "2026-12-16T20:24:42Z",
+    "googleCanonical": "https://kalmaa.io/respuesta-automatica-instagram",
+    "userCanonical": "https://kalmaa.io/respuesta-automatica-instagram"
+  },
+  {
+    "url": "https://kalmaa.io/terminos",
+    "verdict": "NEUTRAL",
+    "coverageState": "Descubierta: actualmente sin indexar",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+  }
+]
