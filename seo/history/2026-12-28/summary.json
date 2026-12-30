@@ -1,0 +1,114 @@
+{
+  "project": "kalmaa",
+  "date": "2026-12-28",
+  "dryRun": false,
+  "startedAt": "2026-12-28T07:06:31.137Z",
+  "maxMinutes": 25,
+  "sources": {
+    "gsc": "43 filas consulta/página, 1 clics, 17 URLs inspeccionadas (13 indexadas)",
+    "apify": "20 SERPs; GEO aiOverview+aiMode+chatGpt+perplexity (8 preguntas); volúmenes=no toca"
+  },
+  "steps": {
+    "serp": "ok: 20 resultados en 527 s",
+    "geo.aiOverview": "ok: 8 resultados en 202 s",
+    "geo.aiMode": "ok: 8 resultados en 101 s",
+    "geo.chatGpt": "ok: 8 resultados en 270 s",
+    "geo.perplexity": "ok: 8 resultados en 99 s",
+    "gsc.credencial": "ok (JSON legible)",
+    "gsc.token": "ok",
+    "gsc.rendimiento": "ok: 43 filas consulta/página, 1 clics, 183 impresiones",
+    "gsc.inspeccion": "ok: 17 URLs, 13 indexadas"
+  },
+  "apifyRuns": [
+    {
+      "step": "serp",
+      "actor": "apify/google-search-scraper",
+      "id": "uyvOKAWe4ldkYD6gt",
+      "status": "SUCCEEDED",
+      "usd": 0.08554999999999999,
+      "seconds": 527,
+      "items": 20
+    },
+    {
+      "step": "geo.aiOverview",
+      "actor": "apify/google-search-scraper",
+      "id": "TKfSJhBh1uvDwlYeb",
+      "status": "SUCCEEDED",
+      "usd": 0.03155,
+      "seconds": 202,
+      "items": 8
+    },
+    {
+      "step": "geo.aiMode",
+      "actor": "apify/google-search-scraper",
+      "id": "JaUDCSfOONaUVgDFJ",
+      "status": "SUCCEEDED",
+      "usd": 0.03755000000000001,
+      "seconds": 101,
+      "items": 8
+    },
+    {
+      "step": "geo.chatGpt",
+      "actor": "apify/google-search-scraper",
+      "id": "zX2mJTUPBLtBjCWx7",
+      "status": "SUCCEEDED",
+      "usd": 0.04505,
+      "seconds": 270,
+      "items": 8
+    },
+    {
+      "step": "geo.perplexity",
+      "actor": "apify/google-search-scraper",
+      "id": "KNViUT6n4fCunGrPM",
+      "status": "SUCCEEDED",
+      "usd": 0.09305,
+      "seconds": 99,
+      "items": 8
+    }
+  ],
+  "estimatedCostUsd": 0.37,
+  "costUsd": 0.293,
+  "notes": [],
+  "status": "ok",
+  "problems": [],
+  "finished": true,
+  "seconds": 527,
+  "budget": {
+    "monthlyUsd": 6,
+    "spentBeforeUsd": 0.957,
+    "plannedUsd": 0.37,
+    "breakdown": {
+      "serp": 0.09,
+      "geo": 0.28,
+      "volumes": 0
+    }
+  },
+  "sitemap": {
+    "sitemaps": [
+      "https://kalmaa.io/sitemap-index.xml",
+      "https://kalmaa.io/sitemap-0.xml"
+    ],
+    "urls": 17
+  },
+  "gsc": {
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-25",
+    "clicks": 1,
+    "impressions": 183,
+    "rows": {
+      "queryPage": 43,
+      "page": 12,
+      "country": 20
+    }
+  },
+  "indexation": {
+    "inspected": 17,
+    "indexed": 13,
+    "errors": 0
+  },
+  "brand": {
+    "geoMentions": [],
+    "serpRanked": [],
+    "aiOverviewMentions": []
+  }
+}
